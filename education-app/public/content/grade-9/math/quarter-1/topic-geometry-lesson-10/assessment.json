@@ -13,12 +13,12 @@
       "type": "multiple-choice",
       "question": "Which set of features best matches the Lesson 10 construction task?",
       "options": [
-        "Parallel roads, a perpendicular road, a transversal, labels, angle measures, and reasons",
         "Only one line segment and its midpoint",
+        "Parallel roads, a perpendicular road, a transversal, labels, angle measures, and reasons",
         "A circle with no angle labels",
         "A table of numbers with no diagram"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "The cumulative task requires a map that uses parallel and perpendicular roads, a transversal, labels, solved angle measures, and organized reasoning.",
       "points": 10
     },
@@ -27,12 +27,12 @@
       "type": "multiple-choice",
       "question": "Roads $m$ and $n$ are parallel. A transversal creates $m\\angle 1 = 66^\\circ$. Which measure must be true for the corresponding angle?",
       "options": [
-        "$66^\\circ$",
-        "$24^\\circ$",
         "$90^\\circ$",
+        "$24^\\circ$",
+        "$66^\\circ$",
         "$114^\\circ$"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Corresponding angles formed by parallel lines are congruent, so the corresponding angle is $66^\\circ$.",
       "points": 10
     },
@@ -71,12 +71,12 @@
       "type": "multiple-choice",
       "question": "Which reason best justifies the statement $m\\angle 4 = m\\angle 6$ when the angles are alternate interior angles formed by parallel roads?",
       "options": [
-        "Alternate interior angles are congruent when lines are parallel",
+        "Perpendicular lines form acute angles",
         "All angles in a diagram are equal",
         "Same-side interior angles are congruent",
-        "Perpendicular lines form acute angles"
+        "Alternate interior angles are congruent when lines are parallel"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "When parallel lines are cut by a transversal, alternate interior angles are congruent.",
       "points": 10
     },

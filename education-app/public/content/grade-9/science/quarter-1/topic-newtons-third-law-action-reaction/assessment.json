@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of action-reaction pairs?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: state newton's third law.",
+      "question": "A swimmer pushes water backward. What is the matching force?",
+      "correctAnswer": 2,
+      "explanation": "A third-law pair is equal and opposite and acts on two different bodies.",
       "points": 8,
       "options": [
-        "State Newton's Third Law",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "The swimmer’s weight pulls the water upward",
+        "Water pushes the swimmer backward",
+        "Water pushes the swimmer forward",
+        "The swimmer’s hands push each other forward"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Newton's Third Law: Action-Reaction?",
+      "question": "A small car and a large truck collide. How do their interaction forces compare at one instant?",
       "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "explanation": "Third-law forces are equal even when accelerations differ.",
       "points": 8,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "Equal magnitude, opposite directions",
+        "The truck always exerts more force",
+        "The car always exerts more force",
+        "The forces are equal only if both stop"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of action-reaction pairs.",
+      "question": "In 1–2 sentences, explain one everyday example of action-reaction pairs.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 8
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
-      "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "question": "A shoe pushes the ground backward as you walk. Which force moves you forward?",
+      "correctAnswer": 3,
+      "explanation": "The forward friction force on the shoe is the ground’s response.",
       "points": 8,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "The ground pulls the shoe backward",
+        "The shoe pushes the ground forward",
+        "Gravity pushes both forward",
+        "The ground pushes the shoe forward"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
-      "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "question": "Why don’t a rocket’s thrust force and its matching force cancel on the rocket?",
+      "correctAnswer": 1,
+      "explanation": "Action–reaction forces act on different objects.",
       "points": 8,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "Only the thrust exists outside the atmosphere",
+        "The matching force acts on the exhaust, not on the rocket",
+        "The rocket’s force is always bigger",
+        "Both forces point upward"
       ]
     },
     {
@@ -126,15 +126,15 @@
       "id": "q11",
       "questionId": "q11",
       "type": "multiple-choice",
-      "question": "If a diagram for Newton's Third Law: Action-Reaction has arrows, what should you check first?",
-      "correctAnswer": 0,
-      "explanation": "Arrows have meaning only when you know what they represent.",
+      "question": "A book’s weight is the pull of Earth on the book. What is its third-law partner?",
+      "correctAnswer": 2,
+      "explanation": "The matching interaction is the book pulling Earth gravitationally.",
       "points": 9,
       "options": [
-        "What each arrow represents and which object or wave it acts on",
-        "Only the arrow color",
-        "Whether the page has many words",
-        "Whether the answer is the longest option"
+        "The book’s force on the table",
+        "The table’s upward push on the book",
+        "The book’s gravitational pull on Earth",
+        "The air pressure on the book"
       ]
     },
     {

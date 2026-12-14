@@ -27,12 +27,12 @@
       "type": "multiple-choice",
       "question": "Which notation means the line through points C and D?",
       "options": [
-        "$\\overleftrightarrow{CD}$",
+        "$\\angle CDD$",
         "$\\overline{CD}$",
         "$\\overrightarrow{CD}$",
-        "$\\angle CDD$"
+        "$\\overleftrightarrow{CD}$"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "A line symbol has arrows in both directions over the two point labels.",
       "points": 10
     },
@@ -57,12 +57,12 @@
       "type": "multiple-choice",
       "question": "Which pair is made only of defined terms?",
       "options": [
-        "Ray and angle",
         "Point and line",
+        "Ray and angle",
         "Line and plane",
         "Point and plane"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Rays and angles can be defined using points and lines. Point, line, and plane are undefined terms.",
       "points": 10
     },
@@ -71,12 +71,12 @@
       "type": "multiple-choice",
       "question": "In $\\angle RST$, which rays form the angle?",
       "options": [
-        "$\\overrightarrow{SR}$ and $\\overrightarrow{ST}$",
-        "$\\overrightarrow{RS}$ and $\\overrightarrow{RT}$",
         "$\\overline{RS}$ and $\\overline{ST}$",
+        "$\\overrightarrow{RS}$ and $\\overrightarrow{RT}$",
+        "$\\overrightarrow{SR}$ and $\\overrightarrow{ST}$",
         "$\\overleftrightarrow{RT}$ and $\\overleftrightarrow{ST}$"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The vertex is S, so both rays must start at S: ray SR and ray ST.",
       "points": 10
     },

@@ -13,60 +13,60 @@
       "questionId": "q1",
       "type": "multiple-choice",
       "points": 10,
-      "question": "How many hydrogen atoms are in H₂O?",
+      "question": "How many oxygen atoms are in one SO₂ molecule?",
       "options": [
-        "1",
-        "2",
-        "3",
-        "4"
+        "One",
+        "Two",
+        "Three",
+        "Four"
       ],
       "correctAnswer": 1,
-      "explanation": "The correct answer is: 2. This matches the main idea of Writing Formulas and Names of Covalent Compounds."
+      "explanation": "The subscript after O is 2."
     },
     {
       "id": "q2",
       "questionId": "q2",
       "type": "multiple-choice",
       "points": 10,
-      "question": "How many carbon atoms are in CO₂?",
+      "question": "In two molecules of CO₂, how many carbon atoms are there in total?",
       "options": [
-        "0",
-        "1",
-        "2",
-        "3"
+        "Four",
+        "One",
+        "Two",
+        "Six"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: 1. This matches the main idea of Writing Formulas and Names of Covalent Compounds."
+      "correctAnswer": 2,
+      "explanation": "Each molecule contains one carbon atom."
     },
     {
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
       "points": 10,
-      "question": "NH₃ contains",
+      "question": "Which formula matches dinitrogen monoxide?",
       "options": [
-        "1 N and 3 H",
-        "3 N and 1 H",
-        "1 Na and 3 H",
-        "3 nitrogen molecules"
+        "NO",
+        "NO₂",
+        "N₂O₂",
+        "N₂O"
       ],
-      "correctAnswer": 0,
-      "explanation": "The correct answer is: 1 N and 3 H. This matches the main idea of Writing Formulas and Names of Covalent Compounds."
+      "correctAnswer": 3,
+      "explanation": "Di means two nitrogen atoms and mono means one oxygen atom."
     },
     {
       "id": "q4",
       "questionId": "q4",
       "type": "multiple-choice",
       "points": 10,
-      "question": "If no subscript is written after an element symbol, it means",
+      "question": "What does the 3 in PCl₃ count?",
       "options": [
-        "0 atoms",
-        "1 atom",
-        "2 atoms",
-        "a charge only"
+        "Chlorine atoms in one molecule",
+        "Phosphorus atoms in one molecule",
+        "Total atoms in one molecule",
+        "Separate molecules"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: 1 atom. This matches the main idea of Writing Formulas and Names of Covalent Compounds."
+      "correctAnswer": 0,
+      "explanation": "A subscript applies to the symbol immediately before it."
     },
     {
       "id": "q5",

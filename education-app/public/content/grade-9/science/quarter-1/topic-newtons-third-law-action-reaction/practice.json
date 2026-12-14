@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of action-reaction pairs?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: state newton's third law.",
+      "question": "You press a spring against a wall. What force pairs with the spring pushing the wall?",
+      "correctAnswer": 1,
+      "explanation": "The wall exerts the matching force on the spring.",
       "points": 12,
       "options": [
-        "State Newton's Third Law",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "The spring pulls itself backward",
+        "The wall pushes the spring",
+        "Gravity pulls the spring down",
+        "Your hand supports the spring unchanged"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Newton's Third Law: Action-Reaction?",
-      "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "question": "What is always true of a third-law force pair?",
+      "correctAnswer": 3,
+      "explanation": "A force pair is a simultaneous interaction between two objects.",
       "points": 12,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "They start at different times",
+        "The two forces act only on the larger object",
+        "Both point in the same direction",
+        "The two forces act on different objects"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of action-reaction pairs.",
+      "question": "In 1–2 sentences, explain one everyday example of action-reaction pairs.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 13
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
+      "question": "A floating person pushes a raft and moves away from it. What caused that change?",
       "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "explanation": "The other object in the interaction exerts the response force.",
       "points": 13,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "The raft exerted a force on the person",
+        "The raft exerted a force only on the water",
+        "The person exerted a horizontal force on themselves",
+        "The person had no interaction with the raft"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
-      "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "question": "Do the upward floor force and downward weight on one person form a third-law pair?",
+      "correctAnswer": 2,
+      "explanation": "Third-law partners act on different objects.",
       "points": 13,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "Yes, because they are both vertical",
+        "Yes, they are a pair whenever equal",
+        "No, both act on the same person",
+        "Yes, because both come from Earth’s gravity"
       ]
     }
   ]

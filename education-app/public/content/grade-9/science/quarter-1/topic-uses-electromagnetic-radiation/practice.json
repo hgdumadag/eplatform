@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of uses of EM radiation?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: match em wave types to common technologies.",
+      "question": "Which signal is commonly received by a broadcast radio aerial?",
+      "correctAnswer": 1,
+      "explanation": "A broadcast antenna responds to radio-frequency electromagnetic signals.",
       "points": 12,
       "options": [
-        "Match EM wave types to common technologies",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "Ultrasound",
+        "Radio waves",
+        "Visible violet",
+        "X-rays"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Uses of Electromagnetic Radiation?",
+      "question": "Which band is commonly used by the wireless router in a home?",
       "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "explanation": "Wi-Fi commonly operates at microwave frequencies.",
       "points": 12,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "Microwave-frequency radio waves",
+        "Visible blue light",
+        "Medical X-rays",
+        "Gamma rays"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of uses of EM radiation.",
+      "question": "In 1–2 sentences, explain one everyday example of uses of EM radiation.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 13
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
-      "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "question": "Which band does a standard camera mainly detect to produce ordinary photos?",
+      "correctAnswer": 3,
+      "explanation": "Standard camera sensors collect visible light for ordinary color images.",
       "points": 13,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "Broadcast radio",
+        "Ultrasound",
+        "Gamma rays",
+        "Visible light"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
-      "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "question": "Which band is often used in disinfection devices designed and shielded for the purpose?",
+      "correctAnswer": 2,
+      "explanation": "Certain ultraviolet wavelengths can inactivate microorganisms; exposure controls matter.",
       "points": 13,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "Visible orange",
+        "Infrared",
+        "Ultraviolet",
+        "Broadcast radio"
       ]
     }
   ]

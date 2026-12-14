@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of force, mass, and acceleration?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: describe acceleration as caused by a net force.",
+      "question": "What is the net force on a 2 kg cart accelerating at 3 m/s²?",
+      "correctAnswer": 2,
+      "explanation": "Multiply mass by acceleration.",
       "points": 12,
       "options": [
-        "Describe acceleration as caused by a net force",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "5 N",
+        "1.5 N",
+        "6 N",
+        "0.67 N"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Newton's Second Law: Force, Mass, and Acceleration?",
-      "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "question": "At the same net force, which object accelerates most?",
+      "correctAnswer": 1,
+      "explanation": "Since a = F/m, smaller mass gives larger acceleration.",
       "points": 12,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "The one with the largest mass",
+        "The one with the smallest mass",
+        "Both always accelerate equally",
+        "The object with no measurable mass is required"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of force, mass, and acceleration.",
+      "question": "In 1–2 sentences, explain one everyday example of force, mass, and acceleration.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 13
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
-      "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "question": "A cart is moving right and the net force points left. Which way is its acceleration?",
+      "correctAnswer": 3,
+      "explanation": "Acceleration follows the direction of the net force, not necessarily the direction of motion.",
       "points": 13,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "It must be zero",
+        "Right",
+        "Up",
+        "Left"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
+      "question": "Which unit measures net force?",
       "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "explanation": "Force is measured in newtons; mass and acceleration use other units.",
       "points": 13,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "Newton",
+        "Kilogram",
+        "Meter per second",
+        "Meter per second squared"
       ]
     }
   ]

@@ -13,12 +13,12 @@
       "type": "multiple-choice",
       "question": "Which sequence correctly constructs $\\overline{CD}$ with length 7.2 cm?",
       "options": [
-        "Mark C, align 0 cm with C, mark D at 7.2 cm, then draw the segment.",
+        "Use the protractor center to mark D.",
         "Mark C, align 1 cm with C, mark D at 7.2 cm, then label the result 7.2 cm.",
         "Draw any line and write 7.2 cm beside it.",
-        "Use the protractor center to mark D."
+        "Mark C, align 0 cm with C, mark D at 7.2 cm, then draw the segment."
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "A measured segment starts from 0 cm unless you carefully subtract readings. Aligning 0 cm with C is the cleanest method.",
       "points": 10
     },
@@ -27,12 +27,12 @@
       "type": "multiple-choice",
       "question": "Which construction most likely has the best precision?",
       "options": [
-        "Endpoints are marked with small dots and the ruler is aligned exactly with 0 cm.",
         "Endpoints are thick circles and the ruler begins near, but not on, 0 cm.",
+        "Endpoints are marked with small dots and the ruler is aligned exactly with 0 cm.",
         "The segment is estimated by sight.",
         "The segment is drawn first and measured only after labeling."
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Small endpoint marks and exact ruler alignment reduce measurement error.",
       "points": 10
     },
@@ -57,12 +57,12 @@
       "type": "multiple-choice",
       "question": "You need to draw $m\\angle PQR = 35^\\circ$. Where should the protractor center be placed?",
       "options": [
-        "On point Q",
-        "On point P",
         "On point R",
+        "On point P",
+        "On point Q",
         "Halfway between P and R"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "In $\\angle PQR$, the middle letter Q is the vertex, so the protractor center belongs on Q.",
       "points": 10
     },

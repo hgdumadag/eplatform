@@ -1,0 +1,58 @@
+{
+  "id": "grade-9-robot-cart-rescue",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "table-explorer",
+  "title": "Robot Cart Rescue",
+  "prompt": "Sort by mass or force. Compare two runs with the same force, then two runs with the same mass.",
+  "props": {
+    "initialSortKey": "run",
+    "columns": [
+      {
+        "key": "run",
+        "label": "Run"
+      },
+      {
+        "key": "mass",
+        "label": "Cart + cargo (kg)"
+      },
+      {
+        "key": "force",
+        "label": "Net force (N)"
+      },
+      {
+        "key": "acceleration",
+        "label": "Acceleration (m/s²)"
+      }
+    ],
+    "rows": [
+      {
+        "run": "A",
+        "mass": 1,
+        "force": 4,
+        "acceleration": 4.0
+      },
+      {
+        "run": "B",
+        "mass": 2,
+        "force": 4,
+        "acceleration": 2.0
+      },
+      {
+        "run": "C",
+        "mass": 2,
+        "force": 2,
+        "acceleration": 1.0
+      },
+      {
+        "run": "D",
+        "mass": 1,
+        "force": 2,
+        "acceleration": 2.0
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "| Run | Mass (kg) | Net force (N) | Acceleration (m/s²) |\n|---|---:|---:|---:|\n| A | 1 | 4 | 4 |\n| B | 2 | 4 | 2 |\n| C | 2 | 2 | 1 |\n| D | 1 | 2 | 2 |"
+  }
+}

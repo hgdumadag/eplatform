@@ -13,60 +13,60 @@
       "questionId": "q1",
       "type": "multiple-choice",
       "points": 10,
-      "question": "What happens in a covalent bond?",
+      "question": "In a chlorine molecule, Cl₂, what holds the two atoms together?",
       "options": [
-        "Electrons are shared",
-        "Protons transfer",
-        "Ions always form a lattice",
-        "Atoms disappear"
+        "A shared electron pair",
+        "A transferred proton",
+        "A detached neutron",
+        "Attraction between separate Na⁺ and Cl⁻ ions"
       ],
       "correctAnswer": 0,
-      "explanation": "The correct answer is: Electrons are shared. This matches the main idea of Covalent Bonding: Sharing Electrons."
+      "explanation": "A Cl–Cl covalent bond is formed by sharing electrons."
     },
     {
       "id": "q2",
       "questionId": "q2",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Covalent bonds usually form between",
+      "question": "Which pair commonly forms a covalent compound?",
       "options": [
-        "metals only",
-        "nonmetals",
-        "a metal and a nonmetal only",
-        "noble gases only"
+        "Potassium and bromine",
+        "Sodium and chlorine",
+        "Magnesium and oxygen",
+        "Nitrogen and hydrogen"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: nonmetals. This matches the main idea of Covalent Bonding: Sharing Electrons."
+      "correctAnswer": 3,
+      "explanation": "Nitrogen and hydrogen are both nonmetals and commonly share electrons."
     },
     {
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Water has the formula",
+      "question": "In methane, CH₄, how many hydrogen atoms are bonded to one carbon atom?",
       "options": [
-        "CO₂",
-        "NaCl",
-        "H₂O",
-        "MgO"
+        "One",
+        "Four",
+        "Two",
+        "Eight"
       ],
-      "correctAnswer": 2,
-      "explanation": "The correct answer is: H₂O. This matches the main idea of Covalent Bonding: Sharing Electrons."
+      "correctAnswer": 1,
+      "explanation": "The subscript 4 counts four hydrogen atoms per methane molecule."
     },
     {
       "id": "q4",
       "questionId": "q4",
       "type": "multiple-choice",
       "points": 10,
-      "question": "A molecule is usually associated with",
+      "question": "What is counted in one molecule of N₂?",
       "options": [
-        "covalent bonding",
-        "only metallic bonding",
-        "only ionic lattices",
-        "controlled variables"
+        "One nitrogen atom and one neutron",
+        "Two separate nitride ions",
+        "Two covalently bonded nitrogen atoms",
+        "Two oxygen atoms"
       ],
-      "correctAnswer": 0,
-      "explanation": "The correct answer is: covalent bonding. This matches the main idea of Covalent Bonding: Sharing Electrons."
+      "correctAnswer": 2,
+      "explanation": "N₂ is a nitrogen molecule containing two nitrogen atoms."
     },
     {
       "id": "q5",

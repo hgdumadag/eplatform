@@ -13,60 +13,60 @@
       "questionId": "q1",
       "type": "multiple-choice",
       "points": 10,
-      "question": "What is transferred in ionic bonding?",
+      "question": "Which statement describes formation of the ions in sodium chloride?",
       "options": [
-        "Protons",
-        "Neutrons",
-        "Electrons",
-        "Nuclei"
+        "Sodium gains an electron and chlorine loses one",
+        "Sodium loses an electron and chlorine gains one",
+        "Each atom loses a proton",
+        "The atoms form neutral pairs by sharing two electrons equally"
       ],
-      "correctAnswer": 2,
-      "explanation": "The correct answer is: Electrons. This matches the main idea of Ionic Bonding: The Story of Sodium Chloride."
+      "correctAnswer": 1,
+      "explanation": "Electron transfer produces Na⁺ and Cl⁻."
     },
     {
       "id": "q2",
       "questionId": "q2",
       "type": "multiple-choice",
       "points": 10,
-      "question": "In NaCl, sodium becomes",
+      "question": "Which species has one fewer electron than neutral sodium?",
       "options": [
-        "Na⁺",
+        "Cl⁻",
         "Na⁻",
-        "Cl⁺",
-        "Cl⁻"
+        "Neutral Na",
+        "Na⁺"
       ],
-      "correctAnswer": 0,
-      "explanation": "The correct answer is: Na⁺. This matches the main idea of Ionic Bonding: The Story of Sodium Chloride."
+      "correctAnswer": 3,
+      "explanation": "Sodium’s positive charge reflects the loss of one electron."
     },
     {
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Ionic bonds usually form between",
+      "question": "Which pair most commonly forms an ionic compound?",
       "options": [
-        "two metals",
-        "metal and nonmetal",
-        "two noble gases",
-        "two identical atoms only"
+        "Carbon and oxygen",
+        "Hydrogen and nitrogen",
+        "Potassium and bromine",
+        "Fluorine and fluorine"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: metal and nonmetal. This matches the main idea of Ionic Bonding: The Story of Sodium Chloride."
+      "correctAnswer": 2,
+      "explanation": "A metal and a nonmetal commonly form an ionic compound."
     },
     {
       "id": "q4",
       "questionId": "q4",
       "type": "multiple-choice",
       "points": 10,
-      "question": "What holds Na⁺ and Cl⁻ together?",
+      "question": "Why do neighboring sodium and chloride ions attract?",
       "options": [
-        "Gravity only",
-        "Opposite-charge attraction",
-        "Shared protons",
-        "Melting"
+        "Their charges are opposite",
+        "Both ions carry a positive charge",
+        "Both ions are electrically neutral",
+        "Only one ion has any mass"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: Opposite-charge attraction. This matches the main idea of Ionic Bonding: The Story of Sodium Chloride."
+      "correctAnswer": 0,
+      "explanation": "Electrostatic forces attract oppositely charged ions."
     },
     {
       "id": "q5",

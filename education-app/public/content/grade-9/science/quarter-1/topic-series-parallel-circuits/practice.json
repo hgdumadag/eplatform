@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of series and parallel circuits?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: compare series and parallel circuit paths.",
+      "question": "Which circuit gives charges only one path around it?",
+      "correctAnswer": 2,
+      "explanation": "A series circuit uses one continuous path.",
       "points": 12,
       "options": [
-        "Compare series and parallel circuit paths",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "An open circuit",
+        "Parallel",
+        "Series",
+        "A disconnected battery alone"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Series and Parallel Circuits?",
+      "question": "Two branch currents are 0.2 A and 0.3 A. What current enters the junction?",
       "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "explanation": "The entering current equals the total leaving current.",
       "points": 12,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "0.5 A",
+        "0.1 A",
+        "0.06 A",
+        "0.25 A"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of series and parallel circuits.",
+      "question": "In 1–2 sentences, explain one everyday example of series and parallel circuits.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 13
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
-      "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "question": "In a series circuit, where could one switch interrupt the entire loop?",
+      "correctAnswer": 1,
+      "explanation": "Opening any part of the single loop interrupts it.",
       "points": 13,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "Only at the positive terminal",
+        "At any point in the only path",
+        "Only at the negative terminal",
+        "In a branch that does not connect"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
-      "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "question": "What does a junction in a parallel circuit allow?",
+      "correctAnswer": 3,
+      "explanation": "A junction connects separate paths to the rest of the circuit.",
       "points": 13,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "Electrons to stop carrying charge",
+        "Voltage to disappear in every branch",
+        "A battery to operate without a source",
+        "Current to divide among complete paths"
       ]
     }
   ]

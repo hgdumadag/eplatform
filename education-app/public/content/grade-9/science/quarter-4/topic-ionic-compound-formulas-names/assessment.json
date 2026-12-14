@@ -13,60 +13,60 @@
       "questionId": "q1",
       "type": "multiple-choice",
       "points": 10,
-      "question": "What formula balances Mg²⁺ and Cl⁻?",
+      "question": "Which formula balances Ca²⁺ and F⁻?",
       "options": [
-        "MgCl",
-        "MgCl₂",
-        "Mg₂Cl",
-        "Mg₂Cl₂"
+        "Ca₂F₃",
+        "Ca₂F",
+        "CaF",
+        "CaF₂"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: MgCl₂. This matches the main idea of Writing Formulas and Names of Ionic Compounds."
+      "correctAnswer": 3,
+      "explanation": "One +2 ion balances two –1 ions."
     },
     {
       "id": "q2",
       "questionId": "q2",
       "type": "multiple-choice",
       "points": 10,
-      "question": "What is the name of MgO?",
+      "question": "What is the name of CaO?",
       "options": [
-        "Magnesium oxygen",
-        "Magnesium oxide",
-        "Manganese oxide",
-        "Magnesium chloride"
+        "Calcium chloride",
+        "Calcium oxide",
+        "Calcium peroxide",
+        "Carbon monoxide"
       ],
       "correctAnswer": 1,
-      "explanation": "The correct answer is: Magnesium oxide. This matches the main idea of Writing Formulas and Names of Ionic Compounds."
+      "explanation": "Ca is calcium and O²⁻ is oxide."
     },
     {
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Why are ionic formulas neutral?",
+      "question": "Which sum describes one formula unit of Na₂O?",
       "options": [
-        "They have no atoms",
-        "Positive and negative charges balance",
-        "Only metals are present",
-        "Electrons disappear"
+        "(+2) + (−1) = 0",
+        "(+1) + (−2) = 0",
+        "(+1) + (+1) + (−2) = 0",
+        "(+1) + (+1) + (−1) = 0"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: Positive and negative charges balance. This matches the main idea of Writing Formulas and Names of Ionic Compounds."
+      "correctAnswer": 2,
+      "explanation": "Two sodium ions balance one oxide ion."
     },
     {
       "id": "q4",
       "questionId": "q4",
       "type": "multiple-choice",
       "points": 10,
-      "question": "In NaCl, the ion ratio is",
+      "question": "What is the cation-to-anion ratio in Al₂O₃?",
       "options": [
+        "2:3",
+        "3:2",
         "1:1",
-        "1:2",
-        "2:1",
-        "2:3"
+        "1:3"
       ],
       "correctAnswer": 0,
-      "explanation": "The correct answer is: 1:1. This matches the main idea of Writing Formulas and Names of Ionic Compounds."
+      "explanation": "The subscripts give two aluminum ions for every three oxide ions."
     },
     {
       "id": "q5",

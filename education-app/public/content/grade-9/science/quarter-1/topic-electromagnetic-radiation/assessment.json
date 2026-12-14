@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of electromagnetic radiation?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: describe em radiation as energy from vibrating charges.",
+      "question": "A spacecraft receives a signal across empty space. Which description fits the signal?",
+      "correctAnswer": 1,
+      "explanation": "Electromagnetic radiation does not need a material medium.",
       "points": 8,
       "options": [
-        "Describe EM radiation as energy from vibrating charges",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "Air molecules carry the disturbance",
+        "Oscillating electric and magnetic fields can travel through vacuum",
+        "A liquid carries the disturbance",
+        "A solid rod transmits the vibration"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Electromagnetic Radiation?",
+      "question": "A wave travels to the right and its electric field oscillates vertically. What does this illustrate?",
       "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "explanation": "Transverse oscillations are perpendicular to the direction of wave motion.",
       "points": 8,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "Its electric oscillation is transverse to its travel",
+        "Its electric oscillation follows its travel direction",
+        "Its electric field does not change",
+        "The wave carries matter to the right"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of electromagnetic radiation.",
+      "question": "In 1–2 sentences, explain one everyday example of electromagnetic radiation.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 8
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
-      "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "question": "A lamp illuminates a dark panel. What shows that radiation transfers energy?",
+      "correctAnswer": 3,
+      "explanation": "Absorbed electromagnetic energy can increase thermal energy.",
       "points": 8,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "The panel must emit only radio waves",
+        "The panel loses all its mass",
+        "The light can only move through sound",
+        "The panel warms when it absorbs light"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
-      "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "question": "Two EM waves in vacuum have different frequencies. Which statement about speed is correct?",
+      "correctAnswer": 2,
+      "explanation": "All electromagnetic waves have the same speed in a vacuum.",
       "points": 8,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "The longer wave always travels faster",
+        "The higher-frequency wave always travels faster",
+        "They travel at the same speed",
+        "Only the visible wave travels in vacuum"
       ]
     },
     {
@@ -126,15 +126,15 @@
       "id": "q11",
       "questionId": "q11",
       "type": "multiple-choice",
-      "question": "If a diagram for Electromagnetic Radiation has arrows, what should you check first?",
-      "correctAnswer": 0,
-      "explanation": "Arrows have meaning only when you know what they represent.",
+      "question": "A sound pulse and a light pulse travel toward a vacuum chamber. Which pulse can cross the empty region?",
+      "correctAnswer": 1,
+      "explanation": "Light is electromagnetic, while sound needs vibrating matter.",
       "points": 9,
       "options": [
-        "What each arrow represents and which object or wave it acts on",
-        "Only the arrow color",
-        "Whether the page has many words",
-        "Whether the answer is the longest option"
+        "Only the sound pulse",
+        "Only the light pulse",
+        "Both pulses",
+        "Neither pulse"
       ]
     },
     {

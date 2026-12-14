@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of electromagnetic spectrum?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: list the major parts of the electromagnetic spectrum.",
+      "question": "Which end of the spectrum contains the lowest-frequency waves?",
+      "correctAnswer": 3,
+      "explanation": "Radio lies at the low-frequency end.",
       "points": 12,
       "options": [
-        "List the major parts of the electromagnetic spectrum",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "Ultraviolet",
+        "Gamma",
+        "X-ray",
+        "Radio"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing The Electromagnetic Spectrum?",
-      "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "question": "Which band is just beyond visible red at lower frequencies?",
+      "correctAnswer": 1,
+      "explanation": "Infrared is lower in frequency than visible red.",
       "points": 12,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "Ultraviolet",
+        "Infrared",
+        "X-rays",
+        "Gamma rays"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of electromagnetic spectrum.",
+      "question": "In 1–2 sentences, explain one everyday example of electromagnetic spectrum.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 13
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
+      "question": "Which has the greatest frequency among these?",
       "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "explanation": "Gamma rays have the highest frequencies among these bands.",
       "points": 13,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "Gamma rays",
+        "Radio waves",
+        "Infrared",
+        "Visible red"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
-      "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "question": "Which change goes with increasing wavelength in vacuum?",
+      "correctAnswer": 2,
+      "explanation": "For all EM waves in vacuum, speed is constant.",
       "points": 13,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "Wave speed decreases",
+        "Frequency increases",
+        "Frequency decreases",
+        "Wave speed increases"
       ]
     }
   ]

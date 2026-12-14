@@ -16,9 +16,14 @@ import type {
   FreeTextGradingResponse,
   LessonExamData,
 } from '../types';
+import { getExamChoiceOrder } from '../utils/examChoiceOrder';
 import { buildLessonKey } from '../utils/lessonKey';
 import { RichContentRenderer } from './rich-content/RichContentRenderer';
 import './ExamViewer.css';
+
+function newChoiceSeed() {
+  return Math.floor(Math.random() * 2 ** 32);
+}
 
 export function ExamViewer() {
   const { grade, subject, quarter, topicName } = useParams();
@@ -32,7 +37,9 @@ export function ExamViewer() {
   const [submitted, setSubmitted] = useState(false);
   const [score, setScore] = useState<number | null>(null);
   const [questionResults, setQuestionResults] = useState<Record<string, ExamQuestionResult>>({});
-  const [startTime] = useState<number>(Date.now());
+  const [startTime, setStartTime] = useState<number>(Date.now);
+  const [choiceSeed, setChoiceSeed] = useState(newChoiceSeed);
+  const grade9ChoiceSeed = Number(grade) === 9 ? choiceSeed : null;
   const [showExplanations, setShowExplanations] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
@@ -189,6 +196,8 @@ export function ExamViewer() {
   };
 
   const handleRetry = () => {
+    setChoiceSeed(newChoiceSeed());
+    setStartTime(Date.now());
     setAnswers({});
     setSubmitted(false);
     setScore(null);
@@ -286,7 +295,7 @@ export function ExamViewer() {
                     {/* Multiple Choice Review */}
                     {question.type === 'multiple-choice' && question.options && (
                       <div className="options-review">
-                        {question.options.map((option, optIndex) => {
+                        {getExamChoiceOrder(question.options, question.question, questionId, grade9ChoiceSeed).map((optIndex) => {
                           const isUserAnswer = userAnswer === optIndex;
                           const isCorrectAnswer = question.correctAnswer === optIndex;
 
@@ -301,7 +310,7 @@ export function ExamViewer() {
                               {isUserAnswer && !isCorrectAnswer && <span className="wrong-marker">✗ </span>}
                               <div className="option-text">
                                 <RichContentRenderer
-                                  markdown={option}
+                                  markdown={question.options?.[optIndex] ?? ''}
                                   lessonKey={lessonId}
                                   context="exam-option"
                                   interactionMode={resultsInteractionMode}
@@ -419,7 +428,7 @@ export function ExamViewer() {
               {/* Multiple Choice */}
               {question.type === 'multiple-choice' && question.options && (
                 <div className="options">
-                  {question.options.map((option, optIndex) => (
+                  {getExamChoiceOrder(question.options, question.question, questionId, grade9ChoiceSeed).map((optIndex) => (
                     <label key={optIndex} className="option">
                       <input
                         type="radio"
@@ -430,7 +439,7 @@ export function ExamViewer() {
                       />
                       <div className="option-text">
                         <RichContentRenderer
-                          markdown={option}
+                          markdown={question.options?.[optIndex] ?? ''}
                           lessonKey={lessonId}
                           context="exam-option"
                           interactionMode={takingInteractionMode}

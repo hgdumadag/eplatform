@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of series and parallel circuits?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: compare series and parallel circuit paths.",
+      "question": "A virtual circuit has two bulbs in parallel. One bulb is removed without damaging the other branch. What happens to the other bulb?",
+      "correctAnswer": 3,
+      "explanation": "The remaining complete path still carries current.",
       "points": 8,
       "options": [
-        "Compare series and parallel circuit paths",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "It changes into a series circuit",
+        "It goes out because both bulbs share only one path",
+        "It flashes once because the battery discharges",
+        "It stays lit because its branch is closed"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Series and Parallel Circuits?",
-      "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "question": "Two bulbs are connected in a single series loop. What happens if one bulb is removed?",
+      "correctAnswer": 2,
+      "explanation": "Removing one bulb opens the only current path.",
       "points": 8,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "The other bulb becomes brighter",
+        "Only the removed bulb goes dark",
+        "Both go dark",
+        "The battery voltage immediately doubles"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of series and parallel circuits.",
+      "question": "In 1–2 sentences, explain one everyday example of series and parallel circuits.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 8
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
+      "question": "Two bulbs are connected in parallel across an ideal 6 V source. What voltage is across each bulb?",
       "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "explanation": "Each parallel branch connects across the same pair of supply terminals.",
       "points": 8,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "6 V",
+        "3 V",
+        "12 V",
+        "0 V"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
-      "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "question": "Where should a switch go to control only one bulb in a parallel circuit?",
+      "correctAnswer": 1,
+      "explanation": "A switch in one branch interrupts only its branch.",
       "points": 8,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "In the wire shared before the branches split",
+        "In that bulb’s branch",
+        "In the wire shared after the branches join",
+        "In the other bulb’s branch"
       ]
     },
     {
@@ -118,7 +118,7 @@
       "questionId": "q10",
       "type": "short-answer",
       "question": "What is one misconception about series and parallel circuits that you should avoid?",
-      "correctAnswer": "Parallel circuits are not \u201cweaker\u201d because current splits. Each branch can receive the source voltage, while total current depends on the branch loads.",
+      "correctAnswer": "Parallel circuits are not “weaker” because current splits. Each branch can receive the source voltage, while total current depends on the branch loads.",
       "explanation": "The misconception alert in the lesson identifies a common incorrect idea.",
       "points": 9
     },
@@ -126,15 +126,15 @@
       "id": "q11",
       "questionId": "q11",
       "type": "multiple-choice",
-      "question": "If a diagram for Series and Parallel Circuits has arrows, what should you check first?",
-      "correctAnswer": 0,
-      "explanation": "Arrows have meaning only when you know what they represent.",
+      "question": "In a series circuit, which quantity is the same through both bulbs in steady operation?",
+      "correctAnswer": 3,
+      "explanation": "A single path carries the same current through each component.",
       "points": 9,
       "options": [
-        "What each arrow represents and which object or wave it acts on",
-        "Only the arrow color",
-        "Whether the page has many words",
-        "Whether the answer is the longest option"
+        "Voltage regardless of bulb type",
+        "Resistance",
+        "Power regardless of bulb type",
+        "Current"
       ]
     },
     {

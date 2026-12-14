@@ -13,60 +13,60 @@
       "questionId": "q1",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Which observation is strongest evidence that a new substance may have formed?",
+      "question": "Sugar dissolves in water; another sample develops a persistent new solid when mixed. Which observation is stronger evidence of reaction?",
       "options": [
-        "A candle is cut in half",
-        "Ice melts",
-        "A solid appears after two clear liquids are mixed",
-        "Water is poured into another cup"
+        "Formation of a new solid on mixing",
+        "Sugar disappearing into solution",
+        "The liquid level staying nearly the same",
+        "The cup staying the same shape"
       ],
-      "correctAnswer": 2,
-      "explanation": "The correct answer is: A solid appears after two clear liquids are mixed. This matches the main idea of Evidence of a Chemical Change."
+      "correctAnswer": 0,
+      "explanation": "A precipitate can indicate a new substance, while dissolving alone need not."
     },
     {
       "id": "q2",
       "questionId": "q2",
       "type": "multiple-choice",
       "points": 10,
-      "question": "What does cloudy limewater usually show?",
+      "question": "A gas makes limewater cloudy in a teacher’s demonstration. Which gas is supported by this observation?",
       "options": [
-        "Oxygen was removed",
-        "Carbon dioxide formed calcium carbonate",
-        "The water evaporated",
-        "Salt dissolved completely"
+        "Nitrogen",
+        "Carbon dioxide",
+        "Oxygen",
+        "Helium"
       ],
       "correctAnswer": 1,
-      "explanation": "The correct answer is: Carbon dioxide formed calcium carbonate. This matches the main idea of Evidence of a Chemical Change."
+      "explanation": "Carbon dioxide forms solid calcium carbonate in limewater."
     },
     {
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Which action improves reliability?",
+      "question": "Which change improves confidence that an observation repeats?",
       "options": [
-        "Changing many variables at once",
-        "Repeating trials",
-        "Skipping measurements",
-        "Using only one observation"
+        "Record only the result you expect",
+        "Change the quantities on every trial",
+        "Repeat with the same measured quantities and conditions",
+        "Use observations from one unmeasured trial"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: Repeating trials. This matches the main idea of Evidence of a Chemical Change."
+      "correctAnswer": 2,
+      "explanation": "Repetition under consistent conditions tests reliability."
     },
     {
       "id": "q4",
       "questionId": "q4",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Which is usually a physical change by itself?",
+      "question": "A tray of ice turns into water at room temperature. What shows that this is usually physical?",
       "options": [
-        "Forming a precipitate",
-        "Rusting iron",
-        "Melting ice",
-        "Burning paper"
+        "The total amount of matter doubles",
+        "The melting creates oxygen atoms",
+        "The water is necessarily a new compound",
+        "The substance is still H₂O"
       ],
-      "correctAnswer": 2,
-      "explanation": "The correct answer is: Melting ice. This matches the main idea of Evidence of a Chemical Change."
+      "correctAnswer": 3,
+      "explanation": "Melting changes physical state, not chemical identity."
     },
     {
       "id": "q5",

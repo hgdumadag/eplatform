@@ -28,7 +28,7 @@
       "question": "$\\triangle ABC \\sim \\triangle XYZ$. If $AB = 5$, $XY = 8$, $BC = 15$, and $YZ = x$, which equation should be used?",
       "options": [
         "$\\dfrac{5}{8} = \\dfrac{15}{x}$",
-        "$\\dfrac{5}{15} = \\dfrac{8}{x}$",
+        "$\\dfrac{5}{8} = \\dfrac{8}{x}$",
         "$\\dfrac{5}{x} = \\dfrac{15}{8}$",
         "$\\dfrac{5}{8} = \\dfrac{x}{15}$"
       ],

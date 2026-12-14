@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of inertia?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: identify inertia as resistance to changes in motion.",
+      "question": "A low-friction cart is already rolling. The net force becomes zero. What happens?",
+      "correctAnswer": 3,
+      "explanation": "Zero net force means zero acceleration, not zero speed.",
       "points": 8,
       "options": [
-        "Identify inertia as resistance to changes in motion",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "It must turn around",
+        "It stops immediately",
+        "It speeds up constantly",
+        "It keeps moving at constant velocity"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Newton's First Law: Inertia?",
-      "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "question": "A bus slows suddenly and a standing passenger tends to move forward relative to it. Why?",
+      "correctAnswer": 1,
+      "explanation": "Inertia is resistance to a change in velocity.",
       "points": 8,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "Gravity points forward briefly",
+        "The passenger’s body tends to continue its original motion",
+        "The floor reverses gravity",
+        "The passenger gains mass"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of inertia.",
+      "question": "In 1–2 sentences, explain one everyday example of inertia.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 8
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
+      "question": "A stationary crate is pulled left and right with equal forces. What happens?",
       "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "explanation": "Equal opposite horizontal forces cancel.",
       "points": 8,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "It remains stationary if the net force is zero",
+        "It accelerates toward the last force applied",
+        "It accelerates toward the heavier rope",
+        "It must slide sideways"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
-      "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "question": "Which would be harder to start moving under the same net push?",
+      "correctAnswer": 2,
+      "explanation": "The cart with the greatest mass has the greatest inertia.",
       "points": 8,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "A 2 kg cart",
+        "A 5 kg cart",
+        "A 10 kg cart",
+        "All are equally hard to accelerate"
       ]
     },
     {
@@ -126,15 +126,15 @@
       "id": "q11",
       "questionId": "q11",
       "type": "multiple-choice",
-      "question": "If a diagram for Newton's First Law: Inertia has arrows, what should you check first?",
-      "correctAnswer": 0,
-      "explanation": "Arrows have meaning only when you know what they represent.",
+      "question": "A rolling ball slows on a rough floor. Why does this not contradict the first law?",
+      "correctAnswer": 3,
+      "explanation": "The first law describes motion when net force is zero.",
       "points": 9,
       "options": [
-        "What each arrow represents and which object or wave it acts on",
-        "Only the arrow color",
-        "Whether the page has many words",
-        "Whether the answer is the longest option"
+        "The ball is not affected by external forces",
+        "The ball’s inertia disappears",
+        "A moving object must slow even with no force",
+        "The floor exerts a net force opposing motion"
       ]
     },
     {
