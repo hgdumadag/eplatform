@@ -13,60 +13,60 @@
       "questionId": "q1",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Which substance is most likely metallic?",
+      "question": "A solid conducts electricity and can be bent into a sheet. Which model best fits?",
       "options": [
-        "Sugar crystal",
-        "Copper wire",
-        "Table salt",
-        "Carbon dioxide gas"
+        "Ionic with immobile solid ions",
+        "Typical molecular covalent",
+        "Metallic",
+        "A mixture known to contain only gases"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: Copper wire. This matches the main idea of Comparing the Properties of Ionic, Covalent, and Metallic Substances."
+      "correctAnswer": 2,
+      "explanation": "Mobile electrons and deformable layers explain these properties."
     },
     {
       "id": "q2",
       "questionId": "q2",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Why does solid NaCl not conduct well?",
+      "question": "A solid does not conduct, but its melt does. Which explanation best fits an ionic solid?",
       "options": [
-        "It has no atoms",
-        "Its ions are locked in place",
-        "Its electrons are all gone",
-        "It is covalent"
+        "Ions become mobile when melted",
+        "Electrons cease to exist on melting",
+        "Melting converts all ions into uncharged molecules",
+        "Melting removes all charged particles"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: Its ions are locked in place. This matches the main idea of Comparing the Properties of Ionic, Covalent, and Metallic Substances."
+      "correctAnswer": 0,
+      "explanation": "The charged ions can move in the melt."
     },
     {
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Which bonding type often forms small individual molecules?",
+      "question": "A sample boils at a low temperature and does not conduct in its pure liquid state. Which model best fits the evidence?",
       "options": [
-        "Covalent",
-        "Metallic",
-        "Ionic only",
-        "All are the same"
+        "A lattice that conducts in every state",
+        "A typical metallic lattice",
+        "An ionic melt with freely moving ions",
+        "A substance made of small neutral molecules"
       ],
-      "correctAnswer": 0,
-      "explanation": "The correct answer is: Covalent. This matches the main idea of Comparing the Properties of Ionic, Covalent, and Metallic Substances."
+      "correctAnswer": 3,
+      "explanation": "Small molecular substances often have weaker intermolecular attractions and few charge carriers."
     },
     {
       "id": "q4",
       "questionId": "q4",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Which property is typical of many metals?",
+      "question": "Which observation would help distinguish a metal strip from a brittle ionic crystal at room temperature?",
       "options": [
-        "Conducts electricity as a solid",
-        "Always brittle like salt",
-        "Never conducts heat",
-        "Always low melting"
+        "Both samples occupy space",
+        "The strip conducts as a solid and bends",
+        "Both appear dry",
+        "Both have measurable mass"
       ],
-      "correctAnswer": 0,
-      "explanation": "The correct answer is: Conducts electricity as a solid. This matches the main idea of Comparing the Properties of Ionic, Covalent, and Metallic Substances."
+      "correctAnswer": 1,
+      "explanation": "Conductivity and malleability are useful distinguishing properties."
     },
     {
       "id": "q5",

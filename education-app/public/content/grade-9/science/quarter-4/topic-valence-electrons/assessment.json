@@ -13,60 +13,60 @@
       "questionId": "q1",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Where are valence electrons located?",
+      "question": "Why do the outer-shell electrons matter when atoms form bonds?",
       "options": [
-        "In the nucleus",
-        "In the outermost shell",
-        "Only between protons",
-        "Outside the atom but not in shells"
+        "They are the electrons most often shared or transferred",
+        "They fix the number of protons",
+        "They cannot interact with other atoms",
+        "They are always in the innermost shell"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: In the outermost shell. This matches the main idea of Valence Electrons Revisited."
+      "correctAnswer": 0,
+      "explanation": "Valence electrons are the ones mainly involved in bonding."
     },
     {
       "id": "q2",
       "questionId": "q2",
       "type": "multiple-choice",
       "points": 10,
-      "question": "How many valence electrons does oxygen have?",
+      "question": "A neutral atom has shell counts 2, 8, 7. How many valence electrons does it have?",
       "options": [
-        "2",
-        "6",
-        "8",
-        "16"
+        "Seventeen",
+        "Two",
+        "Eight",
+        "Seven"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: 6. This matches the main idea of Valence Electrons Revisited."
+      "correctAnswer": 3,
+      "explanation": "The outer occupied shell contains seven electrons."
     },
     {
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Which group usually has 1 valence electron?",
+      "question": "A main-group atom with one valence electron is likely in which group?",
       "options": [
-        "Group 1",
         "Group 2",
-        "Group 16",
+        "Group 1",
+        "Group 17",
         "Group 18"
       ],
-      "correctAnswer": 0,
-      "explanation": "The correct answer is: Group 1. This matches the main idea of Valence Electrons Revisited."
+      "correctAnswer": 1,
+      "explanation": "Main-group Group 1 elements have one valence electron."
     },
     {
       "id": "q4",
       "questionId": "q4",
       "type": "multiple-choice",
       "points": 10,
-      "question": "What is an octet?",
+      "question": "A neutral atom has six valence electrons. How many more would complete an eight-electron outer shell?",
       "options": [
-        "Eight protons",
-        "Eight valence electrons",
-        "Eight atoms",
-        "Eight compounds"
+        "Six",
+        "One",
+        "Two",
+        "Eight"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: Eight valence electrons. This matches the main idea of Valence Electrons Revisited."
+      "correctAnswer": 2,
+      "explanation": "Eight minus six is two."
     },
     {
       "id": "q5",

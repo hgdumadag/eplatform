@@ -13,60 +13,60 @@
       "questionId": "q1",
       "type": "multiple-choice",
       "points": 10,
-      "question": "What happens when an atom loses electrons?",
+      "question": "A neutral atom with 17 electrons gains one electron. What charge does it acquire?",
       "options": [
-        "It becomes more positive",
-        "It becomes more negative",
-        "It becomes a proton",
-        "It stops being matter"
+        "0",
+        "+1",
+        "−2",
+        "−1"
       ],
-      "correctAnswer": 0,
-      "explanation": "The correct answer is: It becomes more positive. This matches the main idea of Ions: Losing and Gaining Electrons."
+      "correctAnswer": 3,
+      "explanation": "There is now one more electron than proton."
     },
     {
       "id": "q2",
       "questionId": "q2",
       "type": "multiple-choice",
       "points": 10,
-      "question": "A negative ion is called a/an",
+      "question": "Which describes an anion?",
       "options": [
-        "cation",
-        "anion",
-        "neutron",
-        "molecule"
+        "It has more protons than electrons",
+        "It has more electrons than protons",
+        "It has no nucleus",
+        "Its proton and electron counts must be equal"
       ],
       "correctAnswer": 1,
-      "explanation": "The correct answer is: anion. This matches the main idea of Ions: Losing and Gaining Electrons."
+      "explanation": "A net negative charge comes from excess electrons."
     },
     {
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Which ion forms when Mg loses two electrons?",
+      "question": "Which ion forms when a neutral calcium atom loses two electrons?",
       "options": [
-        "Mg⁻",
-        "Mg²⁺",
-        "Mg²⁻",
-        "MgCl₂"
+        "Ca⁺",
+        "Ca²⁻",
+        "Ca²⁺",
+        "Ca⁻"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: Mg²⁺. This matches the main idea of Ions: Losing and Gaining Electrons."
+      "correctAnswer": 2,
+      "explanation": "Losing two negative charges leaves a +2 ion."
     },
     {
       "id": "q4",
       "questionId": "q4",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Which type of element often forms positive ions?",
+      "question": "Which atom most commonly forms a cation in a simple ionic compound?",
       "options": [
-        "Metals",
-        "Noble gases only",
-        "Nonmetals only",
-        "All liquids"
+        "Sodium",
+        "Chlorine",
+        "Oxygen",
+        "Fluorine"
       ],
       "correctAnswer": 0,
-      "explanation": "The correct answer is: Metals. This matches the main idea of Ions: Losing and Gaining Electrons."
+      "explanation": "Sodium commonly loses one valence electron to form Na⁺."
     },
     {
       "id": "q5",

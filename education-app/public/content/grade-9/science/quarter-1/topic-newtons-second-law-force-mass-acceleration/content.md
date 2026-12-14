@@ -114,3 +114,21 @@ Newton's Second Law: Force, Mass, and Acceleration is part of Grade 9 Quarter 1 
 
 > [!PRACTICE]
 > Complete `practice.json` first. Review every explanation, then take `assessment.json` when you can explain the diagrams without help.
+
+## Mission: Robot Cart Rescue
+
+Your delivery cart must carry a heavier load without accelerating too sharply. You have two motor settings and no real robot is needed.
+
+1. **Predict.** What happens to acceleration if the cargo raises the total mass from 1 kg to 2 kg while net force stays at 4 N? Explain before opening the table.
+2. **Test.** Compare runs A and B. Then use B and C to find what changes when mass stays fixed and net force changes.
+3. **Decide.** For a 2 kg loaded cart, choose a setting that gives 2 m/s² of acceleration. Cite a pair of values from the table and check it with $a = F_{net}/m$.
+
+```interactive
+{
+  "spec": "interactives/robot-cart-rescue.json",
+  "mode": "auto",
+  "title": "Robot Cart Rescue"
+}
+```
+
+**Explain it to a teammate:** Why isn’t “a stronger motor makes the cart faster” enough information to predict its acceleration? Name one other variable you need.

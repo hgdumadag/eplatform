@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of current, voltage, and resistance?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: define current, voltage, and resistance.",
+      "question": "A virtual 6 V source is connected across a 3 Ω resistor. What current flows?",
+      "correctAnswer": 2,
+      "explanation": "Ohm’s law gives 6 V ÷ 3 Ω = 2 A.",
       "points": 8,
       "options": [
-        "Define current, voltage, and resistance",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "3 A",
+        "0.5 A",
+        "2 A",
+        "18 A"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Current, Voltage, and Resistance?",
+      "question": "The voltage across a fixed 4 Ω resistor rises from 4 V to 8 V. What happens to current?",
       "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "explanation": "Current is proportional to voltage when resistance stays fixed.",
       "points": 8,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "It doubles",
+        "It halves",
+        "It stays the same",
+        "It quadruples"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of current, voltage, and resistance.",
+      "question": "In 1–2 sentences, explain one everyday example of current, voltage, and resistance.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 8
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
-      "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "question": "Two circuits have the same voltage. Their resistors are 2 Ω and 6 Ω. Which draws more current?",
+      "correctAnswer": 3,
+      "explanation": "At fixed voltage a smaller resistance allows more current.",
       "points": 8,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "Neither draws current",
+        "The 6 Ω circuit",
+        "Both draw the same current",
+        "The 2 Ω circuit"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
-      "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "question": "Which reading is a measure of energy transferred per unit charge?",
+      "correctAnswer": 1,
+      "explanation": "Voltage is energy transferred per unit charge.",
       "points": 8,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "9 A",
+        "9 V",
+        "9 Ω",
+        "9 W"
       ]
     },
     {
@@ -126,15 +126,15 @@
       "id": "q11",
       "questionId": "q11",
       "type": "multiple-choice",
-      "question": "If a diagram for Current, Voltage, and Resistance has arrows, what should you check first?",
-      "correctAnswer": 0,
-      "explanation": "Arrows have meaning only when you know what they represent.",
+      "question": "A fixed resistor carries 3 A when 12 V is across it. What is its resistance?",
+      "correctAnswer": 2,
+      "explanation": "Rearrange Ohm’s law: resistance equals voltage divided by current.",
       "points": 9,
       "options": [
-        "What each arrow represents and which object or wave it acts on",
-        "Only the arrow color",
-        "Whether the page has many words",
-        "Whether the answer is the longest option"
+        "9 Ω",
+        "0.25 Ω",
+        "4 Ω",
+        "36 Ω"
       ]
     },
     {

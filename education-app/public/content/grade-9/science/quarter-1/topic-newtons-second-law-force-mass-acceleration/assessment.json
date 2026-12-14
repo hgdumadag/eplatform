@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of force, mass, and acceleration?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: describe acceleration as caused by a net force.",
+      "question": "A 3 kg delivery cart needs to accelerate forward at 2 m/s². Friction pushes backward with 3 N. What forward force must the motor provide?",
+      "correctAnswer": 1,
+      "explanation": "The required net force is 6 N forward; adding the opposing 3 N gives 9 N of motor force.",
       "points": 8,
       "options": [
-        "Describe acceleration as caused by a net force",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "3 N",
+        "9 N",
+        "6 N",
+        "12 N"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Newton's Second Law: Force, Mass, and Acceleration?",
+      "question": "A 2 kg cart is pushed with 10 N east while another push gives 4 N west. What is its acceleration?",
       "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "explanation": "Net force is 6 N east; divide by 2 kg.",
       "points": 8,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "3 m/s² east",
+        "7 m/s² east",
+        "3 m/s² west",
+        "6 m/s² east"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of force, mass, and acceleration.",
+      "question": "In 1–2 sentences, explain one everyday example of force, mass, and acceleration.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 8
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
-      "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "question": "Which setup gives the greatest acceleration?",
+      "correctAnswer": 3,
+      "explanation": "Compare F/m: the first setup gives 3 m/s², greater than the others.",
       "points": 8,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "3 N net force on 3 kg",
+        "6 N net force on 3 kg",
+        "4 N net force on 2 kg",
+        "6 N net force on 2 kg"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
-      "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "question": "An object’s acceleration doubles while its mass stays fixed. What changes?",
+      "correctAnswer": 2,
+      "explanation": "For fixed mass, net force is proportional to acceleration.",
       "points": 8,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "The net force stays the same",
+        "The net force halves",
+        "The net force doubles",
+        "The net force quadruples"
       ]
     },
     {
@@ -126,15 +126,15 @@
       "id": "q11",
       "questionId": "q11",
       "type": "multiple-choice",
-      "question": "If a diagram for Newton's Second Law: Force, Mass, and Acceleration has arrows, what should you check first?",
-      "correctAnswer": 0,
-      "explanation": "Arrows have meaning only when you know what they represent.",
+      "question": "An upward force of 15 N acts on a 1 kg object that weighs 10 N. What is the acceleration?",
+      "correctAnswer": 1,
+      "explanation": "Subtract the downward weight from the upward applied force, then divide by mass.",
       "points": 9,
       "options": [
-        "What each arrow represents and which object or wave it acts on",
-        "Only the arrow color",
-        "Whether the page has many words",
-        "Whether the answer is the longest option"
+        "15 m/s² upward",
+        "5 m/s² upward",
+        "10 m/s² downward",
+        "25 m/s² upward"
       ]
     },
     {

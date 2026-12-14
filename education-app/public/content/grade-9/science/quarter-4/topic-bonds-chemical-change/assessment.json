@@ -13,60 +13,60 @@
       "questionId": "q1",
       "type": "multiple-choice",
       "points": 10,
-      "question": "What two bond events happen in a chemical reaction?",
+      "question": "Hydrogen and oxygen form water in a model. What happens to the atoms?",
       "options": [
-        "Old bonds break and new bonds form",
-        "Atoms vanish and reappear",
-        "Only melting happens",
-        "Only physical shape changes"
+        "They become different elements",
+        "They convert entirely into heat",
+        "They are rearranged into new molecules",
+        "They triple in number"
       ],
-      "correctAnswer": 0,
-      "explanation": "The correct answer is: Old bonds break and new bonds form. This matches the main idea of Bonds and Chemical Change."
+      "correctAnswer": 2,
+      "explanation": "Chemical reactions rearrange atoms without changing their identities."
     },
     {
       "id": "q2",
       "questionId": "q2",
       "type": "multiple-choice",
       "points": 10,
-      "question": "What is a product?",
+      "question": "A reaction diagram shows AB + C → AC + B. Which bond is newly formed?",
       "options": [
-        "A starting substance",
-        "A substance formed in a reaction",
-        "A controlled variable",
-        "A measurement tool"
+        "A–C",
+        "A–B",
+        "B–C",
+        "C–C"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: A substance formed in a reaction. This matches the main idea of Bonds and Chemical Change."
+      "correctAnswer": 0,
+      "explanation": "A and C are paired in the products but were not paired in the reactants."
     },
     {
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Why do products often have new properties?",
+      "question": "Two reactants disappear as a solid product forms. Why can the product have different properties?",
       "options": [
-        "They are colder",
-        "Atoms are rearranged into new bonds",
-        "They always contain new elements",
-        "They are always gases"
+        "Its mass may be ignored even in a closed container",
+        "It must contain more atoms than the reactants combined",
+        "Chemical change creates new elements",
+        "Its atoms are connected and arranged differently"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: Atoms are rearranged into new bonds. This matches the main idea of Bonds and Chemical Change."
+      "correctAnswer": 3,
+      "explanation": "Changes in bonding and structure can produce different properties."
     },
     {
       "id": "q4",
       "questionId": "q4",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Which term means a starting substance?",
+      "question": "Which part of 2H₂ + O₂ → 2H₂O lists the reactants?",
       "options": [
-        "Product",
-        "Reactant",
-        "Precipitate",
-        "Variable"
+        "H₂O only",
+        "H₂ and O₂",
+        "H₂ and H₂O",
+        "O₂ and H₂O"
       ],
       "correctAnswer": 1,
-      "explanation": "The correct answer is: Reactant. This matches the main idea of Bonds and Chemical Change."
+      "explanation": "The reactants are on the left of the reaction arrow."
     },
     {
       "id": "q5",

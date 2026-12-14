@@ -27,12 +27,12 @@
       "type": "multiple-choice",
       "question": "In the standard transversal diagram, which pair is same-side interior?",
       "options": [
-        "$\\angle 4$ and $\\angle 6$",
+        "$\\angle 1$ and $\\angle 8$",
         "$\\angle 4$ and $\\angle 5$",
         "$\\angle 2$ and $\\angle 7$",
-        "$\\angle 1$ and $\\angle 8$"
+        "$\\angle 4$ and $\\angle 6$"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "Angles 4 and 6 are both between the two lines and on the same side of the transversal.",
       "points": 10
     },
@@ -41,12 +41,12 @@
       "type": "multiple-choice",
       "question": "Which description best matches alternate exterior angles?",
       "options": [
-        "Outside the two lines and on opposite sides of the transversal",
-        "Between the two lines and on the same side of the transversal",
         "Matching positions at different intersections",
+        "Between the two lines and on the same side of the transversal",
+        "Outside the two lines and on opposite sides of the transversal",
         "Adjacent angles at the same intersection"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Alternate exterior angles are exterior and on opposite sides of the transversal.",
       "points": 10
     },
@@ -71,12 +71,12 @@
       "type": "multiple-choice",
       "question": "Which pair is not one of the four special angle-pair types from this lesson?",
       "options": [
-        "$\\angle 1$ and $\\angle 6$",
         "$\\angle 1$ and $\\angle 5$",
+        "$\\angle 1$ and $\\angle 6$",
         "$\\angle 3$ and $\\angle 6$",
         "$\\angle 2$ and $\\angle 7$"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Angles 1 and 6 are not in matching positions, not both interior, and not both exterior.",
       "points": 10
     },

@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of harmful effects of EM radiation?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: explain why higher-energy em waves can harm living cells.",
+      "question": "What kind of sunlight primarily causes sunburn?",
+      "correctAnswer": 2,
+      "explanation": "Ultraviolet can damage skin cells.",
       "points": 12,
       "options": [
-        "Explain why higher-energy EM waves can harm living cells",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "Microwave",
+        "Radio",
+        "Ultraviolet",
+        "Visible red"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Harmful Effects of Electromagnetic Radiation?",
-      "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "question": "Which source typically uses ionizing radiation?",
+      "correctAnswer": 1,
+      "explanation": "X-ray photons can remove electrons from atoms.",
       "points": 12,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "A TV remote",
+        "A medical X-ray imager",
+        "A radio receiver",
+        "A visible-light lamp"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of harmful effects of EM radiation.",
+      "question": "In 1–2 sentences, explain one everyday example of harmful effects of EM radiation.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 13
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
-      "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "question": "Which feature matters when comparing exposure risk from the same source?",
+      "correctAnswer": 3,
+      "explanation": "Exposure depends on intensity reaching the person and duration.",
       "points": 13,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "Whether the source makes a noise",
+        "Only whether the source looks bright",
+        "The label color on the equipment",
+        "How much radiation reaches the person and for how long"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
+      "question": "Which sentence about invisible radiation is true?",
       "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "explanation": "Visibility is not a measure of biological effect.",
       "points": 13,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "Some invisible radiation can be harmful",
+        "All invisible radiation is ionizing",
+        "Only visible radiation can carry energy",
+        "All invisible radiation passes through tissue without interacting"
       ]
     }
   ]

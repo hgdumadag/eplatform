@@ -12,30 +12,30 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches this lesson: Philippine Ecosystems: Biotic and Abiotic Features?",
-      "correctAnswer": 0,
-      "explanation": "The first option states the central science idea from the lesson.",
+      "question": "Which pair contains one living component and one nonliving condition in a mangrove?",
+      "correctAnswer": 1,
+      "explanation": "Roots are living tissue; salinity is abiotic.",
       "points": 1,
       "options": [
-        "Every ecosystem includes biotic features, which are living parts, and abiotic features, which are non-living conditions.",
-        "It is unrelated to Grade 9 Biology.",
-        "It only applies to geometry.",
-        "It is only a memorized word list."
+        "Mud and sunlight",
+        "Mangrove roots and water salinity",
+        "Crabs and juvenile fish",
+        "Tidal movement and water temperature"
       ]
     },
     {
       "id": "q2",
       "questionId": "q2",
       "type": "multiple-choice",
-      "question": "Which vocabulary term is most central to this lesson?",
-      "correctAnswer": 0,
-      "explanation": "Biotic factor is one key term for this biology lesson.",
+      "question": "Why can higher salinity change which organisms are found in an estuary?",
+      "correctAnswer": 2,
+      "explanation": "An abiotic factor can favor organisms adapted to it.",
       "points": 1,
       "options": [
-        "Biotic factor",
-        "Quadrilateral",
-        "Magma",
-        "Tangent line"
+        "All species need exactly the same salt level",
+        "Salinity is a living predator",
+        "Species differ in salt tolerance",
+        "More salt immediately removes all nutrients"
       ]
     },
     {
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which study habit best fits this lesson?",
-      "correctAnswer": 2,
-      "explanation": "Grade 9 Biology requires connecting terms, diagrams, examples, and evidence.",
+      "question": "How could a class test whether shade affects seedling abundance?",
+      "correctAnswer": 0,
+      "explanation": "Matched repeated measurements can link shade with abundance.",
       "points": 1,
       "options": [
-        "Memorize only the title.",
-        "Skip all diagrams.",
-        "Connect vocabulary to examples and evidence.",
-        "Ignore local Philippine examples."
+        "Count seedlings in matched sunny and shaded plots and repeat the comparison",
+        "Count only the tallest plant at noon",
+        "Compare the soil color in one plot",
+        "Measure shade at a site with no seedling observations"
       ]
     },
     {

@@ -39,7 +39,7 @@
     {
       "id": "q3",
       "type": "multiple-choice",
-      "question": "Which pair of ratios proves that a 6 cm by 4 cm model rectangle is quarter scale for a 24 cm by 16 cm actual rectangle?",
+      "question": "Which pair of model-to-actual ratios shows that a 6 cm by 4 cm model is quarter scale for a 24 cm by 16 cm rectangle?",
       "options": [
         "24/6 = 16/4 = 4",
         "6/24 = 4/16 = 1/4",
@@ -47,7 +47,7 @@
         "24/16 = 6/4 = 1/4"
       ],
       "correctAnswer": 1,
-      "explanation": "To show actual-to-model quarter scale, compare model length to actual length and model width to actual width. Both ratios equal 1/4.",
+      "explanation": "Divide each model dimension by its matching actual dimension. Both model-to-actual ratios are 1/4.",
       "points": 10
     },
     {

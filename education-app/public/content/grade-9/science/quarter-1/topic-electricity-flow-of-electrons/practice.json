@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of electric current and safety?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: describe electric current as a flow of electrons.",
+      "question": "Which particles drift through an external metal wire in a closed circuit?",
+      "correctAnswer": 2,
+      "explanation": "Mobile electrons carry charge in a metal.",
       "points": 12,
       "options": [
-        "Describe electric current as a flow of electrons",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "Protons in the atomic nuclei",
+        "Neutrons",
+        "Electrons",
+        "Whole metal atoms moving along the wire"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Electricity: A Flow of Electrons?",
+      "question": "In a virtual circuit, which part provides a potential difference?",
       "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "explanation": "The cell maintains a difference in potential between its terminals.",
       "points": 12,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "The cell",
+        "The open switch",
+        "The unpowered wire alone",
+        "The gap in a disconnected circuit"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of electric current and safety.",
+      "question": "In 1–2 sentences, explain one everyday example of electric current and safety.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 13
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
-      "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "question": "If twice as much charge crosses a point each second, what happens to current?",
+      "correctAnswer": 1,
+      "explanation": "Current is charge divided by time.",
       "points": 13,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "It halves",
+        "It doubles",
+        "It stays fixed",
+        "It falls to zero"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
-      "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "question": "Choose a likely conductor for a teacher-provided virtual circuit.",
+      "correctAnswer": 3,
+      "explanation": "Aluminum has charge carriers that can move through it.",
       "points": 13,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "Dry paper",
+        "Rubber",
+        "Glass",
+        "Aluminum"
       ]
     }
   ]

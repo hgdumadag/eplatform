@@ -12,15 +12,15 @@
       "id": "q1",
       "questionId": "q1",
       "type": "multiple-choice",
-      "question": "Which statement best matches the lesson idea of electric current and safety?",
-      "correctAnswer": 0,
-      "explanation": "The lesson focuses on this objective: describe electric current as a flow of electrons.",
+      "question": "A switch opens the only path in a virtual circuit. Why does its bulb go out?",
+      "correctAnswer": 1,
+      "explanation": "A sustained current requires a complete path and a source of potential difference.",
       "points": 8,
       "options": [
-        "Describe electric current as a flow of electrons",
-        "Only memorize the title without using evidence",
-        "Ignore diagrams when explaining Physics",
-        "Use household outlets for experiments"
+        "The cell loses all stored energy instantly",
+        "There is no continuous loop for sustained current",
+        "Only the bulb’s electrons stop existing",
+        "The resistance of every wire becomes zero"
       ]
     },
     {
@@ -36,15 +36,15 @@
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
-      "question": "Which question is most useful when analyzing Electricity: A Flow of Electrons?",
-      "correctAnswer": 0,
-      "explanation": "Cause-and-effect reasoning is central to Physics.",
+      "question": "In an external metal wire connected to a cell, how does electron drift compare with conventional current?",
+      "correctAnswer": 2,
+      "explanation": "Conventional current is defined in the direction positive charge would move.",
       "points": 8,
       "options": [
-        "What is changing, and what causes the change?",
-        "What answer sounds longest?",
-        "Can I skip the vocabulary?",
-        "Can I ignore safety rules?"
+        "It is always at right angles",
+        "It points in the same direction",
+        "It points in the opposite direction",
+        "Only conventional current has a direction"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "id": "q5",
       "questionId": "q5",
       "type": "short-answer",
-      "question": "In 1\u20132 sentences, explain one everyday example of electric current and safety.",
+      "question": "In 1–2 sentences, explain one everyday example of electric current and safety.",
       "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
       "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
       "points": 8
@@ -69,15 +69,15 @@
       "id": "q6",
       "questionId": "q6",
       "type": "multiple-choice",
-      "question": "Which practice habit best supports mastery of this lesson?",
-      "correctAnswer": 0,
-      "explanation": "Drawing and labeling helps reveal the relationships.",
+      "question": "Which change makes an otherwise working virtual circuit conduct through a gap?",
+      "correctAnswer": 3,
+      "explanation": "Copper contains mobile charge carriers; the other materials are insulators.",
       "points": 8,
       "options": [
-        "Draw and label the situation before explaining it",
-        "Guess without reading the diagram",
-        "Memorize only the first sentence",
-        "Avoid checking explanations"
+        "Cover it with a dry wooden strip",
+        "Bridge it with a rubber strip",
+        "Bridge it with a dry plastic strip",
+        "Bridge the gap with a copper strip"
       ]
     },
     {
@@ -93,15 +93,15 @@
       "id": "q8",
       "questionId": "q8",
       "type": "multiple-choice",
-      "question": "Which safety rule is always correct for student circuit work?",
+      "question": "Two virtual wires carry equal current. What is equal at a cross-section of each wire?",
       "correctAnswer": 0,
-      "explanation": "Student circuit activities should use low-voltage batteries and safe materials only.",
+      "explanation": "Current measures the rate of charge passing a point.",
       "points": 8,
       "options": [
-        "Use only safe low-voltage batteries when doing circuit activities",
-        "Test household outlets with bare wire",
-        "Use wet hands near electrical devices",
-        "Remove insulation from live wires"
+        "Charge passing per second",
+        "Force on every electron",
+        "Wire temperature",
+        "Electrical resistance"
       ]
     },
     {
@@ -118,7 +118,7 @@
       "questionId": "q10",
       "type": "short-answer",
       "question": "What is one misconception about electric current and safety that you should avoid?",
-      "correctAnswer": "A wire does not get \u201cused up\u201d by current. Charges move around the loop; energy is transferred to loads such as bulbs.",
+      "correctAnswer": "A wire does not get “used up” by current. Charges move around the loop; energy is transferred to loads such as bulbs.",
       "explanation": "The misconception alert in the lesson identifies a common incorrect idea.",
       "points": 9
     },
@@ -126,15 +126,15 @@
       "id": "q11",
       "questionId": "q11",
       "type": "multiple-choice",
-      "question": "If a diagram for Electricity: A Flow of Electrons has arrows, what should you check first?",
-      "correctAnswer": 0,
-      "explanation": "Arrows have meaning only when you know what they represent.",
+      "question": "Why can a bulb respond soon after a switch closes even though individual electrons drift slowly?",
+      "correctAnswer": 1,
+      "explanation": "The circuit contains mobile charge before it is switched on.",
       "points": 9,
       "options": [
-        "What each arrow represents and which object or wave it acts on",
-        "Only the arrow color",
-        "Whether the page has many words",
-        "Whether the answer is the longest option"
+        "New electrons from the cell instantly replace every electron",
+        "The electric field changes along the circuit and moves charges already in the wire",
+        "Electrons are created in the bulb filament",
+        "The closed switch increases the speed of light"
       ]
     },
     {

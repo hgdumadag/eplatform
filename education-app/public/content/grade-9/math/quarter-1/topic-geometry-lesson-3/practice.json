@@ -13,12 +13,12 @@
       "type": "multiple-choice",
       "question": "Which tool is best for drawing a straight line through two marked points?",
       "options": [
-        "Straightedge",
+        "Protractor only",
         "Calculator",
         "Compass only",
-        "Protractor only"
+        "Straightedge"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "A straightedge is used to draw a straight line or segment through points.",
       "points": 12
     },
@@ -27,12 +27,12 @@
       "type": "multiple-choice",
       "question": "To construct a segment $\\overline{AB}$ that is exactly 6 cm long, what should you do first?",
       "options": [
-        "Mark point A, align the ruler's 0 mark with A, then mark B at 6 cm.",
-        "Start at the edge of the ruler even if the 0 mark is not there.",
         "Draw any segment and label it 6 cm.",
+        "Start at the edge of the ruler even if the 0 mark is not there.",
+        "Mark point A, align the ruler's 0 mark with A, then mark B at 6 cm.",
         "Use the protractor scale to measure 6 cm."
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The measurement starts at the ruler's 0 mark. If the ruler is not aligned at 0, the segment length will be wrong.",
       "points": 12
     },

@@ -13,60 +13,60 @@
       "questionId": "q1",
       "type": "multiple-choice",
       "points": 10,
-      "question": "What is mobile in the sea of electrons model?",
+      "question": "What moves through a copper wire when it carries a current?",
       "options": [
-        "Protons",
-        "Valence electrons",
-        "Nuclei",
-        "Whole atoms only"
+        "Whole copper crystals through the insulation",
+        "Copper nuclei along the full wire",
+        "Neutrons through the wire surface",
+        "Delocalized electrons"
       ],
-      "correctAnswer": 1,
-      "explanation": "The correct answer is: Valence electrons. This matches the main idea of Metallic Bonding and Structures."
+      "correctAnswer": 3,
+      "explanation": "Mobile electrons transport charge through the metal."
     },
     {
       "id": "q2",
       "questionId": "q2",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Why can metals often be bent?",
+      "question": "Why can aluminum foil be shaped without immediately breaking apart?",
       "options": [
-        "Layers can slide while electrons hold ions together",
-        "All bonds vanish",
-        "Metals are liquids",
-        "Ions become gases"
+        "Its positive ions become neutral gas",
+        "All bonds vanish when it bends",
+        "Layers shift while attraction to delocalized electrons persists",
+        "The foil must melt before it moves"
       ],
-      "correctAnswer": 0,
-      "explanation": "The correct answer is: Layers can slide while electrons hold ions together. This matches the main idea of Metallic Bonding and Structures."
+      "correctAnswer": 2,
+      "explanation": "Metallic bonding can remain after layers rearrange."
     },
     {
       "id": "q3",
       "questionId": "q3",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Which structure best describes a metal?",
+      "question": "In a simplified metal lattice model, what is surrounded by mobile electrons?",
       "options": [
-        "Individual molecules only",
-        "Positive ions in a sea of electrons",
         "Only negative ions",
-        "No particles"
+        "Positive metal ion cores",
+        "Separated neutral molecules",
+        "Isolated protons with no nuclei"
       ],
       "correctAnswer": 1,
-      "explanation": "The correct answer is: Positive ions in a sea of electrons. This matches the main idea of Metallic Bonding and Structures."
+      "explanation": "Positive cores are held together by their attraction to delocalized electrons."
     },
     {
       "id": "q4",
       "questionId": "q4",
       "type": "multiple-choice",
       "points": 10,
-      "question": "Copper wire conducts mainly because of",
+      "question": "What would generally happen to electrical conduction if the charge carriers could not move?",
       "options": [
-        "mobile electrons",
-        "fixed neutrons",
-        "evaporating atoms",
-        "salt water"
+        "Conduction would decrease",
+        "Conduction would always double",
+        "Current would pass without charge movement",
+        "The metal would have no resistance"
       ],
       "correctAnswer": 0,
-      "explanation": "The correct answer is: mobile electrons. This matches the main idea of Metallic Bonding and Structures."
+      "explanation": "Mobile charge is needed for an electric current."
     },
     {
       "id": "q5",
