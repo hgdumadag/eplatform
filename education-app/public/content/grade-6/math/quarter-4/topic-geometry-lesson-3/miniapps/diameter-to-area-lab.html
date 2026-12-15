@@ -338,7 +338,9 @@
       }
 
       function cleanNumber(value) {
-        return Number.parseFloat(String(value).trim());
+        const input = String(value).trim();
+        if (!/^(?:[0-9]+(?:[.][0-9]*)?|[.][0-9]+)$/.test(input)) return NaN;
+        return Number(input);
       }
 
       function rounded(value) {
@@ -348,7 +350,7 @@
       function updateCircle() {
         const d = currentDiameter();
         const rUnits = currentRadius();
-        const visualRadius = 62 + d * 4;
+        const visualRadius = 56 + d * 3.5;
         const left = 280 - visualRadius;
         const right = 280 + visualRadius;
         circle.setAttribute("r", visualRadius);

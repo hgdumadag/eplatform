@@ -76,7 +76,7 @@ If you cut a circle into sectors, the pieces still contain the same total area a
 
 > [!IMPORTANT] No Gaps, No Overlaps
 >
-> The area stays the same only when the sectors are rearranged without gaps, overlaps, stretching, or shrinking.
+> The same pieces retain their total area. They must fit without gaps or overlaps if the outline is to represent exactly the original area.
 
 ## Core Idea 2: The Rearranged Shape Looks Like A Rectangle
 
@@ -84,7 +84,7 @@ When sectors are placed point-up, point-down, point-up, point-down, their curved
 
 ![Rearranged sectors forming an almost rectangle](images/rearranged-sectors-rectangle.svg)
 
-The height is the radius, $r$, because each sector reaches from the center of the circle to the outside edge.
+Each sector radius stays $r$. With finer cuts, the strip’s height approaches $r$.
 
 The base is about half of the circle's circumference. The full circumference is:
 
@@ -128,7 +128,7 @@ $$A = \pi r^2$$
 
 1. The sectors keep the same total area as the circle.
 2. The rearranged sectors look like a rectangle.
-3. The height of the rectangle is the radius, $r$.
+3. In the limiting rectangle, the height is the radius, $r$.
 4. The base is about half the circumference: $\pi r$.
 5. Area is base times height: $(\pi r)(r) = \pi r^2$.
 
@@ -238,7 +238,7 @@ Before taking the assessment, check that you can:
 
 ## Final Summary
 
-A circle can be cut into equal sectors and rearranged into a shape that looks almost like a rectangle. The more sectors you use, the closer the shape becomes to a rectangle. The height is the radius, $r$, and the base is about half the circumference, $\pi r$. Since rectangle area is base times height, the circle area formula is:
+A circle can be cut into equal sectors and rearranged into a shape that looks almost like a rectangle. The more sectors you use, the closer the shape becomes to a rectangle. The height approaches the radius, $r$, and the base approaches half the circumference, $\pi r$. Since rectangle area is base times height, the circle area formula is:
 
 $$A=\pi r^2$$
 

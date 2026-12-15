@@ -47,6 +47,8 @@ test('Tile Shop Challenge loads a referenced widget and its figures agree with t
   const carts = [Math.ceil(floorArea / 4) * 420 + trim, Math.ceil(floorArea / 6) * 620 + trim];
   assert.deepEqual(carts, [4320, 4680]);
   assert.equal(widget.widget, 'step-reveal');
-  assert.match(widget.props.steps[2].content, /₱4,320.*₱4,680/);
-  assert.match(widget.props.steps[3].content, /₱180 left/);
+  assert.match(widget.props.steps[0].title, /Try both carts/);
+  assert.doesNotMatch(widget.props.steps[0].content, /30\.28|4,320|4,680/);
+  assert.match(widget.props.steps.find(step => step.title === 'Compare the two carts').content, /₱4,320.*₱4,680/);
+  assert.match(widget.props.steps.find(step => step.title === 'Explain the tradeoff').content, /₱180 left/);
 });

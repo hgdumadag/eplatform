@@ -80,7 +80,7 @@ Count by layers:
 <details>
 <summary>Reveal Explanation</summary>
 
-Each layer has \(3 \times 3 = 9\) unit cubes. There are 3 layers.
+Each layer has $3 \times 3 = 9$ unit cubes. There are 3 layers.
 
 $$9 \times 3 = 27$$
 
@@ -116,7 +116,7 @@ For any rectangular prism:
 
 $$V = l \times w \times h$$
 
-For a cube, the length, width, and height are all the same side length \(s\):
+For a cube, the length, width, and height are all the same side length $s$:
 
 $$V = s \times s \times s$$
 
@@ -140,7 +140,7 @@ Do not write 125 cm or 125 cm². Volume needs cubic units.
 
 > [!IMPORTANT] Cube Volume Rule
 >
-> For a cube with side length \(s\):
+> For a cube with side length $s$:
 >
 > $$V = s^3$$
 >
@@ -148,7 +148,7 @@ Do not write 125 cm or 125 cm². Volume needs cubic units.
 >
 > $$V = s \times s \times s$$
 >
-> **Warning:** \(s^2\) gives the area of one square face. Cube volume needs \(s^3\).
+> **Warning:** $s^2$ gives the area of one square face. Cube volume needs $s^3$.
 
 ## Worked Examples
 
@@ -160,13 +160,13 @@ Do not write 125 cm or 125 cm². Volume needs cubic units.
 
 **Solution:**
 
-1. One layer has \(3 \times 3 = 9\) unit cubes.
+1. One layer has $3 \times 3 = 9$ unit cubes.
 2. There are 3 layers.
 3. Total unit cubes:
 
 $$9 \times 3 = 27$$
 
-**Final answer:** \(27\) cubic units
+**Final answer:** $27$ cubic units
 
 **Why it works:** Volume counts how many unit cubes fill the 3D space.
 
@@ -182,7 +182,7 @@ $$9 \times 3 = 27$$
 
 $$V = s^3$$
 
-2. Substitute \(s = 6\):
+2. Substitute $s = 6$:
 
 $$V = 6^3$$
 
@@ -190,7 +190,7 @@ $$V = 6^3$$
 
 $$6 \times 6 \times 6 = 216$$
 
-**Final answer:** \(216 \text{ cm}^3\)
+**Final answer:** $216 \text{ cm}^3$
 
 **Why it works:** A cube with side 6 cm has 6 rows, 6 columns, and 6 layers of cubic centimeters.
 
@@ -203,14 +203,14 @@ $$6 \times 6 \times 6 = 216$$
 <details>
 <summary>Hint 1</summary>
 
-Use \(V = s \times s \times s\).
+Use $V = s \times s \times s$.
 
 </details>
 
 <details>
 <summary>Hint 2</summary>
 
-Substitute \(s = 2\): \(2 \times 2 \times 2\).
+Substitute $s = 2$: $2 \times 2 \times 2$.
 
 </details>
 
@@ -237,7 +237,7 @@ The answer should be in cm³.
 <details>
 <summary>Hint 2</summary>
 
-Compute \(4^3 = 4 \times 4 \times 4\).
+Compute $4^3 = 4 \times 4 \times 4$.
 
 </details>
 
@@ -299,14 +299,14 @@ Find the volume of each cube.
 <details>
 <summary>Reveal Independent Practice Answers</summary>
 
-1. **1 cm³.** \(1 \times 1 \times 1 = 1\).
-2. **27 cm³.** \(3 \times 3 \times 3 = 27\).
-3. **125 cm³.** \(5 \times 5 \times 5 = 125\).
-4. **343 m³.** \(7 \times 7 \times 7 = 343\).
-5. **1000 cm³.** \(10 \times 10 \times 10 = 1000\).
-6. **64 cubic units.** \(16 \times 4 = 64\).
-7. **512 cubic units.** \(8 \times 8 \times 8 = 512\).
-8. **1728 cm³.** \(12 \times 12 \times 12 = 1728\).
+1. **1 cm³.** $1 \times 1 \times 1 = 1$.
+2. **27 cm³.** $3 \times 3 \times 3 = 27$.
+3. **125 cm³.** $5 \times 5 \times 5 = 125$.
+4. **343 m³.** $7 \times 7 \times 7 = 343$.
+5. **1000 cm³.** $10 \times 10 \times 10 = 1000$.
+6. **64 cubic units.** $16 \times 4 = 64$.
+7. **512 cubic units.** $8 \times 8 \times 8 = 512$.
+8. **1728 cm³.** $12 \times 12 \times 12 = 1728$.
 
 </details>
 
@@ -322,7 +322,7 @@ Find the volume of each cube.
 
 > [!WARNING] Misconception 3: "3³ means 3 × 3."
 >
-> \(3^3\) means \(3 \times 3 \times 3\), which equals 27.
+> $3^3$ means $3 \times 3 \times 3$, which equals 27.
 
 > [!WARNING] Misconception 4: "A larger cube only grows by adding one row."
 >
@@ -332,7 +332,7 @@ Find the volume of each cube.
 
 Fictional student solution:
 
-> "A cube has side length 5 cm, so its volume is \(5^2 = 25 \text{ cm}^2\)."
+> "A cube has side length 5 cm, so its volume is $5^2 = 25 \text{ cm}^2$."
 
 ![An error analysis diagram showing square face area versus cube volume](images/error-analysis-square-vs-cube.svg)
 
@@ -341,7 +341,7 @@ Fictional student solution:
 <details>
 <summary>Reveal Mistake</summary>
 
-The student found the area of one square face, not the volume of the cube. They used \(s^2\) instead of \(s^3\).
+The student found the area of one square face, not the volume of the cube. They used $s^2$ instead of $s^3$.
 
 </details>
 
@@ -361,7 +361,7 @@ The volume is **125 cm³**.
 Write a short answer for each prompt:
 
 1. Why does cube volume use three factors of the side length?
-2. How is \(s^2\) different from \(s^3\)?
+2. How is $s^2$ different from $s^3$?
 3. What does each unit cube represent?
 4. Why should a cube volume answer use cubic units?
 
@@ -369,7 +369,7 @@ Write a short answer for each prompt:
 <summary>Reveal Sample Responses</summary>
 
 1. A cube has length, width, and height, and all three are equal to the side length.
-2. \(s^2\) measures one square face, while \(s^3\) measures the whole 3D cube.
+2. $s^2$ measures one square face, while $s^3$ measures the whole 3D cube.
 3. Each unit cube represents one cubic unit of space.
 4. Volume measures 3D space, so the unit must be cubic.
 
@@ -404,7 +404,7 @@ Check whether each statement is true for you:
 - I can describe a cube using equal side lengths.
 - I can model cube volume with unit cubes.
 - I can count volume by layers.
-- I can use \(V = s^3\).
+- I can use $V = s^3$.
 - I can calculate volume from side length.
 - I can write volume answers with cubic units.
 - I can avoid confusing face area with volume.
@@ -417,8 +417,8 @@ Check whether each statement is true for you:
 
 Cube volume counts how many unit cubes fill the cube.
 
-For a cube with side length \(s\):
+For a cube with side length $s$:
 
 $$V = s^3 = s \times s \times s$$
 
-The most important mistake to avoid is using \(s^2\). \(s^2\) is for the area of one square face. Cube volume needs length, width, and height, so it uses \(s^3\) and cubic units.
+The most important mistake to avoid is using $s^2$. $s^2$ is for the area of one square face. Cube volume needs length, width, and height, so it uses $s^3$ and cubic units.

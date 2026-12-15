@@ -31,7 +31,7 @@ Use $\pi \approx 3.14$ unless your teacher gives a different instruction.
 
 > [!TIP] Radius Reminder
 >
-> The radius is half the diameter. If a semicircle is attached to a side that is 10 cm long, that side is the diameter, so the radius is 5 cm.
+> The radius is half the diameter. If the semicircle’s straight edge matches the whole 10 cm side, its diameter is 10 cm and its radius is 5 cm.
 
 ```interactive
 {

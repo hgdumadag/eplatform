@@ -19,10 +19,10 @@ A composite figure is made from smaller shapes. The main skill is seeing the hid
 
 ## What You Should Already Know
 
-- Rectangle area: \(A = l \times w\)
-- Triangle area: \(A = \frac{1}{2}bh\)
-- Parallelogram area: \(A = bh\)
-- Trapezoid area: \(A = \frac{1}{2}(b_1 + b_2)h\)
+- Rectangle area: $A = l \times w$
+- Triangle area: $A = \frac{1}{2}bh$
+- Parallelogram area: $A = bh$
+- Trapezoid area: $A = \frac{1}{2}(b_1 + b_2)h$
 - Area answers use square units.
 
 > [!CHECK] Pre-Check / Readiness Quiz
@@ -31,7 +31,7 @@ A composite figure is made from smaller shapes. The main skill is seeing the hid
 >
 > 1. Find the area of a rectangle that is 8 cm by 5 cm.
 > 2. Find the area of a triangle with base 10 cm and height 6 cm.
-> 3. Which formula matches a parallelogram: \(bh\) or \(\frac{1}{2}bh\)?
+> 3. Which formula matches a parallelogram: $bh$ or $\frac{1}{2}bh$?
 > 4. What unit should you use for an area answer?
 
 ```interactive
@@ -49,7 +49,7 @@ A composite figure is made from smaller shapes. The main skill is seeing the hid
 | --- | --- | --- | --- |
 | Composite figure | A figure made of two or more simpler shapes | combined outline | rectangle plus triangle |
 | Decompose | Break a figure into smaller parts | draw a cut line | split an L-shape into rectangles |
-| Total area | Sum of all non-overlapping parts | add areas | \(24 + 18 = 42\text{ cm}^2\) |
+| Total area | Sum of all non-overlapping parts | add areas | $24 + 18 = 42\text{ cm}^2$ |
 | Overlap | Area counted more than once | shared region | two rectangles covering the same corner |
 | Missing part | A section removed from a larger shape | subtract area | big rectangle minus small rectangle |
 | Height | Perpendicular distance used in area formulas | right-angle marker | triangle height, trapezoid height |
@@ -109,10 +109,10 @@ A decomposition line divides the figure into simpler pieces. The line should con
 
 Use the formula that matches each simple shape:
 
-- Rectangle: \(A = l \times w\)
-- Triangle: \(A = \frac{1}{2}bh\)
-- Parallelogram: \(A = bh\)
-- Trapezoid: \(A = \frac{1}{2}(b_1 + b_2)h\)
+- Rectangle: $A = l \times w$
+- Triangle: $A = \frac{1}{2}bh$
+- Parallelogram: $A = bh$
+- Trapezoid: $A = \frac{1}{2}(b_1 + b_2)h$
 
 ### 4. Add or Subtract Area
 
@@ -193,24 +193,54 @@ $$60 + 36 = 96\text{ m}^2$$
 **Problem:** A composite figure is made of a 9 cm by 4 cm rectangle and a triangle with base 9 cm and height 6 cm. Find the total area.
 
 <details><summary>Hint 1</summary>Find the rectangle area and triangle area separately.</details>
-<details><summary>Hint 2</summary>Compute \(9 \times 4\) and \(\frac{1}{2}(9)(6)\), then add.</details>
-<details><summary>Show Solution</summary>Rectangle: \(36\text{ cm}^2\). Triangle: \(27\text{ cm}^2\). Total: \(36 + 27 = 63\text{ cm}^2\).</details>
+<details>
+<summary>Hint 2</summary>
+
+Compute $9 \times 4$ and $\frac{1}{2}(9)(6)$, then add.
+
+</details>
+<details>
+<summary>Show Solution</summary>
+
+Rectangle: $36\text{ cm}^2$. Triangle: $27\text{ cm}^2$. Total: $36 + 27 = 63\text{ cm}^2$.
+
+</details>
 
 ### Guided Practice 2
 
 **Problem:** A large rectangle is 14 m by 9 m. A 4 m by 3 m rectangle is cut out from one corner. Find the remaining area.
 
 <details><summary>Hint 1</summary>This is a subtraction strategy.</details>
-<details><summary>Hint 2</summary>Find \(14 \times 9\), then subtract \(4 \times 3\).</details>
-<details><summary>Show Solution</summary>Large rectangle: \(126\text{ m}^2\). Missing rectangle: \(12\text{ m}^2\). Remaining area: \(126 - 12 = 114\text{ m}^2\).</details>
+<details>
+<summary>Hint 2</summary>
+
+Find $14 \times 9$, then subtract $4 \times 3$.
+
+</details>
+<details>
+<summary>Show Solution</summary>
+
+Large rectangle: $126\text{ m}^2$. Missing rectangle: $12\text{ m}^2$. Remaining area: $126 - 12 = 114\text{ m}^2$.
+
+</details>
 
 ### Guided Practice 3
 
 **Problem:** A figure is made of a parallelogram with base 8 units and height 5 units plus a rectangle that is 6 units by 5 units. Find the total area.
 
 <details><summary>Hint 1</summary>Both parts use base times height.</details>
-<details><summary>Hint 2</summary>Compute \(8 \times 5\) and \(6 \times 5\), then add.</details>
-<details><summary>Show Solution</summary>Parallelogram: \(40\) square units. Rectangle: \(30\) square units. Total: \(70\) square units.</details>
+<details>
+<summary>Hint 2</summary>
+
+Compute $8 \times 5$ and $6 \times 5$, then add.
+
+</details>
+<details>
+<summary>Show Solution</summary>
+
+Parallelogram: $40$ square units. Rectangle: $30$ square units. Total: $70$ square units.
+
+</details>
 
 ## Mini-Quiz with Answer Checking
 
@@ -234,13 +264,13 @@ Find the total area. Show your decomposition and formulas.
 <details>
 <summary>Reveal Independent Practice Answers</summary>
 
-1. **60 cm².** Rectangle: \(6 \times 8 = 48\). Triangle: \(\frac{1}{2}(6)(4) = 12\). Total: \(60\).
-2. **71 m².** \(12 \times 3 = 36\) and \(5 \times 7 = 35\). Total: \(71\).
-3. **126 cm².** Large rectangle: \(15 \times 10 = 150\). Removed part: \(4 \times 6 = 24\). Remaining area: \(150 - 24 = 126\).
-4. **111 m².** Trapezoid: \(\frac{1}{2}(14 + 8)(5) = 55\). Rectangle: \(14 \times 4 = 56\). Total: \(111\).
-5. **88 square units.** Parallelogram: \(11 \times 6 = 66\). Triangle: \(\frac{1}{2}(11)(4) = 22\). Total: \(88\).
-6. **69 m².** \(9 \times 5 = 45\) and \(6 \times 4 = 24\). Total: \(69\).
-7. **91 cm².** Rectangle: \(10 \times 7 = 70\). Triangle: \(\frac{1}{2}(7)(6) = 21\). Total: \(91\).
+1. **60 cm².** Rectangle: $6 \times 8 = 48$. Triangle: $\frac{1}{2}(6)(4) = 12$. Total: $60$.
+2. **71 m².** $12 \times 3 = 36$ and $5 \times 7 = 35$. Total: $71$.
+3. **126 cm².** Large rectangle: $15 \times 10 = 150$. Removed part: $4 \times 6 = 24$. Remaining area: $150 - 24 = 126$.
+4. **111 m².** Trapezoid: $\frac{1}{2}(14 + 8)(5) = 55$. Rectangle: $14 \times 4 = 56$. Total: $111$.
+5. **88 square units.** Parallelogram: $11 \times 6 = 66$. Triangle: $\frac{1}{2}(11)(4) = 22$. Total: $88$.
+6. **69 m².** $9 \times 5 = 45$ and $6 \times 4 = 24$. Total: $69$.
+7. **91 cm².** Rectangle: $10 \times 7 = 70$. Triangle: $\frac{1}{2}(7)(6) = 21$. Total: $91$.
 8. **Overlap counts the same region twice.** Decomposition parts should cover the figure exactly once.
 
 </details>
@@ -255,9 +285,9 @@ Find the total area. Show your decomposition and formulas.
 >
 > A decomposition works only if the parts cover the figure exactly once with no gaps or overlaps.
 
-> [!WARNING] Misconception 3: "Triangles use \(bh\), just like rectangles."
+> [!WARNING] Misconception 3: "Triangles use $bh$, just like rectangles."
 >
-> A triangle is half of a related parallelogram or rectangle, so use \(\frac{1}{2}bh\).
+> A triangle is half of a related parallelogram or rectangle, so use $\frac{1}{2}bh$.
 
 > [!WARNING] Misconception 4: "Missing pieces should be added."
 >
@@ -269,7 +299,7 @@ Find the total area. Show your decomposition and formulas.
 
 **Incorrect student solution:**
 
-A student splits a figure into two rectangles, but the rectangles overlap in the middle. The student adds both rectangle areas and gets \(84\text{ cm}^2\).
+A student splits a figure into two rectangles, but the rectangles overlap in the middle. The student adds both rectangle areas and gets $84\text{ cm}^2$.
 
 **Question:** What mistake did the student make? How would you fix it?
 

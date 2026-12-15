@@ -237,7 +237,7 @@ Material estimates are usually not exact shopping lists until you round.
 >
 > A circular pattern has radius 5 m. One can of sealant covers $12\text{ m}^2$. Find the area and cans needed.
 >
-> Area: $3.14(5^2)=78.5\text{ m}^2$. Cans: $78.5\div12=6.54$, so buy **7 cans**.
+> Area: $3.14(5^2)=78.5\text{ m}^2$. Cans: $78.5\div12\approx6.54$, so buy **7 cans**.
 
 ## Misconception Alerts
 
@@ -285,7 +285,7 @@ Design a school lobby pattern with:
 
 - one rectangle that is 14 m by 8 m
 - two semicircles attached to the shorter sides
-- a triangular accent with base 14 m and height 3 m
+- a triangular accent marked inside the rectangle, with base 14 m and height 3 m. The accent uses the same tiles and adds no new floor area
 - tile boxes that cover $7\text{ m}^2$
 - border trim sold in 2.5 m strips
 
@@ -296,9 +296,12 @@ Find the total area, outside boundary length, number of tile boxes, and number o
 **Challenge answer:**  
 Rectangle: $14 \times 8 = 112$  
 Two semicircles: $3.14(4^2)=50.24$  
-Triangle: $\frac{1}{2}(14)(3)=21$  
-Total area: $112 + 50.24 + 21 = 183.24\text{ m}^2$  
-Tile boxes: $183.24 \div 7 = 26.18$, so buy **27 boxes**  
+Triangular accent: $\frac{1}{2}(14)(3)=21$ square meters **already included** in the rectangle
+
+Total area: $112 + 50.24 = 162.24\text{ m}^2$
+
+Tile boxes: $162.24 \div 7 \approx 23.18$, so buy **24 boxes**
+
 Curved boundary from two semicircles: $2(3.14)(4)=25.12$  
 Straight boundary: two long sides, $14 + 14 = 28$  
 Boundary length: $28 + 25.12 = 53.12\text{ m}$  

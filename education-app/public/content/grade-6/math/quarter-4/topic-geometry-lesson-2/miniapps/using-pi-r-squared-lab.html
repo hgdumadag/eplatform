@@ -327,7 +327,7 @@
 
       function updateCircle() {
         const radius = Number(radiusRange.value);
-        const svgRadius = radius * 14;
+        const svgRadius = radius * 12;
         radiusValue.textContent = radius;
         circleShape.setAttribute("r", svgRadius);
         radiusLine.setAttribute("x2", 310 + svgRadius);
@@ -401,6 +401,7 @@
           button.textContent = option;
           button.addEventListener("click", () => {
             const correct = optionIndex === item.answer;
+            options.querySelectorAll("button").forEach(btn => btn.classList.remove("good", "bad"));
             button.classList.add(correct ? "good" : "bad");
             card.querySelector(".feedback").textContent = correct
               ? "Correct."

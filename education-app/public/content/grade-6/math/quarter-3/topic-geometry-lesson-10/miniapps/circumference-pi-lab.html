@@ -133,14 +133,30 @@
   </main>
   <script>
     function normalize(value){return String(value||'').trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'');}
-    function numberValue(value){var cleaned=normalize(value).replace(/cm|m|inches|inch|in\\.?|feet|foot|ft\\.?|units?/g,''); var num=Number(cleaned); return Number.isFinite(num)?num:NaN;}
-    function closeEnough(value,target){var num=numberValue(value); return Number.isFinite(num) && Math.abs(num-target)<0.01;}
+    function numberValue(value, unit, required) {
+      var text = String(value == null ? '' : value).trim().toLowerCase()
+        .replace(/\s+/g, '').replace(/²/g,'2').replace(/³/g,'3').replace(/\^([23])/g,'$1');
+      var parts = /^([+-]?(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+))([a-z.]*[23]?)$/.exec(text);
+      if (!parts || (required && !parts[2])) return NaN;
+      var aliases = {
+        cm3:['cm3','cubiccentimeter','cubiccentimeters','cubiccentimetre','cubiccentimetres'],
+        dm3:['dm3','cubicdecimeter','cubicdecimeters','cubicdecimetre','cubicdecimetres'],
+        cm2:['cm2','squarecentimeter','squarecentimeters','squarecentimetre','squarecentimetres'],
+        m2:['m2','squaremeter','squaremeters','squaremetre','squaremetres'],
+        l:['l','liter','liters','litre','litres'],
+        m:['m','meters','meter','metres','metre'], cm:['cm','centimeters','centimeter','centimetres','centimetre'],
+        ft:['ft','ft.','foot','feet'], in:['in','in.','inch','inches'],
+        unit:['unit','units','linearunit','linearunits'], cubic:['cubicunit','cubicunits','unit3','units3']
+      };
+      return (!parts[2] || (aliases[unit] || []).includes(parts[2])) ? Number(parts[1].replace(/,/g, '')) : NaN;
+    }
+    function closeEnough(value,target,unit){var num=numberValue(value,unit); return Number.isFinite(num) && Math.abs(num-target)<0.01;}
     function setFeedback(id,message,good){var node=document.getElementById(id); node.textContent=message; node.className='feedback '+(good?'good':'bad'); resize();}
     function toggle(id){var node=document.getElementById(id); node.style.display=node.style.display==='block'?'none':'block'; parent.postMessage({type:'requestHint'},'*'); resize();}
-    function checkReadiness(){var score=0; if(closeEnough(pre1.value,12))score++; if(normalize(pre2.value)==='circumference')score++; if(closeEnough(pre3.value,31.4))score++; if(normalize(pre4.value)==='diameter')score++; var good=score>=3; setFeedback('preFeedback','Score: '+score+' of 4. '+(good?'Continue to the pi ratio.':'Review radius, diameter, and basic multiplication before continuing.'),good); parent.postMessage({type:'checkpoint',checkpointId:'readiness-checked'},'*');}
+    function checkReadiness(){var score=0; if(closeEnough(pre1.value,12,'cm'))score++; if(normalize(pre2.value)==='circumference')score++; if(closeEnough(pre3.value,31.4))score++; if(normalize(pre4.value)==='diameter')score++; var good=score>=3; setFeedback('preFeedback','Score: '+score+' of 4. '+(good?'Continue to the pi ratio.':'Review radius, diameter, and basic multiplication before continuing.'),good); parent.postMessage({type:'checkpoint',checkpointId:'readiness-checked'},'*');}
     function checkTry(){var good=closeEnough(tryAnswerInput.value,3.14); setFeedback('tryFeedback',good?'Correct. C divided by d is 3.14, an approximation of pi.':'Try dividing 31.4 by 10.',good); parent.postMessage({type:'checkpoint',checkpointId:'try-before-checked'},'*');}
-    function checkGuided(){var score=0; if(closeEnough(guided1.value,25.12))score++; if(closeEnough(guided2.value,43.96))score++; var good=score===2; setFeedback('guidedFeedback','Score: '+score+' of 2. '+(good?'Both formula choices are correct.':'Check whether the given measure is diameter or radius.'),good); parent.postMessage({type:'checkpoint',checkpointId:'guided-checked'},'*');}
-    function checkQuiz(){var score=0; if(normalize(quiz1.value)==='pid')score++; if(closeEnough(quiz2.value,37.68))score++; if(closeEnough(quiz3.value,18.84))score++; if(closeEnough(quiz4.value,3.14))score++; var good=score>=3; setFeedback('quizFeedback','Score: '+score+' of 4. '+(good?'Good. You are ready for more circumference practice.':'Revisit the formula box and pi ratio before the assessment.'),good);}
+    function checkGuided(){var score=0; if(closeEnough(guided1.value,25.12,'cm'))score++; if(closeEnough(guided2.value,43.96,'m'))score++; var good=score===2; setFeedback('guidedFeedback','Score: '+score+' of 2. '+(good?'Both formula choices are correct.':'Check whether the given measure is diameter or radius.'),good); parent.postMessage({type:'checkpoint',checkpointId:'guided-checked'},'*');}
+    function checkQuiz(){var score=0; if(normalize(quiz1.value)==='pid')score++; if(closeEnough(quiz2.value,37.68,'ft'))score++; if(closeEnough(quiz3.value,18.84,'in'))score++; if(closeEnough(quiz4.value,3.14))score++; var good=score>=3; setFeedback('quizFeedback','Score: '+score+' of 4. '+(good?'Good. You are ready for more circumference practice.':'Revisit the formula box and pi ratio before the assessment.'),good);}
     function checkMastery(){var boxes=Array.from(document.querySelectorAll('.mastery')); var checked=boxes.filter(function(box){return box.checked;}).length; var all=checked===boxes.length; setFeedback('masteryFeedback',all?'You look ready for the practice exam.':'You checked '+checked+' of '+boxes.length+'. Review any unchecked skill, then try again.',all); parent.postMessage({type:'checkpoint',checkpointId:'mastery-checked'},'*');}
     function resize(){parent.postMessage({type:'resize',height:Math.min(1000,document.documentElement.scrollHeight+20)},'*');}
     window.addEventListener('load',function(){parent.postMessage({type:'ready'},'*'); resize();});

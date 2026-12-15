@@ -15,7 +15,7 @@
 | Estimated time | 35-45 minutes |
 | Difficulty | Beginner to moderate |
 
-By the end, you should be able to look at a floor tile, woven pattern, or drawing and say: **This tessellates because the shapes repeat with no gaps and no overlaps.**
+By the end, you should be able to look at a floor tile, woven pattern, or drawing and say: **This tessellates because the tiles cover the surface with no gaps and no overlaps.**
 
 ## What You Should Already Know
 
@@ -51,8 +51,8 @@ Before starting, check that these ideas feel familiar:
 
 | Term | Meaning | Visual or Symbolic Cue | Example |
 | --- | --- | --- | --- |
-| Tessellation | A pattern of shapes that covers a flat surface with no gaps and no overlaps | shapes fit edge-to-edge | Square floor tiles |
-| Tile | One shape or unit that repeats in the pattern | one repeated piece | One square in a checkerboard |
+| Tessellation | A tiling that covers a flat surface without gaps or overlapping interiors | shapes cover the surface | Square floor tiles |
+| Tile | One piece covering part of a tiling | one repeated piece | One square in a checkerboard |
 | Gap | Empty space left between shapes | uncovered space | A white hole between circles |
 | Overlap | When shapes cover part of the same space | one shape on top of another | Two tiles crossing over each other |
 | Repeating unit | The part of the pattern that repeats | pattern block | One square-and-triangle group |
@@ -74,7 +74,7 @@ Look at the two designs.
 Ask yourself:
 
 1. Does the same shape repeat?
-2. Do the shapes touch edge-to-edge?
+2. Do neighboring tiles fit without leaving gaps?
 3. Is there any uncovered space?
 4. Does one shape cover part of another shape?
 
@@ -109,17 +109,11 @@ Both are tessellations because the repeated shapes fit together completely.
 
 ### What Makes a Tessellation?
 
-A design is a tessellation when all three statements are true:
-
-1. The shape or pattern **repeats**.
-2. The repeated shapes cover the surface with **no gaps**.
-3. The repeated shapes have **no overlaps**.
-
-If even one condition fails, the design is not a tessellation.
+A design tessellates when the tiles cover the whole surface with **no gaps** and **no overlapping interiors**. Tiles may share edges or corners. In this lesson we study repeating examples, but a tiling does not have to repeat.
 
 > [!IMPORTANT] Rule Box
 >
-> **Tessellation test:** repeated shapes + no gaps + no overlaps.
+> **Tessellation test:** full coverage, no gaps, and no overlapping interiors.
 >
 > Use this test when you classify tile patterns, textiles, wallpapers, mosaics, or local decorative designs.
 
@@ -137,9 +131,9 @@ You do not need to calculate angle measures yet. For this lesson, focus on the v
 
 You may see tessellations in floor tiles, woven mats, fabric prints, window grills, baskets, and decorative borders.
 
-![A textile-inspired repeating triangle and diamond pattern](images/local-textile-pattern.svg)
+![A textile-inspired pattern of squares and right triangles with no gaps](images/local-textile-pattern.svg)
 
-The repeated unit in this design is a triangle-and-diamond band. It tessellates because the pieces repeat in rows without gaps or overlaps.
+The repeated unit contains squares and right triangles. Each triangle pair makes a full square. It tessellates because the pieces repeat in rows without gaps or overlaps.
 
 ## Worked Examples
 
@@ -196,7 +190,7 @@ Look for gaps first. Are there spaces between the hexagons?
 <details>
 <summary>Hint 2</summary>
 
-Check all three parts of the rule: repeat, no gaps, no overlaps.
+Check that the tiles cover the whole surface with no gaps and no overlapping interiors.
 
 </details>
 
@@ -236,9 +230,9 @@ No. Even though the triangles repeat, the overlap breaks the tessellation rule.
 
 ### Guided Practice 3
 
-**Problem:** A textile pattern repeats the same diamond-and-triangle unit in rows. The units fill the background completely. Is it a tessellation?
+**Problem:** A textile pattern repeats the same square-and-triangle unit in rows. The units fill the background completely. Is it a tessellation?
 
-![A textile-inspired repeating triangle and diamond pattern](images/local-textile-pattern.svg)
+![A textile-inspired pattern of squares and right triangles with no gaps](images/local-textile-pattern.svg)
 
 <details>
 <summary>Hint 1</summary>
@@ -360,14 +354,14 @@ Write a short answer to each prompt.
 <details>
 <summary>Hint</summary>
 
-Start with one square. Add triangles along the sides so that the whole group can repeat like a tile.
+Start with a square grid. Draw a diagonal in selected squares to make pairs of triangles without moving or removing any tile.
 
 </details>
 
 <details>
 <summary>Full Solution Example</summary>
 
-One possible repeating unit is a square with a triangle attached to the top and another matching triangle attached to the bottom. If every unit repeats in rows, the triangles can fill the spaces above and below the squares. The final pattern tessellates only if the repeated units leave no gaps and no overlaps.
+Use a two-square block. Leave one square whole and divide the other square into two triangles with a diagonal. Repeat this block across the grid. The pieces still cover the same area, with no gaps and no overlaps.
 
 </details>
 
@@ -389,10 +383,10 @@ Check whether each statement is true for you:
 
 ## Final Summary
 
-A **tessellation** is a repeating pattern that covers a flat surface with **no gaps** and **no overlaps**.
+A **tessellation** is a tiling that covers a flat surface with **no gaps** and **no overlaps**.
 
 The main rule is:
 
-$$\text{repeating shapes} + \text{no gaps} + \text{no overlaps} = \text{tessellation}$$
+$$\text{full coverage without gaps or overlaps} = \text{tessellation}$$
 
 The most important mistake to avoid is calling every repeated design a tessellation. Repeating is only one part of the test. You must also check that the pattern covers the surface completely and cleanly.

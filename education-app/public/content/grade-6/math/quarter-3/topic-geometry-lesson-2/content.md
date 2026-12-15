@@ -148,7 +148,7 @@ If you changed 4 L into 0.004 cm³, something went wrong. A liter is much larger
 >
 > **Cubic centimeters to liters:** divide by 1000.
 >
-> **Warning:** Do not use 100 as the conversion number. The connection comes from \(10 \times 10 \times 10 = 1000\), not \(10 \times 10 = 100\).
+> **Warning:** Do not use 100 as the conversion number. The connection comes from $10 \times 10 \times 10 = 1000$, not $10 \times 10 = 100$.
 
 ## Worked Examples
 
@@ -161,12 +161,12 @@ If you changed 4 L into 0.004 cm³, something went wrong. A liter is much larger
 **Solution:**
 
 1. Start with liters: 3 L.
-2. Use \(1 \text{ L} = 1000 \text{ cm}^3\).
+2. Use $1 \text{ L} = 1000 \text{ cm}^3$.
 3. Multiply by 1000:
 
 $$3 \times 1000 = 3000$$
 
-**Final answer:** \(3 \text{ L} = 3000 \text{ cm}^3\)
+**Final answer:** $3 \text{ L} = 3000 \text{ cm}^3$
 
 **Why it works:** Cubic centimeters are smaller units, so the number of units becomes larger.
 
@@ -179,12 +179,12 @@ $$3 \times 1000 = 3000$$
 **Solution:**
 
 1. Start with cubic centimeters: 6000 cm³.
-2. Use \(1000 \text{ cm}^3 = 1 \text{ L}\).
+2. Use $1000 \text{ cm}^3 = 1 \text{ L}$.
 3. Divide by 1000:
 
 $$6000 \div 1000 = 6$$
 
-**Final answer:** \(6000 \text{ cm}^3 = 6 \text{ L}\)
+**Final answer:** $6000 \text{ cm}^3 = 6 \text{ L}$
 
 **Why it works:** Liters are larger units, so fewer liters are needed to describe the same amount.
 
@@ -213,7 +213,7 @@ Multiply by 1000.
 
 $$4 \times 1000 = 4000$$
 
-So \(4 \text{ L} = 4000 \text{ cm}^3\).
+So $4 \text{ L} = 4000 \text{ cm}^3$.
 
 </details>
 
@@ -240,7 +240,7 @@ Divide by 1000.
 
 $$2500 \div 1000 = 2.5$$
 
-So \(2500 \text{ cm}^3 = 2.5 \text{ L}\).
+So $2500 \text{ cm}^3 = 2.5 \text{ L}$.
 
 </details>
 
@@ -267,7 +267,7 @@ Think of 0.75 L as three-fourths of 1 L.
 
 $$0.75 \times 1000 = 750$$
 
-So \(0.75 \text{ L} = 750 \text{ cm}^3\).
+So $0.75 \text{ L} = 750 \text{ cm}^3$.
 
 </details>
 
@@ -294,13 +294,13 @@ Convert each measurement.
 <summary>Reveal Independent Practice Answers</summary>
 
 1. **1000 cm³.** One liter equals 1000 cubic centimeters.
-2. **6000 cm³.** \(6 \times 1000 = 6000\).
-3. **2500 cm³.** \(2.5 \times 1000 = 2500\).
-4. **1 L.** \(1000 \div 1000 = 1\).
-5. **4.5 L.** \(4500 \div 1000 = 4.5\).
-6. **0.8 L.** \(800 \div 1000 = 0.8\).
-7. **12000 cm³.** \(12 \times 1000 = 12000\).
-8. **9.5 L.** \(9500 \div 1000 = 9.5\).
+2. **6000 cm³.** $6 \times 1000 = 6000$.
+3. **2500 cm³.** $2.5 \times 1000 = 2500$.
+4. **1 L.** $1000 \div 1000 = 1$.
+5. **4.5 L.** $4500 \div 1000 = 4.5$.
+6. **0.8 L.** $800 \div 1000 = 0.8$.
+7. **12000 cm³.** $12 \times 1000 = 12000$.
+8. **9.5 L.** $9500 \div 1000 = 9.5$.
 
 </details>
 
@@ -308,7 +308,7 @@ Convert each measurement.
 
 > [!WARNING] Misconception 1: "1 L = 100 cm³."
 >
-> The correct conversion is **1 L = 1000 cm³**. The cube is 10 cm by 10 cm by 10 cm, so \(10 \times 10 \times 10 = 1000\).
+> The correct conversion is **1 L = 1000 cm³**. The cube is 10 cm by 10 cm by 10 cm, so $10 \times 10 \times 10 = 1000$.
 
 > [!WARNING] Misconception 2: "Always divide by 1000."
 >
@@ -320,7 +320,7 @@ Convert each measurement.
 
 > [!WARNING] Misconception 4: "The answer should always be a whole number."
 >
-> Not always. For example, \(750 \text{ cm}^3 = 0.75 \text{ L}\).
+> Not always. For example, $750 \text{ cm}^3 = 0.75 \text{ L}$.
 
 ## Error Analysis
 
@@ -346,7 +346,7 @@ A 1-liter cube is 10 cm by 10 cm by 10 cm:
 
 $$10 \times 10 \times 10 = 1000$$
 
-So \(1 \text{ L} = 1000 \text{ cm}^3\), not 100 cm³.
+So $1 \text{ L} = 1000 \text{ cm}^3$, not 100 cm³.
 
 </details>
 
@@ -422,4 +422,4 @@ Use this rule in two directions:
 - **L to cm³:** multiply by 1000.
 - **cm³ to L:** divide by 1000.
 
-The most important mistake to avoid is using 100 instead of 1000. Volume is three-dimensional, so the connection comes from \(10 \times 10 \times 10\).
+The most important mistake to avoid is using 100 instead of 1000. Volume is three-dimensional, so the connection comes from $10 \times 10 \times 10$.

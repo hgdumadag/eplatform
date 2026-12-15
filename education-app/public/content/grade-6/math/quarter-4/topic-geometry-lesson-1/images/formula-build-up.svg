@@ -15,7 +15,7 @@
     <text x="649" y="115" text-anchor="middle" font-weight="700">Height</text>
     <text x="649" y="145" text-anchor="middle">r</text>
     <rect x="210" y="222" width="340" height="88" rx="8" fill="#ffffff" stroke="#24313f" stroke-width="3"/>
-    <text x="380" y="258" text-anchor="middle" font-weight="700">Area = base × height</text>
+    <text x="380" y="258" text-anchor="middle" font-weight="700">Limit: area = base × height</text>
     <text x="380" y="290" text-anchor="middle">(πr)(r) = πr²</text>
   </g>
   <defs>

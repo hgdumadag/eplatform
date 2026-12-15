@@ -233,13 +233,13 @@ For each item, write only the radius first. Then calculate the area.
 A circular rug has diameter 16 ft. A store sells square carpet tiles that each cover 1 square foot.
 
 1. Find the rug's area using $\pi = 3.14$.
-2. About how many 1-square-foot tiles would cover the same area?
+2. About how many 1-square-foot tiles cover the same area if you ignore cutting waste?
 3. Why does the tile estimate need to be a whole number?
 
 **Challenge answer:**  
 $r = 16 \div 2 = 8$  
 $A = 3.14(8^2) = 200.96$ square feet  
-You would need about **201 tiles** because you cannot buy 0.96 of a tile in this situation.
+The area-only estimate is **201 tiles** after rounding up. Fitting square tiles to a curved edge can require more because of offcuts.
 
 ---
 

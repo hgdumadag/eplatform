@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
-  <title id="title">Park layout decomposed into a rectangle, two triangles, and a semicircle</title>
+  <title id="title">Park layout decomposed into a rectangle, one triangle, and a semicircle</title>
   <desc id="desc">A park map composite figure with labeled shape parts.</desc>
   <rect width="720" height="420" fill="#f9fafb"/>
   <text x="40" y="48" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#1f2937">Park layout: add non-overlapping parts</text>

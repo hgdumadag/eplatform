@@ -529,8 +529,16 @@
         updateMastery();
       });
 
-      els.givenType.addEventListener('change', renderDiagram);
-      els.measure.addEventListener('input', renderDiagram);
+      function resetPrediction() {
+        els.prediction.value = '';
+        state.prediction = false;
+        state.revealed = false;
+        renderDiagram();
+        updateMastery();
+        setStatus(els.feedback, 'Make a fresh prediction for the new measurement.', '');
+      }
+      els.givenType.addEventListener('change', resetPrediction);
+      els.measure.addEventListener('input', resetPrediction);
       renderDiagram();
       updateMastery();
     </script>

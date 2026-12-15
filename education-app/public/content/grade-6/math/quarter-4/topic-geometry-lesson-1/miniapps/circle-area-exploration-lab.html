@@ -387,7 +387,7 @@
       function drawCircleModel(n, rUnits) {
         const cx = 230;
         const cy = 210;
-        const r = rUnits * 18;
+        const r = rUnits * 12;
         const step = 360 / n;
         const colors = ["#8bd3dd", "#f6c177"];
         let html = `<text x="230" y="36" text-anchor="middle" font-size="18" font-weight="800">Circle cut into ${n} sectors</text>`;
@@ -404,26 +404,21 @@
       }
 
       function drawArrangedModel(n, rUnits) {
-        const cx = 80;
-        const cy = 225;
-        const height = rUnits * 18;
-        const width = Math.PI * rUnits * 36;
-        const piece = width / (n / 2);
-        const colors = ["#8bd3dd", "#f6c177"];
+        const cx = 70, top = 85, r = rUnits * 12;
+        const a = r * Math.sin(Math.PI / n);
+        const h = r * Math.cos(Math.PI / n);
+        const bottom = top + h, width = n * a;
         let html = `<text x="380" y="36" text-anchor="middle" font-size="18" font-weight="800">Rearranged sectors: almost a rectangle</text>`;
-        for (let i = 0; i < n; i++) {
-          const pair = Math.floor(i / 2);
-          const x = cx + pair * piece;
-          if (i % 2 === 0) {
-            html += `<polygon points="${x},${cy} ${x + piece},${cy} ${x + piece / 2},${cy - height}" fill="${colors[i % 2]}" stroke="#24313f" stroke-width="1.2"></polygon>`;
-          } else {
-            html += `<polygon points="${x},${cy} ${x + piece},${cy} ${x + piece / 2},${cy + height}" fill="${colors[i % 2]}" stroke="#24313f" stroke-width="1.2"></polygon>`;
-          }
+        for (let j = 0; j < n / 2; j++) {
+          const x = cx + 2 * j * a;
+          html += `<path d="M ${x + a} ${bottom} L ${x} ${top} A ${r} ${r} 0 0 1 ${x + 2 * a} ${top} Z" fill="#8bd3dd" stroke="#24313f" stroke-width="1.2"/>`;
+          html += `<path d="M ${x + 2 * a} ${top} L ${x + 3 * a} ${bottom} A ${r} ${r} 0 0 1 ${x + a} ${bottom} Z" fill="#f6c177" stroke="#24313f" stroke-width="1.2"/>`;
         }
-        html += `<line x1="${cx}" y1="${cy + height + 28}" x2="${cx + width}" y2="${cy + height + 28}" stroke="#087f8c" stroke-width="4"></line>`;
-        html += `<text x="${cx + width / 2}" y="${cy + height + 54}" text-anchor="middle" font-size="16" font-weight="800" fill="#087f8c">base ≈ πr</text>`;
-        html += `<line x1="${cx + width + 28}" y1="${cy}" x2="${cx + width + 28}" y2="${cy - height}" stroke="#c2415b" stroke-width="4"></line>`;
-        html += `<text x="${cx + width + 42}" y="${cy - height / 2}" font-size="16" font-weight="800" fill="#c2415b">height = r</text>`;
+        const right = cx + width + a + 22;
+        html += `<line x1="${cx}" y1="${bottom + 30}" x2="${cx + width}" y2="${bottom + 30}" stroke="#087f8c" stroke-width="3"/>`;
+        html += `<text x="${cx + width / 2}" y="${bottom + 54}" text-anchor="middle" font-size="16" fill="#087f8c">base ≈ πr</text>`;
+        html += `<line x1="${right}" x2="${right}" y1="${top}" y2="${bottom}" stroke="#c2415b" stroke-width="3"/>`;
+        html += `<text x="${right + 10}" y="${top + h / 2}" font-size="16" fill="#c2415b">height ≈ r</text>`;
         drawing.innerHTML = html;
       }
 
@@ -434,7 +429,7 @@
         radiusValue.textContent = r;
         if (arranged) {
           drawArrangedModel(n, r);
-          tryText.textContent = "The height is the radius. The long base is about half the circumference.";
+          tryText.textContent = "With more sectors, the height approaches the radius and the base approaches half the circumference.";
         } else {
           drawCircleModel(n, r);
           tryText.textContent = "Before pressing reveal: predict which part of the picture is the radius.";
@@ -480,10 +475,10 @@
       checkQuiz.addEventListener("click", () => {
         const q1 = document.querySelector("#quiz1").value.trim().toLowerCase();
         const q2 = document.querySelector("#quiz2").value.trim().toLowerCase().replace(/\s+/g, "");
-        const ok1 = q1.includes("radius") || q1 === "r";
-        const ok2 = ["πr", "pir", "pi*r", "pi r"].includes(q2) || q2.includes("pir");
+        const ok1 = ["radius", "the radius", "r"].includes(q1);
+        const ok2 = ["πr","pir","pi*r","π*r","rπ","rpi","r*π","r*pi","π×r","pi×r"].includes(q2);
         quizFeedback.classList.toggle("warn", !(ok1 && ok2));
-        quizFeedback.textContent = ok1 && ok2 ? "Correct: height is r and base is about πr." : "Try again: use radius for height and πr for the base.";
+        quizFeedback.textContent = ok1 && ok2 ? "Correct: the limiting height is r and the limiting base is πr." : "Try again: use radius for height and πr for the base.";
         setBadge("#badge-quiz", ok1 && ok2);
       });
 

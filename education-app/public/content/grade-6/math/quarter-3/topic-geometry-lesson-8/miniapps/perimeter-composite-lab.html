@@ -92,7 +92,7 @@
         <label>1. Full width 18 m, known horizontal part 11 m. Missing side?
           <input id="guided1" type="text" autocomplete="off">
         </label>
-        <label>2. Outside sides: 12, 4, 5, 5, 8, 9. Perimeter?
+        <label>2. Outside sides of an L-shaped figure, in order: 13, 4, 5, 5, 8, 9 units. Perimeter?
           <input id="guided2" type="text" autocomplete="off">
         </label>
       </div>
@@ -137,13 +137,29 @@
   </main>
   <script>
     function normalize(value){return String(value||'').trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'');}
-    function numberValue(value){var cleaned=normalize(value).replace(/cm\^?2|m\^?2|cm|m|linearunits?|units?/g,''); var num=Number(cleaned); return Number.isFinite(num)?num:NaN;}
+    function numberValue(value, unit, required) {
+      var text = String(value == null ? '' : value).trim().toLowerCase()
+        .replace(/\s+/g, '').replace(/²/g,'2').replace(/³/g,'3').replace(/\^([23])/g,'$1');
+      var parts = /^([+-]?(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+))([a-z.]*[23]?)$/.exec(text);
+      if (!parts || (required && !parts[2])) return NaN;
+      var aliases = {
+        cm3:['cm3','cubiccentimeter','cubiccentimeters','cubiccentimetre','cubiccentimetres'],
+        dm3:['dm3','cubicdecimeter','cubicdecimeters','cubicdecimetre','cubicdecimetres'],
+        cm2:['cm2','squarecentimeter','squarecentimeters','squarecentimetre','squarecentimetres'],
+        m2:['m2','squaremeter','squaremeters','squaremetre','squaremetres'],
+        l:['l','liter','liters','litre','litres'],
+        m:['m','meters','meter','metres','metre'], cm:['cm','centimeters','centimeter','centimetres','centimetre'],
+        ft:['ft','ft.','foot','feet'], in:['in','in.','inch','inches'],
+        unit:['unit','units','linearunit','linearunits'], cubic:['cubicunit','cubicunits','unit3','units3']
+      };
+      return (!parts[2] || (aliases[unit] || []).includes(parts[2])) ? Number(parts[1].replace(/,/g, '')) : NaN;
+    }
     function setFeedback(id,message,good){var node=document.getElementById(id); node.textContent=message; node.className='feedback '+(good?'good':'bad'); resize();}
     function toggle(id){var node=document.getElementById(id); node.style.display=node.style.display==='block'?'none':'block'; parent.postMessage({type:'requestHint'},'*'); resize();}
-    function checkReadiness(){var score=0; if(numberValue(pre1.value)===26)score++; if(numberValue(pre2.value)===5)score++; if(normalize(pre3.value)==='linear')score++; if(normalize(pre4.value)==='no')score++; var good=score>=3; setFeedback('preFeedback','Score: '+score+' of 4. '+(good?'Continue to boundary tracing.':'Review perimeter, units, and missing-side subtraction.'),good); parent.postMessage({type:'checkpoint',checkpointId:'readiness-checked'},'*');}
-    function checkTry(){var good=numberValue(tryAnswerInput.value)===38; setFeedback('tryFeedback',good?'Correct. You counted only the outside boundary.':'Try listing the outside sides only: 10, 4, 6, 5, 4, and 9.',good); parent.postMessage({type:'checkpoint',checkpointId:'try-before-checked'},'*');}
-    function checkGuided(){var score=0; if(numberValue(guided1.value)===7)score++; if(numberValue(guided2.value)===43)score++; var good=score===2; setFeedback('guidedFeedback','Score: '+score+' of 2. '+(good?'Good boundary and missing-side work.':'Check whether you should subtract for a missing side or add outside sides.'),good); parent.postMessage({type:'checkpoint',checkpointId:'guided-checked'},'*');}
-    function checkQuiz(){var score=0; if(numberValue(quiz1.value)===48)score++; if(numberValue(quiz2.value)===7)score++; if(normalize(quiz3.value)==='ignored')score++; if(normalize(quiz4.value)==='add')score++; var good=score>=3; setFeedback('quizFeedback','Score: '+score+' of 4. '+(good?'You are ready for the practice exam.':'Review boundary tracing and missing-side reasoning.'),good);}
+    function checkReadiness(){var score=0; if(numberValue(pre1.value,'cm')===26)score++; if(numberValue(pre2.value,'m')===5)score++; if(normalize(pre3.value)==='linear')score++; if(normalize(pre4.value)==='no')score++; var good=score>=3; setFeedback('preFeedback','Score: '+score+' of 4. '+(good?'Continue to boundary tracing.':'Review perimeter, units, and missing-side subtraction.'),good); parent.postMessage({type:'checkpoint',checkpointId:'readiness-checked'},'*');}
+    function checkTry(){var good=numberValue(tryAnswerInput.value,'cm')===38; setFeedback('tryFeedback',good?'Correct. You counted only the outside boundary.':'Try listing the outside sides only: 10, 4, 6, 5, 4, and 9.',good); parent.postMessage({type:'checkpoint',checkpointId:'try-before-checked'},'*');}
+    function checkGuided(){var score=0; if(numberValue(guided1.value,'m')===7)score++; if(numberValue(guided2.value,'unit')===44)score++; var good=score===2; setFeedback('guidedFeedback','Score: '+score+' of 2. '+(good?'Good boundary and missing-side work.':'Check whether you should subtract for a missing side or add outside sides.'),good); parent.postMessage({type:'checkpoint',checkpointId:'guided-checked'},'*');}
+    function checkQuiz(){var score=0; if(numberValue(quiz1.value,'cm')===48)score++; if(numberValue(quiz2.value,'m')===7)score++; if(normalize(quiz3.value)==='ignored')score++; if(normalize(quiz4.value)==='add')score++; var good=score>=3; setFeedback('quizFeedback','Score: '+score+' of 4. '+(good?'You are ready for the practice exam.':'Review boundary tracing and missing-side reasoning.'),good);}
     function checkMastery(){var boxes=Array.from(document.querySelectorAll('.mastery')); var checked=boxes.filter(function(box){return box.checked;}).length; var all=checked===boxes.length; setFeedback('masteryFeedback',all?'You look ready for the assessment.':'You checked '+checked+' of '+boxes.length+'. Revisit any unchecked skill before testing.',all); parent.postMessage({type:'checkpoint',checkpointId:'mastery-checked'},'*');}
     function resize(){parent.postMessage({type:'resize',height:Math.min(980,document.documentElement.scrollHeight+20)},'*');}
     window.addEventListener('load',function(){parent.postMessage({type:'ready'},'*'); resize();});

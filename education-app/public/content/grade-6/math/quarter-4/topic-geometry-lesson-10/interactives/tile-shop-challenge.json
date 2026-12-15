@@ -8,6 +8,10 @@
   "props": {
     "steps": [
       {
+        "title": "Try both carts first",
+        "content": "Sketch the floor. Work out its area and outside edge, round each cart up to whole packs and strips, then choose a cart. Select **Next step** when you are ready to check your work."
+      },
+      {
         "title": "Check your floor area",
         "content": "The radius is 2 m. Add the rectangle (24 m²) and the semicircle (6.28 m²) for **30.28 m²**."
       },

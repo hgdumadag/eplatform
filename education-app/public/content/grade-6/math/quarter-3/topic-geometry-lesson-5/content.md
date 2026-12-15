@@ -19,8 +19,8 @@ In earlier lessons, you calculated volume from dimensions. In this lesson, the c
 
 ## What You Should Already Know
 
-- Cube volume: \(V = s^3\)
-- Rectangular prism volume: \(V = l \times w \times h\)
+- Cube volume: $V = s^3$
+- Rectangular prism volume: $V = l \times w \times h$
 - Volume answers use cubic units such as cm³, m³, or cubic units.
 - A word problem may include extra information.
 - A complete solution includes formula, substitution, calculation, and units.
@@ -49,9 +49,9 @@ In earlier lessons, you calculated volume from dimensions. In this lesson, the c
 | --- | --- | --- | --- |
 | Storage | Keeping items inside a space or container | box, bin, cabinet | A storage bin holds books |
 | Packing | Arranging objects inside a container | fit small boxes inside big box | Packing cubes in a carton |
-| Dimensions | Measurements of length, width, and height | \(l, w, h\) | 12 cm by 8 cm by 5 cm |
+| Dimensions | Measurements of length, width, and height | $l, w, h$ | 12 cm by 8 cm by 5 cm |
 | Capacity in context | How much space a container can hold | volume of inside space | 480 cm³ |
-| Complete solution | Formula, substitution, calculation, and unit | organized work | \(V = 10 \times 4 \times 3 = 120\text{ cm}^3\) |
+| Complete solution | Formula, substitution, calculation, and unit | organized work | $V = 10 \times 4 \times 3 = 120\text{ cm}^3$ |
 | Reasonableness check | Making sure the answer fits the situation | estimate or compare | Bigger boxes should have bigger volume |
 
 ## Try Before You Read
@@ -113,10 +113,10 @@ Choose the formula after naming the shape.
 
 Write the useful measurements:
 
-- \(l =\) length
-- \(w =\) width
-- \(h =\) height
-- \(s =\) side length for a cube
+- $l =$ length
+- $w =$ width
+- $h =$ height
+- $s =$ side length for a cube
 
 Ignore extra information unless the question needs it.
 
@@ -136,7 +136,7 @@ A complete solution should show:
 >
 > 1. **Read:** What is being asked?
 > 2. **Identify:** Cube or rectangular prism?
-> 3. **Choose:** \(V = s^3\) or \(V = l \times w \times h\)
+> 3. **Choose:** $V = s^3$ or $V = l \times w \times h$
 > 4. **Compute:** Multiply carefully.
 > 5. **Answer:** Write a sentence with cubic units.
 >
@@ -189,24 +189,54 @@ $$V = 4^3 = 4 \times 4 \times 4 = 64$$
 **Problem:** A lunch box is 15 cm long, 10 cm wide, and 6 cm high. Find its volume.
 
 <details><summary>Hint 1</summary>The lunch box is a rectangular prism.</details>
-<details><summary>Hint 2</summary>Use \(15 \times 10 \times 6\).</details>
-<details><summary>Show Solution</summary>\(15 \times 10 \times 6 = 900\). The volume is **900 cm³**.</details>
+<details>
+<summary>Hint 2</summary>
+
+Use $15 \times 10 \times 6$.
+
+</details>
+<details>
+<summary>Show Solution</summary>
+
+$15 \times 10 \times 6 = 900$. The volume is **900 cm³**.
+
+</details>
 
 ### Guided Practice 2
 
 **Problem:** A cube container has side length 7 cm. Find its volume.
 
 <details><summary>Hint 1</summary>Use the cube formula.</details>
-<details><summary>Hint 2</summary>Compute \(7^3 = 7 \times 7 \times 7\).</details>
-<details><summary>Show Solution</summary>\(7 \times 7 \times 7 = 343\). The volume is **343 cm³**.</details>
+<details>
+<summary>Hint 2</summary>
+
+Compute $7^3 = 7 \times 7 \times 7$.
+
+</details>
+<details>
+<summary>Show Solution</summary>
+
+$7 \times 7 \times 7 = 343$. The volume is **343 cm³**.
+
+</details>
 
 ### Guided Practice 3
 
 **Problem:** A carton has a base area of 30 square units and a height of 9 units. Find the volume.
 
 <details><summary>Hint 1</summary>Volume can be base area times height.</details>
-<details><summary>Hint 2</summary>Compute \(30 \times 9\).</details>
-<details><summary>Show Solution</summary>\(30 \times 9 = 270\). The volume is **270 cubic units**.</details>
+<details>
+<summary>Hint 2</summary>
+
+Compute $30 \times 9$.
+
+</details>
+<details>
+<summary>Show Solution</summary>
+
+$30 \times 9 = 270$. The volume is **270 cubic units**.
+
+</details>
 
 ## Mini-Quiz with Answer Checking
 
@@ -230,14 +260,14 @@ Write a complete solution with units.
 <details>
 <summary>Reveal Independent Practice Answers</summary>
 
-1. **2400 cm³.** \(20 \times 12 \times 10 = 2400\).
-2. **216 m³.** \(6^3 = 216\).
-3. **180 dm³.** \(9 \times 4 \times 5 = 180\).
-4. **336 cubic units.** \(48 \times 7 = 336\).
-5. **9000 cm³.** \(30 \times 20 \times 15 = 9000\).
-6. **512 cm³.** \(8^3 = 512\).
-7. **60000 cm³.** \(50 \times 30 \times 40 = 60000\).
-8. **4 cm.** \(12 \times 5 = 60\), and \(240 \div 60 = 4\).
+1. **2400 cm³.** $20 \times 12 \times 10 = 2400$.
+2. **216 m³.** $6^3 = 216$.
+3. **180 dm³.** $9 \times 4 \times 5 = 180$.
+4. **336 cubic units.** $48 \times 7 = 336$.
+5. **9000 cm³.** $30 \times 20 \times 15 = 9000$.
+6. **512 cm³.** $8^3 = 512$.
+7. **60000 cm³.** $50 \times 30 \times 40 = 60000$.
+8. **4 cm.** $12 \times 5 = 60$, and $240 \div 60 = 4$.
 
 </details>
 
@@ -253,7 +283,7 @@ Write a complete solution with units.
 
 > [!WARNING] Misconception 3: "All boxes use the cube formula."
 >
-> Use \(s^3\) only when all side lengths are equal. Rectangular prisms use \(l \times w \times h\).
+> Use $s^3$ only when all side lengths are equal. Rectangular prisms use $l \times w \times h$.
 
 > [!WARNING] Misconception 4: "Area and volume units are interchangeable."
 >
@@ -287,7 +317,7 @@ If the dimensions are in centimeters, the complete answer is:
 
 ## Self-Explanation Prompts
 
-1. How do you decide whether a word problem uses \(s^3\) or \(l \times w \times h\)?
+1. How do you decide whether a word problem uses $s^3$ or $l \times w \times h$?
 2. Why should you label the dimensions before multiplying?
 3. What makes a volume solution complete?
 4. How can you check if a storage answer is reasonable?
@@ -295,7 +325,7 @@ If the dimensions are in centimeters, the complete answer is:
 <details>
 <summary>Reveal Sample Responses</summary>
 
-1. I use \(s^3\) for a cube and \(l \times w \times h\) for a rectangular prism.
+1. I use $s^3$ for a cube and $l \times w \times h$ for a rectangular prism.
 2. Labeling helps me avoid mixing up useful and extra information.
 3. It includes the formula, substitution, calculation, unit, and final sentence.
 4. I compare it with the dimensions; a larger box should have a larger volume.
@@ -307,12 +337,17 @@ If the dimensions are in centimeters, the complete answer is:
 **Optional challenge:** A shipping box is 40 cm long, 25 cm wide, and 20 cm high. Small cube packages have side length 5 cm. If the cubes fit perfectly, how many small cube packages can fit?
 
 <details><summary>Hint</summary>Find the big box volume and the small cube volume, then divide.</details>
-<details><summary>Full Solution</summary>The big box volume is \(40 \times 25 \times 20 = 20000\text{ cm}^3\). Each small cube has volume \(5^3 = 125\text{ cm}^3\). \(20000 \div 125 = 160\). So **160 small cube packages** can fit.</details>
+<details>
+<summary>Full Solution</summary>
+
+The big box volume is $40 \times 25 \times 20 = 20000\text{ cm}^3$. Each small cube has volume $5^3 = 125\text{ cm}^3$. $20000 \div 125 = 160$. So **160 small cube packages** can fit.
+
+</details>
 
 ## Mastery Checklist
 
 - I can identify the shape in a volume word problem.
-- I can choose \(s^3\) or \(l \times w \times h\).
+- I can choose $s^3$ or $l \times w \times h$.
 - I can organize dimensions before calculating.
 - I can solve storage and packing volume problems.
 - I can write cubic units.
@@ -327,7 +362,7 @@ If the dimensions are in centimeters, the complete answer is:
 
 Volume word problems are not only about multiplying. First identify the shape and the question.
 
-- Cube: \(V = s^3\)
-- Rectangular prism: \(V = l \times w \times h\)
+- Cube: $V = s^3$
+- Rectangular prism: $V = l \times w \times h$
 
-Always finish with a complete answer using cubic units and a sentence that fits the situation.
+Use cubic units for a volume and linear units for a length, such as a missing height. Explain what your answer measures.

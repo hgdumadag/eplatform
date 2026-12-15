@@ -283,10 +283,22 @@
       return String(value || '').trim().toLowerCase().replace(/\s+/g, '').replace(/,/g, '');
     }
 
-    function numberValue(value) {
-      var cleaned = normalize(value).replace(/cm\^?3|cm³|l|liters?|litres?/g, '');
-      var num = Number(cleaned);
-      return Number.isFinite(num) ? num : NaN;
+    function numberValue(value, unit, required) {
+      var text = String(value == null ? '' : value).trim().toLowerCase()
+        .replace(/\s+/g, '').replace(/²/g,'2').replace(/³/g,'3').replace(/\^([23])/g,'$1');
+      var parts = /^([+-]?(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+))([a-z.]*[23]?)$/.exec(text);
+      if (!parts || (required && !parts[2])) return NaN;
+      var aliases = {
+        cm3:['cm3','cubiccentimeter','cubiccentimeters','cubiccentimetre','cubiccentimetres'],
+        dm3:['dm3','cubicdecimeter','cubicdecimeters','cubicdecimetre','cubicdecimetres'],
+        cm2:['cm2','squarecentimeter','squarecentimeters','squarecentimetre','squarecentimetres'],
+        m2:['m2','squaremeter','squaremeters','squaremetre','squaremetres'],
+        l:['l','liter','liters','litre','litres'],
+        m:['m','meters','meter','metres','metre'], cm:['cm','centimeters','centimeter','centimetres','centimetre'],
+        ft:['ft','ft.','foot','feet'], in:['in','in.','inch','inches'],
+        unit:['unit','units','linearunit','linearunits'], cubic:['cubicunit','cubicunits','unit3','units3']
+      };
+      return (!parts[2] || (aliases[unit] || []).includes(parts[2])) ? Number(parts[1].replace(/,/g, '')) : NaN;
     }
 
     function closeEnough(actual, expected) {
@@ -320,14 +332,14 @@
     function expectedConversion() {
       var amount = Number(document.getElementById('amount').value);
       var direction = document.getElementById('direction').value;
-      if (!Number.isFinite(amount)) return NaN;
+      if (!Number.isFinite(amount) || !document.getElementById('amount').value.trim() || amount < 0) return NaN;
       return direction === 'l-to-cm3' ? amount * 1000 : amount / 1000;
     }
 
     function checkConverter() {
       var expected = expectedConversion();
-      var actual = numberValue(document.getElementById('converterAnswer').value);
       var direction = document.getElementById('direction').value;
+      var actual = numberValue(document.getElementById('converterAnswer').value, direction === 'l-to-cm3' ? 'cm3' : 'l');
       var unit = direction === 'l-to-cm3' ? 'cm³' : 'L';
       var good = Number.isFinite(actual) && closeEnough(actual, expected);
       setFeedback('converterFeedback', good ? 'Correct. The answer is ' + expected + ' ' + unit + '.' : 'Check the direction. Liters to cm³ multiply by 1000; cm³ to liters divide by 1000.', good);
@@ -339,6 +351,7 @@
       var direction = document.getElementById('direction').value;
       var expected = expectedConversion();
       var node = document.getElementById('converterSolution');
+      if (!Number.isFinite(expected)) { node.textContent = 'Enter a nonnegative amount first.'; node.style.display = 'block'; resize(); return; }
       if (direction === 'l-to-cm3') {
         node.textContent = amount + ' × 1000 = ' + expected + ' cm³';
       } else {
