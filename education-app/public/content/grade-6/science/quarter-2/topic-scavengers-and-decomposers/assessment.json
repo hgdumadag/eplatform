@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q2-topic-scavengers-and-decomposers-assessment",
+  "examType": "assessment",
+  "title": "Nature’s Cleanup Crew: Scavengers and Decomposers Assessment",
+  "description": "Apply your science ideas to new examples and the observations provided.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "In a wetland, a bird takes pieces from a fish already dead. Later microbes break down what remains. Which roles fit?",
+      "explanation": "The bird eats dead tissue. The microbes chemically break down organic material.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The bird is pollinating; the microbes are hunting",
+        "Both are producing sugar from sunlight",
+        "Both are predators of live fish",
+        "The bird is scavenging; the microbes are decomposing"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A twig has crumbled beneath leaf litter. From a photo alone, which conclusion is justified?",
+      "explanation": "Physical fragmentation and several organisms can contribute to the observation.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only one bacterium broke it apart",
+        "The twig fragmented, but more evidence is needed to identify every cause",
+        "No decomposition can have occurred outdoors",
+        "The twig must have turned into new sunlight"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A gardener draws fallen leaves → soil nutrients → roots. What does that model show cycling?",
+      "explanation": "Decomposition can make materials available to roots in new forms.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Matter in the form of nutrients",
+        "The same piece of leaf moving into a root unchanged",
+        "Sunlight in a closed loop",
+        "Heat returning to the original leaf as food"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "After eating a dead animal, a crab later captures live prey. What is the best interpretation?",
+      "explanation": "The feeding role changes with how it gets food.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It is always a scavenger no matter what it eats",
+        "It decomposed the live prey before catching it",
+        "It became a producer when it chased the prey",
+        "It scavenged first and acted as a predator later"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "If decomposers become less active, all else being equal, what is a reasonable prediction?",
+      "explanation": "Slower breakdown means less material is processed in the same time.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Dead material may build up and nutrients may return more slowly",
+        "Dead leaves instantly turn into grass",
+        "Producers no longer need light",
+        "All consumers switch to photosynthesis"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A team writes “earthworms and fungi do exactly the same job.” Which revision is most accurate here?",
+      "explanation": "Each helps process dead matter, but the feeding and breakdown roles are different.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Fungi always hunt earthworms",
+        "Earthworms eat pieces; many fungi chemically break organic material down",
+        "Earthworms replace sunlight; fungi replace water",
+        "Both groups have backbones"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Which evidence best fits a fungus acting as a decomposer?",
+      "explanation": "Many fungi can break down dead wood for nutrients.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It is a rock absorbing sunlight",
+        "It is a lure carried by an animal to a fresh flower",
+        "It is obtaining nutrients as a fallen log is broken down",
+        "It is a bird feeding on live insects"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Which statement about an ecosystem correctly contrasts matter and energy?",
+      "explanation": "Matter can cycle, but energy is transferred and dissipates along feeding pathways.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Nutrients can be reused, while energy enters and eventually spreads partly as heat",
+        "Scavengers make sunlight from dead animals",
+        "All energy in a dead leaf returns to plants unchanged",
+        "Nutrients vanish after one feeding link, while energy cycles forever"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "Which chain represents one route for energy from dead leaves?",
+      "explanation": "The earthworm feeds on leaf fragments and the bird can eat the worm.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Earthworm → leaf → soil because the worm makes the leaf",
+        "Dead leaves → earthworm → bird that eats worms",
+        "Sunlight → dead leaves → new sunlight",
+        "Bird → earthworm → dead leaves because energy moves backward"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Why should a learner not call a beetle a scavenger just because it is beside a dead animal?",
+      "explanation": "The observation of location is not direct evidence of feeding.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Dead animals cannot attract any organisms",
+        "Scavengers never go near dead material",
+        "It may be there for another reason; feeding behavior has not been shown",
+        "Beetles are never consumers"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Nutrients released through breakdown may later become part of a new leaf.",
+      "explanation": "Plants can take up available nutrients that were once in other materials.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "A fungus returns all the leaf's stored energy to the plant to use again without sunlight.",
+      "explanation": "Nutrients may return, but plants need a continuing energy source.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

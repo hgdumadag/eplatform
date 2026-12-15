@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q2-topic-vertebrates-and-invertebrates-practice",
+  "examType": "practice",
+  "title": "With or Without a Backbone? Animals Around Us Practice",
+  "description": "Recall key ideas and use explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What makes an animal a vertebrate?",
+      "explanation": "Backbone presence is the defining feature.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It has a backbone",
+        "It has a hard shell",
+        "It has wings",
+        "It lives on land"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Which animal is a vertebrate?",
+      "explanation": "Tilapia is a fish with a vertebral column.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Earthworm",
+        "Tilapia",
+        "Snail",
+        "Shrimp"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which animal is an invertebrate?",
+      "explanation": "Spiders lack a backbone.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Frog",
+        "Spider",
+        "Carabao",
+        "House gecko"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What is the outer skeleton of a crab called?",
+      "explanation": "The rigid outer covering supports and protects the crab.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Backbone",
+        "Germ",
+        "Exoskeleton",
+        "Feather"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "How many legs does a typical adult insect have?",
+      "explanation": "Adult insects have three pairs of legs.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Six",
+        "Eight",
+        "Four",
+        "Ten"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which kind of vertebrate is a house gecko?",
+      "explanation": "A gecko is a kind of lizard, which is a reptile.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Mammal",
+        "Amphibian",
+        "Fish",
+        "Reptile"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A snail's shell is its backbone.",
+      "explanation": "The outer shell is not a vertebral column.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A shark is a vertebrate even though its skeleton is mostly cartilage.",
+      "explanation": "The vertebral column, not hard bone alone, is the decisive feature.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    }
+  ]
+}

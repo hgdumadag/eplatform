@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q2-topic-plant-propagation-methods",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 2,
+  "topicName": "Can You Grow a Plant Without a Seed? Cuttings, Budding, Layering, and Grafting",
+  "description": "Grade 6 Science, Quarter 2, Lesson 3: vegetative propagation.",
+  "learningObjectives": [
+    "Compare cuttings, budding, layering, and grafting.",
+    "Recognize how plant parts can grow without using seeds.",
+    "Design a fair comparison with repeats and a measurable outcome."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 2",
+    "vegetative propagation"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

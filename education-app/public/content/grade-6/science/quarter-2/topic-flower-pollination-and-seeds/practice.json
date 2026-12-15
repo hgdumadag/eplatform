@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q2-topic-flower-pollination-and-seeds-practice",
+  "examType": "practice",
+  "title": "From Flower to Seed: How Pollination Works Practice",
+  "description": "Recall key ideas and use explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Which flower part produces pollen?",
+      "explanation": "Anthers release pollen grains.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Ovary wall",
+        "Anther",
+        "Stigma",
+        "Petal"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Where does pollen land in pollination?",
+      "explanation": "The stigma is the pollen-receiving part.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Stigma",
+        "Petal edge",
+        "Root tip",
+        "Seed coat"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "What is fertilization in a flowering plant?",
+      "explanation": "Fertilization is the joining of reproductive cells inside the ovule.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A male reproductive cell joins an egg cell",
+        "A mature seed begins to sprout",
+        "Pollen first lands on the stigma",
+        "A bee visits a flower"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Which flower structure can develop into a seed after fertilization?",
+      "explanation": "Fertilized ovules can develop into seeds.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Anther",
+        "Ovule",
+        "Stigma",
+        "Petal"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Which can carry pollen between flowers?",
+      "explanation": "Pollen can stick to a bee and be carried to another flower.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "An ovule growing inside the ovary",
+        "A seed sprouting underground",
+        "A root staying in the soil",
+        "A visiting bee"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "In many flowering plants, what part usually develops into the fruit?",
+      "explanation": "The ovary often develops around the seeds.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Anther",
+        "Stigma",
+        "Ovary",
+        "Root tip"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Pollen on the stigma proves that a seed already formed.",
+      "explanation": "Pollen transfer is an earlier step than fertilization and seed development.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Wind can transfer pollen in some flowering plants.",
+      "explanation": "Some plants rely on wind rather than insects for pollen transfer.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    }
+  ]
+}

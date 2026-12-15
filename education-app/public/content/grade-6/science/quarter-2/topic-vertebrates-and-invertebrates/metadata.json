@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q2-topic-vertebrates-and-invertebrates",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 2,
+  "topicName": "With or Without a Backbone? Animals Around Us",
+  "description": "Grade 6 Science, Quarter 2, Lesson 4: animal classification.",
+  "learningObjectives": [
+    "Classify animals as vertebrates or invertebrates using the backbone criterion.",
+    "Recognize common groups using more than one feature.",
+    "Explain why shells, wings, and habitat alone do not reveal whether an animal has a backbone."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 2",
+    "animal classification"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

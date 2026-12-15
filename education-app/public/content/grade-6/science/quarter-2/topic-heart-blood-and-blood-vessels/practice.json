@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q2-topic-heart-blood-and-blood-vessels-practice",
+  "examType": "practice",
+  "title": "Follow a Drop of Blood: The Heart, Blood, and Blood Vessels Practice",
+  "description": "Recall key ideas and use explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Which organ pumps blood?",
+      "explanation": "The heart's muscle pumps blood into vessels.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Heart",
+        "Lungs",
+        "Stomach",
+        "Brain"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Which vessels carry blood away from the heart?",
+      "explanation": "The direction away from the heart defines arteries.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Arteries",
+        "Capillaries",
+        "Airways",
+        "Veins"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Where does blood pick up oxygen from breathed air?",
+      "explanation": "In the lungs, oxygen moves from air into blood.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Right side of heart",
+        "Left arm",
+        "Lungs",
+        "Stomach"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Where do most exchanges between blood and nearby body cells occur?",
+      "explanation": "Thin capillary walls allow exchange near cells.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Large veins",
+        "Capillaries",
+        "Large arteries",
+        "Heart valves"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Which part of blood carries most of its oxygen?",
+      "explanation": "Red blood cells carry most of the oxygen in blood.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Plasma alone",
+        "Red blood cells",
+        "White blood cells",
+        "Platelets"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Where does blood go next after the right side of the heart pumps it out?",
+      "explanation": "The right side sends blood to the lungs.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Stomach",
+        "Left leg",
+        "Brain",
+        "Lungs"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Veins carry blood toward the heart.",
+      "explanation": "The vein label describes which way blood flows.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Blood is the pump of the circulatory system.",
+      "explanation": "The heart pumps; blood is what moves.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q2-topic-competition-and-predation-assessment",
+  "examType": "assessment",
+  "title": "Compete or Hunt? How Organisms Interact Assessment",
+  "description": "Apply your science ideas to new examples and the observations provided.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Two kinds of birds eat the same few fruit clusters before they refill. Which interaction does this evidence support?",
+      "explanation": "They use the same food and there is not enough for unlimited use.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Pollination between the birds",
+        "Competition for fruit",
+        "Predation by one bird on the other",
+        "Both birds acting as producers"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Two plants of the same kind grow closely enough that one shades the other. What can they be competing for?",
+      "explanation": "The shading reduces a resource the other plant needs.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Light",
+        "Predators",
+        "Anthers from different animals",
+        "Red blood cells"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A heron catches a living small fish. Which statement is correct?",
+      "explanation": "This is an example of catching and eating live prey.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The fish is the predator because it swims",
+        "The pair competes for nesting spaces",
+        "The heron is scavenging the living fish",
+        "The heron is the predator and the fish is the prey"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Two insects are found side by side on a leaf, which shows no feeding damage. What should a learner conclude about competition?",
+      "explanation": "Look for a shared limited resource rather than assuming an interaction from proximity.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Sharing a place alone is not enough evidence",
+        "Insects cannot compete for resources",
+        "The larger insect must have eaten the smaller one",
+        "They must compete because they are near each other"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A class keeps soil, lighting, water per pot, and pot size the same, then changes the number of pechay seedlings per pot. What does a height difference support most directly?",
+      "explanation": "Crowding is the factor directly changed; exactly which resource mattered needs another test.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "All seedlings in nature have the same result",
+        "The shorter seedlings fought each other",
+        "Crowding affected growth under those conditions",
+        "Light alone caused the entire difference"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which additional observation best supports competition for water between plants?",
+      "explanation": "The observation links a shared, limited resource to an outcome.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The plants have different leaf shapes",
+        "Both plants are green in a textbook picture",
+        "The plants draw from the same small water supply and some grow better when more is provided under otherwise similar conditions",
+        "One plant was seen at night"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Why could a predator's population change after its main prey becomes scarce?",
+      "explanation": "The feeding link suggests a possible effect, not a guaranteed outcome.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A predator becomes a plant when food is scarce",
+        "There may be less food for it, although its response also depends on other food and conditions",
+        "Prey loss always makes predators increase",
+        "Predators do not need to eat prey"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Two crabs use the same sheltered spots at low tide; one loses access when all spots are occupied. Which resource is limited?",
+      "explanation": "Use of a shelter can make it unavailable to the second crab.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Shelter",
+        "Water vapor as a food",
+        "A backbone",
+        "Light as the only energy source"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A spider and a gecko both catch insects, and later a gecko catches a spider. Which distinction fits?",
+      "explanation": "The same organisms can take part in more than one interaction.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Predation cancels all competition in the habitat",
+        "They may compete for insects and can also have a predator–prey interaction",
+        "Catching the spider is competition only",
+        "They cannot compete because they are different species"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "What would best test whether having less space reduces pechay growth?",
+      "explanation": "A matched, repeated comparison makes crowding the intended difference.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Put one plant in sun and six in shade and compare once",
+        "Change plant species whenever the number changes",
+        "Use one pot and write the expected outcome instead of measuring",
+        "Compare more and fewer seedlings in repeated matching pots, then measure growth the same way"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Two animals can compete even if they visit a food patch at different times.",
+      "explanation": "One animal can leave less of the limited food for the one arriving later.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "If a frog eats a living insect, the frog and insect are only competing for the same food.",
+      "explanation": "This observation shows predation, not shared use of a limited food.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

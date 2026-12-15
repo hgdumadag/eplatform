@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q2-topic-biotic-and-abiotic-ecosystem-factors-assessment",
+  "examType": "assessment",
+  "title": "What Keeps a Pond Alive? Living and Nonliving Factors Assessment",
+  "description": "Apply your science ideas to new examples and the observations provided.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Water clouds after a storm. Which measurement would most directly test whether cloudiness changed how much light reaches underwater plants?",
+      "explanation": "Matching depth and lighting tests the proposed change directly.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Compare light at the same depth in the clear and cloudy water under similar lighting",
+        "Count frogs in two different forests",
+        "Measure air temperature without looking below the surface",
+        "Weigh the plants on different scales without measuring light"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A note lists sunlight, fish, and algae. Which are living biotic components?",
+      "explanation": "Fish and algae are organisms, while sunlight is abiotic.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Sunlight and algae",
+        "Only sunlight",
+        "Sunlight and fish",
+        "Fish and algae"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Fish numbers in a surveyed area appear lower on two days when the water there is warmer. What is the best conclusion?",
+      "explanation": "A pattern in observations suggests a relationship without ruling out other causes.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Fish are an abiotic factor if their numbers fall",
+        "Temperature could be related, but more evidence is needed to tell why the fish count changed",
+        "The two records prove temperature is the only cause",
+        "Warm water always makes every fish die"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A thick cover of floating plants blocks sunlight to the bottom. Which sentence explains an interaction?",
+      "explanation": "A biotic component can change abiotic conditions in a habitat.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Sunlight makes the floating plants into abiotic factors",
+        "Shade is a new living organism",
+        "Living plants change a nonliving light condition below them",
+        "Water depth alone proves which plants caused the shade"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "In one area, a pond has shallow water and living snails. Which is the abiotic factor in this pair?",
+      "explanation": "Depth describes a nonliving condition.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The snail population",
+        "Living snails",
+        "The snail's feeding behavior",
+        "Water depth"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A survey says a pond area has less dissolved oxygen than before. Which organism would be directly affected by taking in that oxygen through gills?",
+      "explanation": "Fish take dissolved oxygen from the surrounding water.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A fish in that area",
+        "A bird perched on a dry fence",
+        "A leaf above the pond surface",
+        "A house cat sleeping indoors"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A student marks dry fallen leaves as “a current living producer.” How should that entry be corrected?",
+      "explanation": "Dead leaves remain organic matter from a plant, not a currently living producer.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Mark them as daylight because they were once green",
+        "Mark them as newly formed rock",
+        "Label them dead organic material; they came from a producer but are no longer living",
+        "Mark them as a living predator"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "You can see a pond marker only 10 cm below the surface today instead of 25 cm before rain, with the same viewing conditions. What can you claim?",
+      "explanation": "Visibility depth describes water clarity in this setup, not pond depth itself.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Fish ate the extra light",
+        "The marker was visible to a shallower depth after rain",
+        "The pond definitely lost 15 cm of water",
+        "All the mud settled before the second check"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "What would make a day-to-day pond oxygen comparison more reliable?",
+      "explanation": "Comparable conditions make the recorded change easier to interpret.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Measure at the same site, depth, and time of day with the same method",
+        "Measure morning at the surface one day and night at the bottom the next day",
+        "Move to a different pond each day",
+        "Only count plants and guess the readings"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "What is a sound claim if a drying pond loses shallow habitat for tadpoles?",
+      "explanation": "A change in an abiotic condition can shrink places where organisms can live.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "All tadpoles are now fish",
+        "Lower water availability could reduce suitable space for tadpoles",
+        "Tadpoles must live in completely dry soil",
+        "The sun stopped providing energy"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A living organism and a nonliving feature can affect each other in an ecosystem.",
+      "explanation": "Plants can change light availability, and light can affect plant growth.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "One cloudier picture by itself proves all submerged plants have died.",
+      "explanation": "A photo showing cloudiness does not establish plant survival or the cause of any change.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

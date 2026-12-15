@@ -1,0 +1,50 @@
+{
+  "id": "grade-6-science-q2-topic-plant-propagation-methods-trials",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "table-explorer",
+  "title": "Rooting Trial Explorer",
+  "prompt": "These are sample data for one comparable pair of stems from each parent. Sort the records or count the Yes entries. How many rooted by day 21 using each method?",
+  "props": {
+    "initialSortKey": "parent",
+    "columns": [
+      {
+        "key": "parent",
+        "label": "Parent plant"
+      },
+      {
+        "key": "cutting",
+        "label": "Cutting rooted?"
+      },
+      {
+        "key": "layer",
+        "label": "Layer rooted?"
+      }
+    ],
+    "rows": [
+      {
+        "parent": 1,
+        "cutting": "Yes",
+        "layer": "Yes"
+      },
+      {
+        "parent": 2,
+        "cutting": "No",
+        "layer": "Yes"
+      },
+      {
+        "parent": 3,
+        "cutting": "Yes",
+        "layer": "Yes"
+      },
+      {
+        "parent": 4,
+        "cutting": "No",
+        "layer": "No"
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "| Parent plant | Cutting rooted? | Layer rooted? |\n| --- | --- | --- |\n| 1 | Yes | Yes |\n| 2 | No | Yes |\n| 3 | Yes | Yes |\n| 4 | No | No |"
+  }
+}

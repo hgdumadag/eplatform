@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q2-topic-plant-propagation-methods-assessment",
+  "examType": "assessment",
+  "title": "Can You Grow a Plant Without a Seed? Cuttings, Budding, Layering, and Grafting Assessment",
+  "description": "Apply your science ideas to new examples and the observations provided.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A sampaguita shoot is bent into contact with a rooting medium and is cut from the parent only after roots appear. What was done?",
+      "explanation": "Roots formed while the shoot was attached to the parent.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Germinating a seed",
+        "Taking a cutting first",
+        "Budding",
+        "Layering"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A nursery joins a shoot piece from a favored calamansi plant to a compatible rooted plant. What names fit the parts?",
+      "explanation": "A graft combines a shoot piece and a rooted base with separate roles.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The favored shoot is the scion; the rooted base is the rootstock",
+        "Both parts are called seeds",
+        "The shoot is an ovule; the rooted base is pollen",
+        "The rooted base is the scion; the shoot is the rootstock"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A gardener inserts one bud from a favored variety into a compatible rooted plant. Which method is most specific?",
+      "explanation": "Budding is a kind of grafting that uses one bud.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A stem cutting rooted on its own",
+        "Budding",
+        "Layering",
+        "Seed germination"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Two groups compare rooting methods. One uses mature woody stems and one uses young soft stems. What needs improving?",
+      "explanation": "Keeping stem age similar makes the test fairer.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Use comparable stems for both methods so stem age does not explain the difference",
+        "Record only the group with more roots",
+        "Water only the older stems",
+        "Switch to a new species for one group"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "On day 21 roots are visible on 4 of 5 layers and 2 of 5 cuttings. Which claim is supported?",
+      "explanation": "The results apply to the conditions and variety tested.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "More layers rooted by day 21 in this test",
+        "All five layers rooted",
+        "Layers always root faster for every kind of plant",
+        "Cuttings cannot ever form roots"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which plans a fairer comparison when parent plants can differ in vigor?",
+      "explanation": "Comparable stems across parents reduce the chance that one parent drives the result.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Use unrelated species for each method",
+        "Test both methods on similar stems across several comparable parents",
+        "Choose only the best-looking result from each group",
+        "Use the healthiest parent for one method and the weakest for the other"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A tree has a scion of variety A on rootstock B. A fruit grows on the scion. Which statement is best?",
+      "explanation": "The variety of the shoot remains A even with roots supplied by B.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The fruit must be variety B because roots supply water",
+        "The fruit grew directly from the roots",
+        "The fruit-bearing shoot is variety A; the rootstock is B",
+        "Grafting makes all parts a new inherited cross"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Stems are scored at day 14 for one method and day 28 for the other. Why is that a problem?",
+      "explanation": "An equal observation window is needed for a fair comparison.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Results are fair as long as both dates are written down",
+        "Rooting can only be checked at day 21 for every plant",
+        "The groups had different amounts of time to root",
+        "The method with fewer days must always win"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A branch is cut first and then placed in an appropriate rooting medium. Why is it not layering?",
+      "explanation": "Timing of detachment is the important distinction.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It belongs to a flowering species",
+        "It was detached before roots formed",
+        "It used a living stem",
+        "It might eventually become a whole plant"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "A student wants to find what percent of stems rooted. What must be recorded?",
+      "explanation": "A percentage needs both successes and the original total.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only the count of pots after throwing away failed stems",
+        "The most attractive leaf in both groups",
+        "Only the best specimen's height",
+        "How many showed roots and how many started in each group"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A cutting can share its parent's inherited traits yet grow differently under poorer light.",
+      "explanation": "Environment affects growth even when plants share inherited traits.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "A comparison of rooting methods is fairer if one group also receives more light.",
+      "explanation": "A light difference could influence the outcome, so keep light comparable.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}
