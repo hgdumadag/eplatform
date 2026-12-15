@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q1-topic-replication-and-measurements",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 1,
+  "topicName": "Try It Again: Repeating Trials and Recording Results",
+  "description": "Grade 6 Science, Quarter 1, Lesson 9: replication and accurate measurement.",
+  "learningObjectives": [
+    "Plan at least three independent trials for each condition and record units.",
+    "Use a data table and simple averages to compare results.",
+    "Explain what to do with an unusual reading without deleting or replacing it by guesswork."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 1",
+    "replication and accurate measurement"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q1-topic-air-as-a-mixture",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 1,
+  "topicName": "What’s in the Air We Breathe?",
+  "description": "Grade 6 Science, Quarter 1, Lesson 5: air composition.",
+  "learningObjectives": [
+    "Describe air as a mixture rather than one gas.",
+    "Identify nitrogen, oxygen, carbon dioxide, and water vapor in air.",
+    "Interpret a simple dry-air model without confusing dry air with humid air."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 1",
+    "air composition"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q1-topic-evaporation-and-condensation-assessment",
+  "examType": "assessment",
+  "title": "The Disappearing Puddle: Evaporation and Condensation Assessment",
+  "description": "Apply what you learned to new examples, observations, and decisions.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A thin water film disappears from a classroom window ledge on a cool day. What happened to the water that did not run off?",
+      "points": 1,
+      "explanation": "A thin film can evaporate well below the boiling point.",
+      "type": "multiple-choice",
+      "options": [
+        "It had to boil first",
+        "It turned into a new substance",
+        "It became liquid drops in the air without first becoming vapor",
+        "It entered the air as vapor"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Which comparison isolates the effect of exposed area on drying?",
+      "points": 1,
+      "explanation": "Only the exposed surface area should be deliberately changed.",
+      "type": "multiple-choice",
+      "options": [
+        "Equal amounts at the same location, spread wide on one plate and held in a small patch on the other",
+        "Different amounts spread over the same area",
+        "Equal amounts on identical plates, one beside a fan and one in a closed cabinet",
+        "Different amounts on different plates, one in shade and one in sun"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "The inside of a sealed clear container gets droplets on its cooler lid above warm water. Which path fits?",
+      "points": 1,
+      "explanation": "Water evaporates below and condenses on the cooler lid.",
+      "type": "multiple-choice",
+      "options": [
+        "Liquid in the container → ice → drops on the lid",
+        "Water vapor outside → drops outside → drops inside",
+        "Liquid in the container → vapor → drops on the lid",
+        "Lid material → vapor → drops on the lid"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A room-temperature spoon and a chilled spoon are left side by side. Only the chilled spoon develops tiny beads. What does that support?",
+      "points": 1,
+      "explanation": "The cold spoon cools nearby moist air. It is not a source of new water.",
+      "type": "multiple-choice",
+      "options": [
+        "A sufficiently cool surface helps vapor condense",
+        "The spoon made new water when it cooled",
+        "The room-temperature spoon absorbed the beads",
+        "Water passes through any cold metal"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Two matching wet cloths start with equal amounts of water. One dries faster beside a fan at the same temperature. What best explains this?",
+      "points": 1,
+      "explanation": "Air movement helps carry vapor away from the wet surface.",
+      "type": "multiple-choice",
+      "options": [
+        "The fan boils the water inside the cloth",
+        "The fan condenses vapor into the cloth",
+        "The fan turns fibers into vapor",
+        "Moving air replaces the moist air close to the cloth"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A learner calls a faint white cloud near a cool window 'visible water vapor.' What correction is best?",
+      "points": 1,
+      "explanation": "Condensed suspended droplets scatter light and make mist visible.",
+      "type": "multiple-choice",
+      "options": [
+        "All water vapor is visible if the room is cool",
+        "The cloud is solid window material",
+        "The white cloud is tiny liquid droplets; water vapor itself is invisible",
+        "The cloud proves the room temperature is boiling"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Why might wet laundry dry more slowly on a very humid day if temperature and airflow are the same?",
+      "points": 1,
+      "explanation": "Higher humidity reduces how readily more water joins the air as vapor.",
+      "type": "multiple-choice",
+      "options": [
+        "Every drop condenses before leaving the cloth",
+        "The air already contains more water vapor, which usually slows net evaporation",
+        "Water freezes faster in humid air",
+        "Humid air contains no water vapor"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "How does energy move during condensation on a cool surface?",
+      "points": 1,
+      "explanation": "Condensing water transfers energy to the surroundings.",
+      "type": "multiple-choice",
+      "options": [
+        "There is no energy transfer when droplets form",
+        "Water vapor releases energy as it changes to liquid",
+        "The surface sends enough energy to boil the drops",
+        "The water must absorb energy to change from gas to liquid"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "Which observation gives the strongest evidence of condensation rather than a spill?",
+      "points": 1,
+      "explanation": "Drops appearing on a previously dry cold underside in moist air support condensation.",
+      "type": "multiple-choice",
+      "options": [
+        "Beads form on the underside of a dry cold lid held over moist air",
+        "A wet cloth leaves a mark when pressed on a table",
+        "A bottle tips and a wet trail runs from its open neck",
+        "Water stays on a plate moments after it has been poured"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "A closed jar contains a damp towel. Later there are droplets on the cooler glass. What should happen to the jar's total mass if it did not leak?",
+      "points": 1,
+      "explanation": "Water moved inside the closed jar between states and locations, not across its boundary.",
+      "type": "multiple-choice",
+      "options": [
+        "It should increase as the droplets form",
+        "It should stay about the same",
+        "It depends only on whether the drops roll down",
+        "It should decrease as the towel dries"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Condensation and evaporation can both occur in different parts of the same closed jar.",
+      "points": 1,
+      "explanation": "A warmer damp surface can supply vapor while a cooler surface collects droplets.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "Droplets on a glasses lens prove the lens itself gave off water.",
+      "points": 1,
+      "explanation": "Moist air can supply the water that condenses on a cool lens.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

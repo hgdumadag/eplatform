@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q1-topic-mixtures-solutions-and-suspensions-assessment",
+  "examType": "assessment",
+  "title": "What’s in the Glass? Solutions and Suspensions Assessment",
+  "description": "Apply what you learned to new examples, observations, and decisions.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Sample A is an evenly colored sugar solution. Sample B contains water with grains visible near the bottom. Which statement is most accurate?",
+      "points": 1,
+      "explanation": "Color does not prevent a solution from being uniform; a separate solid makes B nonuniform.",
+      "type": "multiple-choice",
+      "options": [
+        "Both are uniform because they contain water",
+        "Neither can be a mixture",
+        "A is uniform; B is not uniform",
+        "A is nonuniform because it has color; B is uniform because it has settled"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A learner takes equal spoonfuls from the top and bottom of well-mixed, fully dissolved saltwater. What should be true?",
+      "points": 1,
+      "explanation": "Composition is uniform once all the salt dissolves and mixes through the water.",
+      "type": "multiple-choice",
+      "options": [
+        "The top spoonful has no water",
+        "The spoonfuls contain about equal amounts of dissolved salt",
+        "Only the bottom spoonful contains salt",
+        "Only the top spoonful contains dissolved salt"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A drink sample becomes clear on top after solid pulp settles. What does that suggest about the pulp?",
+      "points": 1,
+      "explanation": "Settling is evidence that pulp particles remained separate from the water.",
+      "type": "multiple-choice",
+      "options": [
+        "It dissolved and disappeared permanently",
+        "It was dispersed, not dissolved",
+        "It became the solvent",
+        "It changed into a gas"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A student stirred sugar into water and later found grains on the bottom. What is the best description of the entire cup?",
+      "points": 1,
+      "explanation": "The settled grains are a separate part of the overall sample.",
+      "type": "multiple-choice",
+      "options": [
+        "A uniform solution because all sugar must dissolve",
+        "A single solid with no liquid component",
+        "Pure water because no grains are floating",
+        "A liquid solution plus a separate solid; the whole cup is nonuniform"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Two clear mixtures look alike, but only one leaves a dry solid when equal samples evaporate in dishes at room temperature. What does that show?",
+      "points": 1,
+      "explanation": "Water can leave while a dissolved substance remains as residue.",
+      "type": "multiple-choice",
+      "options": [
+        "The residue proves the water became a solid",
+        "Both dishes must contain identical mixtures",
+        "A clear sample can contain dissolved material",
+        "Only cloudy mixtures contain solids"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A jar of water with clay particles is cloudy after stirring and clearer at the top the next day. Which action best tests whether some material settled?",
+      "points": 1,
+      "explanation": "Looking at undisturbed regions tests for a difference caused by settling.",
+      "type": "multiple-choice",
+      "options": [
+        "Compare material near the bottom with the clearer top without stirring",
+        "Shake the jar first and then compare the layers immediately",
+        "Pour more water in before looking",
+        "Taste both layers"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "An evenly tinted solution has no layers or particles. What should a learner avoid concluding just because it is tinted?",
+      "points": 1,
+      "explanation": "A uniform solution can have a color.",
+      "type": "multiple-choice",
+      "options": [
+        "It must be nonuniform",
+        "Its color could be evenly spread",
+        "It may contain more than one substance",
+        "It could contain dissolved material"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A learner puts one spoonful of fully dissolved sugar solution into a second cup and one spoonful of sand suspension into a third. What can differ from scoop to scoop after settling?",
+      "points": 1,
+      "explanation": "A partly settled mixture will not have the same composition throughout.",
+      "type": "multiple-choice",
+      "options": [
+        "The composition of scoops from a uniform sugar solution",
+        "Whether a spoonful of water is a liquid",
+        "The identity of water itself",
+        "The number of sand grains in scoops from the suspension"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "Which observation most directly distinguishes oil and water from a fully dissolved solution?",
+      "points": 1,
+      "explanation": "Separate layers provide direct evidence of nonuniform composition.",
+      "type": "multiple-choice",
+      "options": [
+        "The oil forms a separate layer after standing",
+        "The sample can be poured",
+        "The sample weighs more than the empty cup",
+        "Both parts take the shape of the cup"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "After mixing, a learner says a clear liquid must be pure. Which response uses a sound example?",
+      "points": 1,
+      "explanation": "Transparency alone does not tell you the number of substances.",
+      "type": "multiple-choice",
+      "options": [
+        "A transparent glass proves the liquid is pure",
+        "Saltwater can look clear even though it contains dissolved salt",
+        "Clear liquids contain only one substance by definition",
+        "A clear liquid cannot keep a solute"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A fully dissolved mixture can be uniform and still contain more than one substance.",
+      "points": 1,
+      "explanation": "Uniform describes how components are distributed, not how many there are.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "Settled sand has become a solute because it is no longer floating.",
+      "points": 1,
+      "explanation": "Settled sand did not dissolve. It remains a separate solid.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

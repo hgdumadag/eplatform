@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q1-topic-designing-a-fair-test-assessment",
+  "examType": "assessment",
+  "title": "Change One Thing: How to Design a Fair Test Assessment",
+  "description": "Apply what you learned to new examples, observations, and decisions.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "To test whether cup covers affect evaporation, which setup is fairest?",
+      "points": 1,
+      "explanation": "Coverage is the planned difference; container, starting amount, and location are matched.",
+      "type": "multiple-choice",
+      "options": [
+        "Cover a large cup and leave a much smaller one open",
+        "Match the covers but use very different amounts of water",
+        "Matching cups with equal water side by side; cover one and leave the other open",
+        "Put the covered cup outside and the uncovered cup in a cupboard"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Mia tests whether exposed water area affects the amount lost after 30 minutes. Which is the dependent variable?",
+      "points": 1,
+      "explanation": "The dependent variable is the result Mia measures.",
+      "type": "multiple-choice",
+      "options": [
+        "The amount of water lost in 30 minutes",
+        "The position of the clock",
+        "The exposed surface area",
+        "The starting amount of water"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Two groups compare melt times using the same size cubes. One stops when the cube is half gone and the other stops when none is visible. What must change?",
+      "points": 1,
+      "explanation": "The groups measured different endpoints, so their times are not directly comparable.",
+      "type": "multiple-choice",
+      "options": [
+        "Ignore the timer and choose the faster one by sight",
+        "Record both numbers as if the finish rules matched",
+        "Use one shared observable finish rule",
+        "Use different initial ice sizes to balance the rules"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "An ice cube in sunlight was twice as large as an ice cube in shade. The smaller cube melted first. Which conclusion is justified?",
+      "points": 1,
+      "explanation": "Starting size could affect the times, so change only the factor you intend to test.",
+      "type": "multiple-choice",
+      "options": [
+        "Shade always melts ice faster",
+        "This test cannot isolate the effect of sunlight because starting size differed",
+        "Sunlight never warms an ice cube",
+        "The cubes had equal sizes because both were ice"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A group compares how different amounts of stirring affect dissolving. Which detail is a control rather than a result?",
+      "points": 1,
+      "explanation": "Sugar amount is held constant so it does not explain a time difference.",
+      "type": "multiple-choice",
+      "options": [
+        "Use the same amount of sugar every time",
+        "Count seconds until the last visible grains disappear",
+        "Stir one cup more often than the other",
+        "Record the faster time when it occurs"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A student wants to compare how water temperature affects dissolving time. Which plan changes only water temperature?",
+      "points": 1,
+      "explanation": "The fair plan matches relevant conditions and changes the starting temperature.",
+      "type": "multiple-choice",
+      "options": [
+        "Use a larger cup and more water for the cooler test",
+        "Use the same sugar and water amounts, cup type, and stirring rule, but different safe starting temperatures",
+        "Change both temperature and sugar type",
+        "Change the temperature and start the timer at different times after adding sugar"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "What is the best measurable question about cloth drying?",
+      "points": 1,
+      "explanation": "The question names one factor, one outcome, a unit, and a time window.",
+      "type": "multiple-choice",
+      "options": [
+        "What are all the possible things that affect materials?",
+        "Does moving air change how many grams an equally wet cloth loses in 10 minutes?",
+        "Which cloth seems nicest after a while?",
+        "Do fans make things better?"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "In today's sunny-versus-shaded trial, a gust hits only the sunny plate for several minutes. What should the group do?",
+      "points": 1,
+      "explanation": "A relevant unplanned difference should be recorded and addressed rather than hidden.",
+      "type": "multiple-choice",
+      "options": [
+        "Delete all mention of wind from their notes",
+        "Conclude sunlight had no effect because wind exists",
+        "Change the time reading to compensate by guesswork",
+        "Record the gust as a limitation and repeat under more comparable conditions"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A student wants to compare ice melting on tile and on wood. How should they set up the two surfaces?",
+      "points": 1,
+      "explanation": "Matching surroundings makes the surface material the intended difference.",
+      "type": "multiple-choice",
+      "options": [
+        "In the same room with similar starting temperatures and equal cubes",
+        "Use cubes of different shapes",
+        "Set the tile on an operating heater",
+        "Put the tile in the sun and wood in the shade"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Which recording plan makes drying results most comparable?",
+      "points": 1,
+      "explanation": "The measured outcome, interval, device, and unit should match.",
+      "type": "multiple-choice",
+      "options": [
+        "Use mass for one sample and color for the other",
+        "Use grams for one, then label an unconverted cup reading as grams",
+        "Weigh only the quicker-looking sample",
+        "Record the start and 10-minute masses in grams on the same scale for both samples"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A fair plan can still have an unexpected event, and it should be noted.",
+      "points": 1,
+      "explanation": "Good records show whether the test conditions actually stayed comparable.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "A prediction makes it unnecessary to measure the result.",
+      "points": 1,
+      "explanation": "A prediction is what you expect; a measurement supplies the evidence.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

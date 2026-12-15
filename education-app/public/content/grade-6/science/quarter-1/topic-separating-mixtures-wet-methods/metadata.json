@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q1-topic-separating-mixtures-wet-methods",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 1,
+  "topicName": "Separating Mixtures: Settling, Pouring Off, Filtering, and Evaporation",
+  "description": "Grade 6 Science, Quarter 1, Lesson 7: decantation and filtration.",
+  "learningObjectives": [
+    "Distinguish settling, decantation, filtration, and evaporation.",
+    "Choose a method based on whether particles are dissolved or suspended and what to recover.",
+    "Explain why clear filtered water is not necessarily safe to drink."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 1",
+    "decantation and filtration"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

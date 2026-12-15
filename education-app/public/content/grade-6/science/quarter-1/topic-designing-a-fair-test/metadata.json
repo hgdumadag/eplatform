@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q1-topic-designing-a-fair-test",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 1,
+  "topicName": "Change One Thing: How to Design a Fair Test",
+  "description": "Grade 6 Science, Quarter 1, Lesson 8: fair tests.",
+  "learningObjectives": [
+    "Turn a question into a measurable comparison.",
+    "Identify what to change, what to measure, and what to keep the same.",
+    "Spot and fix a test that changes more than one factor at a time."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 1",
+    "fair tests"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

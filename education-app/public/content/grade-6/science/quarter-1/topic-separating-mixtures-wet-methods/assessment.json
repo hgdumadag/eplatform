@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q1-topic-separating-mixtures-wet-methods-assessment",
+  "examType": "assessment",
+  "title": "Separating Mixtures: Settling, Pouring Off, Filtering, and Evaporation Assessment",
+  "description": "Apply what you learned to new examples, observations, and decisions.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "You want to recover dry salt from water containing coarse sand and dissolved salt. Which sequence works?",
+      "points": 1,
+      "explanation": "Filtration removes coarse sand; evaporation recovers dissolved salt from the liquid.",
+      "type": "multiple-choice",
+      "options": [
+        "Filter twice through ordinary paper and collect pure salt on the second filter",
+        "Filter out the sand, then evaporate water from the collected salt solution",
+        "Decant clear liquid and discard it; the salt always stays with sand",
+        "Evaporate all the water first and assume the dry mixed solids are separated"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "After sediment settles overnight, a learner shakes the jar before pouring. Why is the poured liquid cloudier?",
+      "points": 1,
+      "explanation": "Disturbing sediment reverses the separation achieved by waiting.",
+      "type": "multiple-choice",
+      "options": [
+        "Shaking mixed the sediment back into the upper liquid",
+        "Shaking prevented the grains from ever having settled",
+        "Shaking dissolved all solids to form a clear solution",
+        "Shaking removed water from the cup"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A learner wants to collect coarse grounds and also keep the liquid from a room-temperature coffee mixture. Which step best separates both in one pass?",
+      "points": 1,
+      "explanation": "The filter keeps coarse grounds while the liquid is collected.",
+      "type": "multiple-choice",
+      "options": [
+        "Shake it before drinking",
+        "Evaporate the whole mixture in a dish",
+        "Use a magnet to attract the grounds",
+        "Pour it through a suitable paper filter into a second cup"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What shows that dissolved salt passed through paper?",
+      "points": 1,
+      "explanation": "Salt residue left after drying provides evidence of dissolved salt in the collected liquid.",
+      "type": "multiple-choice",
+      "options": [
+        "Water wet the paper",
+        "A few grains appear on the filter",
+        "The collecting cup is transparent",
+        "The clear collected liquid leaves crystals when it dries"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A learner needs to recover both clean water and dissolved salt from saltwater. What is missing if they only use an open evaporation dish?",
+      "points": 1,
+      "explanation": "Evaporation alone leaves salt but lets water escape; collecting the water requires condensation.",
+      "type": "multiple-choice",
+      "options": [
+        "A magnet to attract dissolved salt",
+        "A way to collect and condense the water vapor",
+        "A stirring step to stop salt from dissolving",
+        "A sieve to collect the vapor as a gas"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Water poured off from fine sediment is still slightly cloudy. What does this tell you?",
+      "points": 1,
+      "explanation": "Decantation does not guarantee all suspended particles are removed.",
+      "type": "multiple-choice",
+      "options": [
+        "The dissolved salt must have settled as visible layers",
+        "All the water evaporated",
+        "Some suspended particles likely remained in the liquid",
+        "No mixture was present"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A tray has clean sand in water. After waiting you want only to remove the clear upper water, leaving the sand and a little water in the tray. Which step fits?",
+      "points": 1,
+      "explanation": "Decanting removes the upper portion without needing to empty the original tray.",
+      "type": "multiple-choice",
+      "options": [
+        "Decant the upper water carefully",
+        "Use a magnet to collect the sand",
+        "Evaporate all the water immediately",
+        "Stir the sand to keep it moving"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Two paper filters have different pore sizes. Which result is most likely for particles smaller than the coarse pores but bigger than the fine pores?",
+      "points": 1,
+      "explanation": "The openings must be smaller than the particles for the filter to retain them.",
+      "type": "multiple-choice",
+      "options": [
+        "They pass through the coarse filter and are trapped by the fine filter",
+        "They are trapped by both because they are solid",
+        "They pass through both because both filters are paper",
+        "They pass only through the fine filter"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "Which method best matches collecting salt from the remaining pool in a salt-making pond?",
+      "points": 1,
+      "explanation": "Removing water as vapor lets the dissolved salt form solid crystals.",
+      "type": "multiple-choice",
+      "options": [
+        "Letting the dissolved salt settle immediately by gravity",
+        "Allowing the water to evaporate so salt remains",
+        "Picking salt out before crystals form",
+        "Passing the solution through ordinary filter paper to catch the salt"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "A friend claims the clear liquid from filtered floodwater is safe. What is the best reply?",
+      "points": 1,
+      "explanation": "Appearance alone cannot establish that water is safe.",
+      "type": "multiple-choice",
+      "options": [
+        "A filter turns every liquid into pure water",
+        "Safety can be checked by tasting a sip",
+        "Clarity does not show whether harmful dissolved materials or organisms remain",
+        "It is safe as long as the filter removed visible soil"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Decanting can leave some water with the sediment even when done well.",
+      "points": 1,
+      "explanation": "Pouring off the upper layer need not remove every drop from the settled material.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "Ordinary coffee paper separates fully dissolved sugar out of water as dry grains on the filter.",
+      "points": 1,
+      "explanation": "Dissolved sugar passes through with the water in ordinary paper filtration.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

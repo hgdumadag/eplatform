@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q1-topic-designing-a-fair-test-practice",
+  "examType": "practice",
+  "title": "Change One Thing: How to Design a Fair Test Practice",
+  "description": "Recall the key ideas and use the explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What should you deliberately change in a simple fair test?",
+      "points": 1,
+      "explanation": "Changing one factor lets you connect differences in results to that factor.",
+      "type": "multiple-choice",
+      "options": [
+        "Only the result you write down",
+        "One factor",
+        "The measuring unit each trial",
+        "Every factor"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Which is the measured outcome in a test of stirring and dissolving?",
+      "points": 1,
+      "explanation": "Time is the outcome measured in both conditions.",
+      "type": "multiple-choice",
+      "options": [
+        "Sugar amount",
+        "Starting water temperature",
+        "Whether you stir",
+        "Time until no sugar crystals are visible"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "What should stay the same when testing whether one type of liquid evaporates faster than another?",
+      "points": 1,
+      "explanation": "Use a common method and matched conditions while changing the intended factor.",
+      "type": "multiple-choice",
+      "options": [
+        "The type of liquid being compared",
+        "The identity of both samples",
+        "The measurement method",
+        "The amount lost regardless of results"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What two differences make 'warm stirred water' versus 'cold unstirred water' unfair for testing stirring?",
+      "points": 1,
+      "explanation": "Temperature could also affect dissolving, so the comparison cannot isolate stirring.",
+      "type": "multiple-choice",
+      "options": [
+        "Temperature and stirring both differ",
+        "Nothing differs",
+        "Only stirring differs",
+        "Cup labels and timer style both differ"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What is a clear finish rule for an ice-melting test?",
+      "points": 1,
+      "explanation": "The same observable finish rule lets both times be compared.",
+      "type": "multiple-choice",
+      "options": [
+        "No visible solid ice remains",
+        "The observer is tired",
+        "The plate feels different",
+        "It looks mostly ready"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What is a useful controlled variable in a test of surface area and drying time?",
+      "points": 1,
+      "explanation": "Starting amount can affect drying and must be matched.",
+      "type": "multiple-choice",
+      "options": [
+        "A different weather condition for each dish",
+        "Starting water amount",
+        "The observed drying time",
+        "Surface area"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Measuring both samples the same way helps make the comparison fair.",
+      "points": 1,
+      "explanation": "A common method makes the outcomes comparable.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Changing two factors on purpose makes it easier to tell which one caused the result.",
+      "points": 1,
+      "explanation": "Either difference, or both, might explain the result.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

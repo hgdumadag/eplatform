@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q1-topic-air-as-a-mixture-assessment",
+  "examType": "assessment",
+  "title": "What’s in the Air We Breathe? Assessment",
+  "description": "Apply what you learned to new examples, observations, and decisions.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A chart labels 78% nitrogen, 21% oxygen, and the remaining 1% as carbon dioxide. What needs correcting?",
+      "points": 1,
+      "explanation": "Argon makes up most of the remaining share. Carbon dioxide is about 0.04% of dry air.",
+      "type": "multiple-choice",
+      "options": [
+        "All of the last share is water vapor in a dry-air chart",
+        "The chart should show 100% oxygen instead",
+        "The nitrogen and oxygen values must be swapped",
+        "That last share includes several gases; carbon dioxide is only a small fraction of it"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A team counts 100 equal volume shares for a dry-air model. Which labels are most accurate?",
+      "points": 1,
+      "explanation": "These rounded shares model the two most abundant gases and group minor gases.",
+      "type": "multiple-choice",
+      "options": [
+        "21 nitrogen, 78 oxygen, 1 other gases",
+        "78 nitrogen, 21 oxygen, 1 other gases",
+        "50 nitrogen, 50 oxygen, 0 other gases",
+        "78 oxygen, 21 water vapor, 1 nitrogen"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A learner wants to use the dry-air table to find the water vapor amount on a rainy afternoon. What should they do?",
+      "points": 1,
+      "explanation": "The table is a dry reference, not a measurement of local moisture.",
+      "type": "multiple-choice",
+      "options": [
+        "Assume the dry-air table reports local conditions exactly",
+        "Read oxygen as the water vapor amount",
+        "Use a measure of moisture or humidity; the dry-air table excludes vapor",
+        "Use the carbon dioxide value because both are minor gases"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Tissue inside a cup stays dry underwater until the cup is tipped and bubbles escape. What is the strongest conclusion from this test?",
+      "points": 1,
+      "explanation": "Water could take up the space after trapped air escaped.",
+      "type": "multiple-choice",
+      "options": [
+        "Air has no volume",
+        "Trapped air took up space and kept water out",
+        "The bubbles contained only nitrogen",
+        "The tissue produced oxygen"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A wet sponge dries in a room. Part of the water enters the surrounding air. What is this component called once it is a gas?",
+      "points": 1,
+      "explanation": "Evaporated water remains water in the gas state.",
+      "type": "multiple-choice",
+      "options": [
+        "Water vapor",
+        "Oxygen",
+        "Argon",
+        "Carbon dioxide"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "If a balloon contains ordinary air, why is it incorrect to call its contents oxygen?",
+      "points": 1,
+      "explanation": "Naming one component does not describe the entire mixture.",
+      "type": "multiple-choice",
+      "options": [
+        "Nitrogen is the only gas it can contain",
+        "Air is not made of gases",
+        "Oxygen is one component; nitrogen is more abundant",
+        "Oxygen cannot be in a balloon"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Cool, sealed bottles are placed in two rooms. One gets more outside droplets. If the bottles and room temperatures are comparable, what is a likely factor?",
+      "points": 1,
+      "explanation": "Different amounts of water vapor can lead to different amounts of condensation.",
+      "type": "multiple-choice",
+      "options": [
+        "More dry nitrogen necessarily made more liquid water",
+        "One room had more water vapor available to condense",
+        "One bottle can only condense nitrogen",
+        "One room has exactly 1% carbon dioxide"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Which statement can you support using the dry-air table rather than the cup test?",
+      "points": 1,
+      "explanation": "The table describes composition; the cup shows air occupies space.",
+      "type": "multiple-choice",
+      "options": [
+        "Nitrogen takes up a larger share of dry air than oxygen",
+        "Air occupies space",
+        "Water can enter an opened space under water",
+        "A tilted cup can let air out"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A student says, 'Since air looks the same throughout the room, it is pure.' Which idea corrects this?",
+      "points": 1,
+      "explanation": "Uniform mixtures can contain several evenly mixed substances.",
+      "type": "multiple-choice",
+      "options": [
+        "A well-mixed sample can be uniform and still contain several gases",
+        "Dry air has only water vapor",
+        "A mixture must always have separate visible layers",
+        "Any material that looks uniform contains one substance"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Which gas is both a small part of dry air and a starting material for plants making sugars?",
+      "points": 1,
+      "explanation": "Carbon dioxide is a minor component of dry air and supplies carbon for making sugars.",
+      "type": "multiple-choice",
+      "options": [
+        "Argon",
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "The same room can have a different amount of water vapor on two different days.",
+      "points": 1,
+      "explanation": "Humidity can change as evaporation and weather conditions change.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "The cup experiment measures the percentage of oxygen.",
+      "points": 1,
+      "explanation": "It demonstrates trapped air and volume; it does not separate or measure oxygen.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

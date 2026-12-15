@@ -1,0 +1,30 @@
+{
+  "id": "grade-6-science-q1-topic-separating-mixtures-wet-methods-rescue",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "step-reveal",
+  "title": "Salt and Sand Rescue",
+  "props": {
+    "steps": [
+      {
+        "title": "Predict",
+        "content": "A tray holds coarse sand and a clear salt solution. Your goal is to collect both solids separately. Which tool would trap the sand without trapping dissolved salt?"
+      },
+      {
+        "title": "Filter the sand",
+        "content": "Coarse sand stays on the filter. Water and dissolved salt pass through into the cup."
+      },
+      {
+        "title": "Recover the salt",
+        "content": "Spread the collected salt solution in a shallow dish. Let the water evaporate at room temperature. Salt crystals remain in the dish."
+      },
+      {
+        "title": "Check what you collected",
+        "content": "The sand is on the paper and the salt is in the dish. You did not collect the evaporated water."
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "**Predict:** A tray holds coarse sand and a clear salt solution. Your goal is to collect both solids separately. Which tool would trap the sand without trapping dissolved salt?\n\n**Filter the sand:** Coarse sand stays on the filter. Water and dissolved salt pass through into the cup.\n\n**Recover the salt:** Spread the collected salt solution in a shallow dish. Let the water evaporate at room temperature. Salt crystals remain in the dish.\n\n**Check what you collected:** The sand is on the paper and the salt is in the dish. You did not collect the evaporated water."
+  }
+}

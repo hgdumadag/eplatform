@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q1-topic-melting-and-freezing-assessment",
+  "examType": "assessment",
+  "title": "Where Did the Ice Go? Melting and Freezing Assessment",
+  "description": "Apply what you learned to new examples, observations, and decisions.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A cup has 15 g of ice and 5 g of meltwater. After the rest melts, how much water is there if nothing escapes?",
+      "points": 1,
+      "explanation": "The original ice and liquid add to 20 g; the state change does not remove water.",
+      "type": "multiple-choice",
+      "options": [
+        "20 g",
+        "15 g",
+        "10 g",
+        "5 g"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A learner says the freezer sends cold into a cup. Which explanation is better?",
+      "points": 1,
+      "explanation": "Heat transfers from warmer water to colder surroundings.",
+      "type": "multiple-choice",
+      "options": [
+        "The state changes without any heat being transferred",
+        "Heat moves from the water to its colder surroundings",
+        "Heat is created in the water until it freezes",
+        "Heat moves from the freezer into the water"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "An ice cube sits on a warmer metal spoon. What explains its melting?",
+      "points": 1,
+      "explanation": "Warmer objects can transfer energy to the colder ice.",
+      "type": "multiple-choice",
+      "options": [
+        "The spoon changes water into metal",
+        "Heat transfers from the spoon and surroundings to the ice",
+        "The spoon adds liquid to the ice",
+        "Heat transfers only from the ice to the spoon"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Which observation best identifies a puddle as liquid rather than solid ice?",
+      "points": 1,
+      "explanation": "Both ice and liquid water have mass and take up space; flowing distinguishes the puddle.",
+      "type": "multiple-choice",
+      "options": [
+        "It has mass",
+        "It takes up space",
+        "It flows into a low spot",
+        "It consists of water"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A dry, sealed container reads 80 g with ice and 80 g after it melts. What do the readings support?",
+      "points": 1,
+      "explanation": "The reading stayed the same even though the ice changed state.",
+      "type": "multiple-choice",
+      "options": [
+        "The melted water is a new substance",
+        "The container gained water from the room",
+        "All the ice remained solid",
+        "Melting did not change the total mass"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A bottle of liquid water in a freezer first forms ice along its walls. Which statement fits the observation?",
+      "points": 1,
+      "explanation": "A solid and a liquid can be present at the same time.",
+      "type": "multiple-choice",
+      "options": [
+        "Some water has frozen even though liquid remains",
+        "All the water must freeze at once",
+        "Only the bottle has frozen",
+        "The water is melting along the colder wall"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A frozen water pack is left on a warm bench, then returned to the freezer after it becomes mostly liquid. Which changes occur in order?",
+      "points": 1,
+      "explanation": "The warmer bench allows ice to melt; the freezer then removes heat so the water can freeze.",
+      "type": "multiple-choice",
+      "options": [
+        "Melting, then melting",
+        "Freezing, then freezing",
+        "Freezing, then melting",
+        "Melting, then freezing"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Two bags both started with 30 g of ice. One leaked after melting and now contains 24 g of water. What best explains the 6 g difference?",
+      "points": 1,
+      "explanation": "Loss of water from the bag, not the change of state, explains the smaller mass.",
+      "type": "multiple-choice",
+      "options": [
+        "Water left the bag",
+        "The original ice was a different substance",
+        "Melting removed part of the water by itself",
+        "Liquid water can never have the same mass as ice"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "Which instruction makes a before-and-after mass comparison more reliable?",
+      "points": 1,
+      "explanation": "Keeping the container and scale the same and drying the outside reduces extra differences.",
+      "type": "multiple-choice",
+      "options": [
+        "Open the bag and pour away the meltwater",
+        "Use a dry bag first and a wet bag later",
+        "Weigh the same dry, sealed bag on the same scale",
+        "Zero the scale while the full bag is already on it"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "What evidence in an ice tray best shows that freezing has occurred?",
+      "points": 1,
+      "explanation": "A solid cube keeps its shape even after it is removed.",
+      "type": "multiple-choice",
+      "options": [
+        "The water still fits inside the tray",
+        "The water now holds a cube shape when removed",
+        "The tray is colder to the touch",
+        "The water is still clear"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A cube can melt before every bit of it has changed to liquid.",
+      "points": 1,
+      "explanation": "Melting is a process. Solid ice and liquid water can coexist partway through.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "Moving liquid water from one bowl to another is freezing if the water takes a different shape.",
+      "points": 1,
+      "explanation": "Taking the shape of a new container does not change liquid water into a solid.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

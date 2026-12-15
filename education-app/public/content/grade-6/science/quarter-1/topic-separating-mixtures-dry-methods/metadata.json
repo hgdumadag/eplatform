@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q1-topic-separating-mixtures-dry-methods",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 1,
+  "topicName": "Separating Mixtures: Picking, Winnowing, Sieving, and Magnets",
+  "description": "Grade 6 Science, Quarter 1, Lesson 6: separation methods.",
+  "learningObjectives": [
+    "Choose a separation method based on a difference in properties.",
+    "Explain how picking, scooping, winnowing, sieving, and magnets work.",
+    "Plan a sequence that uses size or magnetism to separate a dry mixture."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 1",
+    "separation methods"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}
