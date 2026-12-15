@@ -8,5 +8,8 @@
     "contentFile": "content.md",
     "practiceExam": "practice.json",
     "assessmentExam": "assessment.json"
-  }
+  },
+  "learningObjectives": [
+    "Explain how biodiversity can help an ecosystem resist disturbance or recover afterward."
+  ]
 }

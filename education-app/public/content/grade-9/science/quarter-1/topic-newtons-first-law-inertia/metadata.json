@@ -12,11 +12,9 @@
     "Explain car-stop and seatbelt examples using inertia"
   ],
   "prerequisites": [
-    "Balanced and unbalanced forces",
-    "Basic motion descriptions",
-    "Simple circuit and wave ideas from earlier grades"
+    "Distinguish speed from velocity and identify forces on one object."
   ],
-  "estimatedDuration": 55,
+  "estimatedDuration": 30,
   "difficulty": "intermediate",
   "tags": [
     "science",

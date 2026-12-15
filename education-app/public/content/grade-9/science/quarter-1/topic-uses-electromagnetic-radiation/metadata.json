@@ -12,11 +12,9 @@
     "Recognize benefits and limits of EM applications"
   ],
   "prerequisites": [
-    "Balanced and unbalanced forces",
-    "Basic motion descriptions",
-    "Simple circuit and wave ideas from earlier grades"
+    "Know the major electromagnetic bands."
   ],
-  "estimatedDuration": 55,
+  "estimatedDuration": 30,
   "difficulty": "intermediate",
   "tags": [
     "science",

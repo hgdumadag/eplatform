@@ -1,7 +1,7 @@
 # Bonds and Chemical Change
 
 > [!GOAL]
-> Explain chemical change as the breaking of old bonds and the forming of new bonds that rearrange atoms into products.
+> Explain chemical change as the rearrangement of atoms or ions into products with different bonding or structure.
 
 ## Estimated Time and Difficulty
 
@@ -52,22 +52,22 @@ Use the visual as a model. Identify what is being observed, counted, transferred
 
 A chemical reaction is not magic. Atoms are rearranged.
 
-### Idea 2: Bonds in reactants break
+### Idea 2: Bonding can change as particles rearrange
 
-Bonds in reactants break. Then atoms form new bonds in products.
+Reactant particles rearrange to make products. Existing bonds can break and new bonds or attractions can form; these changes do not always happen as separate steps.
 
 ### Idea 3: Because the atoms are connected in new ways, the products can have properties very different from the reactants
 
 Because the atoms are connected in new ways, the products can have properties very different from the reactants.
 
-### Idea 4: The evidence from Lesson 1—cloudiness, precipitate formation, or gas formation—happens because new bonded structures are made
+### Idea 4: A precipitate or unexpected gas can be evidence of a new substance; cloudiness or bubbles alone do not prove a chemical reaction
 
-The evidence from Lesson 1—cloudiness, precipitate formation, or gas formation—happens because new bonded structures are made.
+A precipitate or unexpected gas can be evidence of a new substance; cloudiness or bubbles alone do not prove a chemical reaction.
 
 ## Key Idea Box
 
 > [!IMPORTANT]
-> Explain chemical change as the breaking of old bonds and the forming of new bonds that rearrange atoms into products. In chemistry, strong answers connect **observable evidence** to **particles, electrons, bonds, or structure**.
+> Explain chemical change as the rearrangement of atoms or ions into products with different bonding or structure. In chemistry, strong answers connect **observable evidence** to **particles, electrons, bonds, or structure**.
 
 ## Worked Examples
 
@@ -82,20 +82,16 @@ Clear solutions can form a solid because ions rearrange into a new insoluble bon
 
 ## Guided Practice
 
-Try these on your own before checking the explanations.
+In AB + CD → AD + CB, which partners changed? Does any atom disappear?
 
-1. Name the most important particle, bond, or structure in this lesson.
-2. Give one everyday example connected to the lesson.
-3. Explain the example using the vocabulary above.
-
-> [!TIP]
-> A strong science explanation often follows this pattern: **claim → evidence → particle-level reason**.
+> [!TIP] Check your reasoning
+> A is now paired with D; C is paired with B. There is still one each of A, B, C and D.
 
 ## Misconception Alerts
 
-- **Trap:** Atoms are not destroyed during ordinary chemical reactions.
-- **Trap:** A product is different because bonds and arrangements change, not because entirely new atoms appear.
-- **Trap:** Bond breaking alone is not the whole reaction; new bonds must also form.
+- **Remember:** Atoms are not destroyed during ordinary chemical reactions.
+- **Remember:** A product is different because bonds and arrangements change, not because entirely new atoms appear.
+- **Remember:** Follow the atoms through the whole reaction: compare their arrangements before and after.
 
 ## Error Analysis
 
@@ -133,4 +129,4 @@ Bonds and Chemical Change helps explain the Grade 9 chemistry big idea: atoms fo
 ## Practice and Assessment
 
 > [!PRACTICE]
-> Complete `practice.json` first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, complete `assessment.json` as your checkpoint for Chemistry - Lesson 2: Bonds and Chemical Change.
+> Take the Practice Quiz first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, take the Assessment as your checkpoint for Chemistry - Lesson 2: Bonds and Chemical Change.

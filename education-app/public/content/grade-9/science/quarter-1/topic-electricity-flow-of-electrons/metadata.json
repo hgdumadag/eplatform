@@ -6,17 +6,15 @@
   "topicName": "Electricity: A Flow of Electrons",
   "description": "Self-paced Grade 9 Physics lesson on electric current and safety, aligned to MATATAG Quarter 1 Force, Motion, and Energy.",
   "learningObjectives": [
-    "Describe electric current as a flow of electrons",
+    "Distinguish electric current from electron drift in metal wires",
     "Distinguish conductors from insulators",
     "Explain why circuits need a closed path",
     "Apply low-voltage electrical safety rules"
   ],
   "prerequisites": [
-    "Balanced and unbalanced forces",
-    "Basic motion descriptions",
-    "Simple circuit and wave ideas from earlier grades"
+    "Know that electrons carry negative charge."
   ],
-  "estimatedDuration": 55,
+  "estimatedDuration": 30,
   "difficulty": "intermediate",
   "tags": [
     "science",

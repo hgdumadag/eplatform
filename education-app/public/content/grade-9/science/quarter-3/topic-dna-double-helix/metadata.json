@@ -8,5 +8,8 @@
     "contentFile": "content.md",
     "practiceExam": "practice.json",
     "assessmentExam": "assessment.json"
-  }
+  },
+  "learningObjectives": [
+    "Draw and label a DNA model showing two sugar-phosphate backbones and complementary base pairs."
+  ]
 }

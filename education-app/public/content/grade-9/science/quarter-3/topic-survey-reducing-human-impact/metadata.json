@@ -8,5 +8,8 @@
     "contentFile": "content.md",
     "practiceExam": "practice.json",
     "assessmentExam": "assessment.json"
-  }
+  },
+  "learningObjectives": [
+    "Plan a safe, repeatable survey, interpret a sample tally, and propose a follow-up action."
+  ]
 }

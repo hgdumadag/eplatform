@@ -12,11 +12,9 @@
     "Interpret risk as depending on energy, intensity, and exposure time"
   ],
   "prerequisites": [
-    "Balanced and unbalanced forces",
-    "Basic motion descriptions",
-    "Simple circuit and wave ideas from earlier grades"
+    "Use the spectrum and distinguish photon energy from exposure."
   ],
-  "estimatedDuration": 55,
+  "estimatedDuration": 30,
   "difficulty": "intermediate",
   "tags": [
     "science",

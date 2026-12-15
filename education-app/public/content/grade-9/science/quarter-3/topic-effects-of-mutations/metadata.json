@@ -8,5 +8,8 @@
     "contentFile": "content.md",
     "practiceExam": "practice.json",
     "assessmentExam": "assessment.json"
-  }
+  },
+  "learningObjectives": [
+    "Use evidence and context to distinguish beneficial, harmful, and neutral effects of mutations."
+  ]
 }

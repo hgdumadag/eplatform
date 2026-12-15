@@ -31,7 +31,7 @@ Try these before reading. If one feels hard, slow down and use the examples care
 | cation | A positive ion formed when electrons are lost. |
 | anion | A negative ion formed when electrons are gained. |
 | electron transfer | Movement of electrons from one atom to another. |
-| charge | The electrical imbalance caused by gaining or losing electrons. |
+| charge | Net ionic charge equals the number of protons minus the number of electrons, in units of elementary charge. |
 
 ## Predict Before You Read
 
@@ -52,13 +52,13 @@ Use the visual as a model. Identify what is being observed, counted, transferred
 
 An ion forms when an atom gains or loses electrons. Protons do not change in ordinary ion formation.
 
-### Idea 2: Losing electrons leaves more protons than electrons, so the atom becomes positive
+### Idea 2: When a neutral atom loses electrons, it has more protons than electrons and becomes positive
 
-Losing electrons leaves more protons than electrons, so the atom becomes positive. This is a cation.
+When a neutral atom loses electrons, it has more protons than electrons and becomes positive. This is a cation.
 
-### Idea 3: Gaining electrons gives more electrons than protons, so the atom becomes negative
+### Idea 3: When a neutral atom gains electrons, it has more electrons than protons and becomes negative
 
-Gaining electrons gives more electrons than protons, so the atom becomes negative. This is an anion.
+When a neutral atom gains electrons, it has more electrons than protons and becomes negative. This is an anion.
 
 ### Idea 4: Metals often lose electrons
 
@@ -86,20 +86,16 @@ Mg loses 2 electrons to form Mg²⁺.
 
 ## Guided Practice
 
-Try these on your own before checking the explanations.
+A neutral magnesium atom has twelve protons and loses two electrons. What is its charge?
 
-1. Name the most important particle, bond, or structure in this lesson.
-2. Give one everyday example connected to the lesson.
-3. Explain the example using the vocabulary above.
-
-> [!TIP]
-> A strong science explanation often follows this pattern: **claim → evidence → particle-level reason**.
+> [!TIP] Check your reasoning
+> It now has ten electrons but still twelve protons: Mg²⁺.
 
 ## Misconception Alerts
 
-- **Trap:** Losing a negative electron makes an atom more positive, not more negative.
-- **Trap:** Ions form by changing electron number, not proton number.
-- **Trap:** A positive ion is not “missing atoms”; it has an electron imbalance.
+- **Remember:** Losing a negative electron makes an atom more positive, not more negative.
+- **Remember:** Ions form by changing electron number, not proton number.
+- **Remember:** A positive ion is not “missing atoms”; it has an electron imbalance.
 
 ## Error Analysis
 
@@ -138,4 +134,4 @@ Ions: Losing and Gaining Electrons helps explain the Grade 9 chemistry big idea:
 ## Practice and Assessment
 
 > [!PRACTICE]
-> Complete `practice.json` first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, complete `assessment.json` as your checkpoint for Chemistry - Lesson 4: Ions: Losing and Gaining Electrons.
+> Take the Practice Quiz first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, take the Assessment as your checkpoint for Chemistry - Lesson 4: Ions: Losing and Gaining Electrons.

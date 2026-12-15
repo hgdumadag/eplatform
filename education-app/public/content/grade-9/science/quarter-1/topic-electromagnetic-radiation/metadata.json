@@ -6,17 +6,15 @@
   "topicName": "Electromagnetic Radiation",
   "description": "Self-paced Grade 9 Physics lesson on electromagnetic radiation, aligned to MATATAG Quarter 1 Force, Motion, and Energy.",
   "learningObjectives": [
-    "Describe EM radiation as energy from vibrating charges",
+    "Describe electromagnetic radiation as traveling electric and magnetic fields",
     "Identify EM waves as transverse waves",
     "Explain that EM waves can travel through empty space",
     "Relate wavelength, frequency, and energy"
   ],
   "prerequisites": [
-    "Balanced and unbalanced forces",
-    "Basic motion descriptions",
-    "Simple circuit and wave ideas from earlier grades"
+    "Distinguish frequency and wavelength."
   ],
-  "estimatedDuration": 55,
+  "estimatedDuration": 30,
   "difficulty": "intermediate",
   "tags": [
     "science",

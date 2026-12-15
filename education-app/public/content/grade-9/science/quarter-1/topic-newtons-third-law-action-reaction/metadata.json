@@ -9,14 +9,12 @@
     "State Newton's Third Law",
     "Identify action-reaction pairs between two interacting objects",
     "Explain why equal opposite forces do not cancel when they act on different objects",
-    "Apply action-reaction reasoning to rockets, walking, and boats"
+    "Apply action-reaction reasoning to boats and everyday interactions"
   ],
   "prerequisites": [
-    "Balanced and unbalanced forces",
-    "Basic motion descriptions",
-    "Simple circuit and wave ideas from earlier grades"
+    "Identify the object exerting and receiving each force."
   ],
-  "estimatedDuration": 55,
+  "estimatedDuration": 30,
   "difficulty": "intermediate",
   "tags": [
     "science",
