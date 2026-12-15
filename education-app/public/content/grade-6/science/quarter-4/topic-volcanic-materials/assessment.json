@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q4-topic-volcanic-materials-assessment",
+  "examType": "assessment",
+  "title": "What Comes Out of a Volcano? Lava, Ash, Rocks, and Gases Assessment",
+  "description": "Apply what you learned to new situations, compare evidence, and choose explanations.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A town west of a vent finds fine dust. A connected dark strip of hardened rock lies to the south. Which pair best fits the clues?",
+      "explanation": "The fine dust can fall from the air; the dark strip fits cooled ground flow.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A cold gas cloud that hardened every grain",
+        "One giant lava flow through the air",
+        "Ashfall west and a lava flow south",
+        "Rain alone in both directions"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Weeks after an eruption, rain washes debris into a stream. What process should residents check in official notices?",
+      "explanation": "Rain can move loose volcanic deposits down a stream after eruptions.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A solar eclipse",
+        "A lahar",
+        "Wind-only ashfall",
+        "New magma below the stream"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "You compare two sites. One deposit is mostly fine grit, and the other has large fragments near the vent. What do the sizes suggest?",
+      "explanation": "Size provides a transport clue, but not a full history.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Size proves both deposits formed on the same date",
+        "Fine grit guarantees a hot ground current",
+        "Large fragments had to float longer",
+        "Fine fragments can travel farther in air than many large pieces"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "An old lava surface looks black and seems solid. What should a new visitor infer from colour alone?",
+      "explanation": "A dark crust can form while the inside is still hot.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It does not show the temperature below or prove safety",
+        "It shows there is no gas nearby",
+        "It means the lava arrived that morning",
+        "It means the whole flow is cool"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "After an event, a river valley has a deposit of material carried by rain. What would help distinguish it from simple ashfall?",
+      "explanation": "A water-driven deposit often follows the drainage rather than just falling out of the air.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A muddy deposit tracing the channel downstream",
+        "Only a drawing of the summit",
+        "The same number of letters in both names",
+        "An even dust coating on rooftops in a wide area"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A report describes gases and hot fragments sweeping down a slope. Which label fits best?",
+      "explanation": "A hot, fast ground current matches the mixture and movement described.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Pyroclastic current",
+        "Slow cooling of magma underground",
+        "Cloud of water vapour with no fragments",
+        "Lahar from cold rain alone"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A child says a place cannot have volcanic gases because there is no smell. Which correction is strongest?",
+      "explanation": "Smell is not a reliable safety test.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only lava can leave a vent",
+        "All volcanic gases smell the same",
+        "Some volcanic gases are hard to smell; rely on official readings",
+        "A place without smell cannot contain air"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A museum label says gritty volcanic ash is the same as fireplace ash. What should change?",
+      "explanation": "The materials come from different processes and may have different properties.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Call all airborne material lava",
+        "Explain that volcanic ash is mainly tiny rock and glass fragments",
+        "Say both materials are melted wood",
+        "Change the font without changing the explanation"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A classroom model uses a solid strip, dots in the air, and a muddy path. What should the dots represent?",
+      "explanation": "Scattered dots in the air model volcanic particles in flight.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Rainwater in a river only",
+        "A shadow of the volcano",
+        "Ash and other airborne fragments",
+        "Hardened lava moving uphill"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Official records show a dusty roof after the wind shifted. Which other clue would strengthen an ashfall explanation?",
+      "explanation": "A downwind pattern fits ash being carried through air.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The street has a different name today",
+        "Other dust sites line up downwind of the vent",
+        "All the roofs on the street are the same colour",
+        "The roof is near a clock tower"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Which pair best contrasts how ashfall and a lahar arrive at a school?",
+      "explanation": "The carrier and route differ, so the two hazards need different map information.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Both must flow out as lava",
+        "Ash always stays at the opening; a lahar always blows through air",
+        "Both arrive only through the same river",
+        "Ash settles out of the air; a lahar moves with water along low ground"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "What would best support the claim that a fresh strip on the slope is cooled lava?",
+      "explanation": "Rock type and the connected path together support the flow explanation.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The wind blew away from the slope",
+        "It contains only standing rainwater",
+        "A single dust grain landed on it",
+        "It is solid volcanic rock and is connected to a flow path from a vent"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

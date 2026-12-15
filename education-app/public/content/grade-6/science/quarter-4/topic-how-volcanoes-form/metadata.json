@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q4-topic-how-volcanoes-form",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 4,
+  "topicName": "How Do Volcanoes Form?",
+  "description": "Grade 6 Science, Quarter 4, Lesson 1: How Do Volcanoes Form.",
+  "learningObjectives": [
+    "Trace a path from melting rock to an eruption and new layers.",
+    "Explain why many Philippine volcanoes form near plate boundaries.",
+    "Use evidence to compare two ways volcanic landforms can grow."
+  ],
+  "estimatedDuration": 40,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 4",
+    "volcanoes"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/inside-a-subduction-volcano.svg"
+    ]
+  }
+}

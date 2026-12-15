@@ -1,0 +1,15 @@
+{
+  "id": "grade-6-science-q4-topic-earth-rotation-day-and-night-rotation",
+  "version": "1.0",
+  "runtime": "sandbox-local",
+  "widget": "sandbox-host",
+  "title": "Turn Earth Through One Day",
+  "prompt": "Predict which side the marked town is entering. Then move through the four positions.",
+  "props": {
+    "htmlPath": "../miniapps/rotation.html",
+    "height": 500
+  },
+  "fallback": {
+    "markdown": "Use a stationary lamp and a marked ball. Record the sequence: sunrise (into light), midday (facing the lamp), sunset (into shadow), midnight (facing away). Before you repeat the turn, predict the next position."
+  }
+}

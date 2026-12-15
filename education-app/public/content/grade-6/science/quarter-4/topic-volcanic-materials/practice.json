@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q4-topic-volcanic-materials-practice",
+  "examType": "practice",
+  "title": "What Comes Out of a Volcano? Lava, Ash, Rocks, and Gases Practice",
+  "description": "Recall and explain key ideas, apply them, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What do you call molten rock once it flows out of a volcano?",
+      "explanation": "Melted rock at the surface is lava.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Ash",
+        "A gas",
+        "A lahar",
+        "Lava"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What is volcanic ash made of?",
+      "explanation": "Ash is solid material, typically less than two millimetres across.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only smoke from burned wood",
+        "Fine pieces of rock, minerals, and glass",
+        "Only gases that have no particles",
+        "Liquid water alone"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which word includes ash and larger pieces thrown into the air?",
+      "explanation": "Tephra includes volcanic fragments of several sizes.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Lahar",
+        "Magma",
+        "Weather",
+        "Tephra"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Which material normally moves downhill before cooling into a solid strip?",
+      "explanation": "Hot lava can flow along a slope then harden.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A star field",
+        "Water vapour alone",
+        "Lava",
+        "A wind-blown ash cloud"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Why can fine ash reach farther than many big fragments?",
+      "explanation": "Small particles can stay in moving air longer.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Wind can hold and carry its small particles farther",
+        "Large pieces float higher because they are larger",
+        "Ash always flows underground",
+        "Fine particles weigh more than big blocks"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What carries loose volcanic debris in a lahar?",
+      "explanation": "A lahar is a flowing mixture of water and volcanic material.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "An ash cloud alone",
+        "Water",
+        "Dry gas alone",
+        "Sunlight"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "What is a pyroclastic current mainly made of?",
+      "explanation": "It is a hot, fast-moving, ground-hugging mixture of gas and fragments.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A sheet of solid rock that never moves",
+        "Cold rain alone",
+        "Hot gas and volcanic fragments",
+        "Lava that has already hardened completely"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "What should scientists use to check gas that cannot be smelled?",
+      "explanation": "Some gases are not easy to notice without instruments.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Gas-measuring instruments",
+        "Smell alone",
+        "How bright the sky looks",
+        "A count of road signs"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

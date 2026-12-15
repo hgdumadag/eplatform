@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q4-topic-how-volcanoes-form-practice",
+  "examType": "practice",
+  "title": "How Do Volcanoes Form? Practice",
+  "description": "Recall and explain key ideas, apply them, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What does subduction describe?",
+      "explanation": "Subduction happens where one plate goes beneath another.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Hot air rising above a cone",
+        "One plate sinking beneath another",
+        "Magma cooling into a layer at the surface",
+        "Ash moving downhill in rain"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What is melted rock below Earth's surface called?",
+      "explanation": "Magma is the term used before melted rock reaches the surface.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Magma",
+        "Lava",
+        "A plate",
+        "Ash"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "What is lava?",
+      "explanation": "Magma is called lava once it comes out.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Loose soil on a slope",
+        "Melted rock that has reached the surface",
+        "An opening in the ground",
+        "All the hot rock inside Earth"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Which volcano feature lets material escape?",
+      "explanation": "A vent is an opening that volcanic material can move through.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A vent",
+        "A coastline",
+        "A river bend",
+        "A lower layer"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "How can water from a sinking plate help form magma?",
+      "explanation": "Water from the descending plate helps hot rock above it melt.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It carries surface lava to the ocean",
+        "It cools all rock above the plate",
+        "It helps some hot rock above the plate melt",
+        "It turns all rock into a cold solid"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "How can repeated eruptions build a slope?",
+      "explanation": "Repeated deposits can add to the landform.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Wind makes magma turn into a plate",
+        "Eruptions erase all the rock each time",
+        "Lava and fragments can pile up in layers",
+        "The surface must sink after each eruption"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "In an undisturbed stack, layer A is below layer B. Which was laid down first?",
+      "explanation": "In this stack the bottom layer existed before the top was added.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The higher one if it is lighter",
+        "Layer B",
+        "Both always formed together",
+        "Layer A"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Why might a volcano have broad slopes?",
+      "explanation": "Flows that move outward build a wide landform over time.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only the summit receives any material",
+        "There is no movement of material at all",
+        "All volcanic material always falls into the vent",
+        "Repeated runny lava flows spread far from its vent"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

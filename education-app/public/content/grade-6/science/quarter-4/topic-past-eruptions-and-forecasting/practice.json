@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q4-topic-past-eruptions-and-forecasting-practice",
+  "examType": "practice",
+  "title": "What Past Eruptions Tell Us and What We Still Can’t Predict Practice",
+  "description": "Recall and explain key ideas, apply them, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What is a volcanic deposit?",
+      "explanation": "A deposit is physical material, such as ash or cooled flow.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A sign posted beside a road",
+        "Material left behind by a volcanic process",
+        "A list of volcanoes in a city",
+        "Only a forecast for next week"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Why do scientists use a baseline?",
+      "explanation": "A baseline gives a usual range for a comparison.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "To find out which eruption day is already fixed",
+        "To set every volcano to the same level",
+        "To avoid comparing any data",
+        "To judge whether a new reading differs from what is usual"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which is an example of monitoring?",
+      "explanation": "Monitoring follows changes through repeated observations.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Reading one old postcard only",
+        "Measuring ground movement regularly",
+        "Ignoring instrument readings",
+        "Guessing based on mountain colour"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What can a forecast report without giving an exact eruption time?",
+      "explanation": "A forecast describes what may happen and how the risk is changing.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A change in risk based on evidence",
+        "A guaranteed minute of eruption",
+        "The age of every rock at once",
+        "A promise that the volcano is safe"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What does “did not report” mean for an instrument?",
+      "explanation": "Missing data cannot be treated as a real zero.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A reading is missing",
+        "The volcano has stopped changing",
+        "The real value must be high",
+        "The reading was definitely zero"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Why compare rock layers with written accounts?",
+      "explanation": "Combining sources helps test a history with different evidence.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only the newest source can be correct",
+        "Written accounts can replace all field measurements",
+        "Each can answer questions the other cannot",
+        "Matching them makes every future event predictable"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "What did scientists use along with past deposits at Pinatubo in 1991?",
+      "explanation": "Past deposits revealed possible reach; current evidence helped update warnings.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A perfect clock for the eruption time",
+        "A list of other countries",
+        "Only photographs of its shape",
+        "New signs of unrest and monitoring"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Which reading change deserves a closer check?",
+      "explanation": "Independent changes can support an investigation into unrest.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A calendar page is turned",
+        "A photo frame changes colour",
+        "Several instruments show an unusual trend",
+        "A missing file is renamed"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

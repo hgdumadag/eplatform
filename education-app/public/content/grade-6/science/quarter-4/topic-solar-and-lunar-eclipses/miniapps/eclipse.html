@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Eclipse Alignment Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:12px;font:16px/1.5 system-ui,sans-serif;color:#152a44;background:#f1f6fd}main{max-width:560px;margin:auto}h2{margin:0;font-size:1.3rem}p{margin:.4rem 0 .8rem}.controls{display:flex;flex-wrap:wrap;gap:.45rem}button{min-height:44px;border:1px solid #6993b2;border-radius:8px;padding:6px 14px;font:inherit;background:#fff;color:#152a44;cursor:pointer}button[aria-pressed=true]{background:#154f80;color:#fff}button:focus-visible,input:focus-visible{outline:3px solid #cf6434;outline-offset:3px}label{display:block;font-weight:bold;margin:.75rem 0 .3rem}input{width:100%;min-height:36px}svg{width:100%;max-height:250px;display:block}.result{padding:8px 12px;border-left:4px solid #7953a2;background:white;margin-top:4px}.note{font-size:.9rem}
+</style>
+<main>
+<h2>Eclipse Alignment Lab</h2>
+<p>Choose an eclipse type, then move the Moon above or below the line. Can you make the shadow miss?</p>
+<div class="controls" aria-label="Eclipse model">
+<button type="button" data-mode="solar" aria-pressed="true">Solar model</button><button type="button" data-mode="lunar" aria-pressed="false">Lunar model</button>
+</div>
+<label for="offset">Moon's position: <span id="pos">Aligned</span></label>
+<input id="offset" type="range" min="-1" max="1" step="1" value="0">
+<svg viewBox="0 0 420 220" role="img" aria-labelledby="t d" font-family="system-ui,sans-serif">
+<title id="t">Eclipse shadow and alignment</title><desc id="d">The Sun is fixed on the left. The Moon's position changes with the control. A dark shaded shape shows the shadow from the object in the middle. The result is described below.</desc>
+<path d="M12 104H408" fill="none" stroke="#7c92aa" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path id="shadow" fill="#695285" opacity=".9"/>
+<circle cx="58" cy="104" r="35" fill="#ffd477" stroke="#9b490e" stroke-width="2"/>
+<circle id="earth" r="26" fill="#9ac9ed" stroke="#152a44" stroke-width="2"/>
+<circle id="surface-shadow" r="5" fill="#695285"/>
+<circle id="moon" r="15" fill="#dae7f7" stroke="#152a44" stroke-width="2"/>
+<text x="58" y="195" text-anchor="middle" fill="#152a44" font-size="19">Sun</text>
+<text id="earth-text" y="195" text-anchor="middle" fill="#152a44" font-size="19">Earth</text>
+<text id="moon-text" y="195" text-anchor="middle" fill="#152a44" font-size="19">Moon</text>
+</svg>
+<p id="result" class="result" aria-live="polite"></p>
+<p class="note">This model is not to scale. For a real solar eclipse, use safe indirect viewing with an adult and follow official guidance.</p>
+</main>
+<script>
+const by=id=>document.getElementById(id), buttons=[...document.querySelectorAll('[data-mode]')];
+let mode='solar';
+const msg=(type)=>parent.postMessage({type,height:Math.ceil(document.documentElement.getBoundingClientRect().height)},'*');
+function render(){
+ const shift=Number(by('offset').value),solar=mode==='solar',name=['Above the line','Aligned','Below the line'][shift+1];
+ const xE=solar?344:211, xM=solar?211:344,yM=104+shift*62,x0=solar?xM:xE,y0=solar?yM:104,r=solar?15:26;
+ const tipY=solar?(104+shift*112):104;
+ by('earth').setAttribute('cx',xE);by('earth').setAttribute('cy',104);
+ by('surface-shadow').setAttribute('cx',xE-24);by('surface-shadow').setAttribute('cy',104);by('surface-shadow').style.display=solar&&!shift?'':'none';
+ by('moon').setAttribute('cx',xM);by('moon').setAttribute('cy',yM);
+ by('moon').setAttribute('fill',!solar&&!shift?'#b87a6d':'#dae7f7');
+ by('earth-text').setAttribute('x',xE);by('moon-text').setAttribute('x',xM);
+ by('shadow').setAttribute('d',solar?`M${x0} ${y0-r}L361 ${tipY}L${x0} ${y0+r}Z`:`M${x0} ${y0-r}L391 ${tipY-17}V${tipY+17}L${x0} ${y0+r}Z`);
+ by('pos').textContent=name;by('offset').setAttribute('aria-valuetext',name);
+ by('result').textContent=shift?(solar?'No eclipse in this model. The Moon’s shadow misses Earth.':'No eclipse in this model. The Moon misses Earth’s shadow.'):(solar?'Solar eclipse model. The Moon is between the Sun and Earth, and its shadow reaches Earth.':'Lunar eclipse model. Earth is between the Sun and Moon, and its shadow falls on the Moon.');
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));msg('resize');
+}
+buttons.forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mode;render()}));by('offset').addEventListener('input',render);render();msg('ready');window.addEventListener('resize',()=>msg('resize'));
+</script></html>

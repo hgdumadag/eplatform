@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q4-topic-seasonal-night-sky",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 4,
+  "topicName": "Why Do We See Different Stars at Different Times of Year?",
+  "description": "Grade 6 Science, Quarter 4, Lesson 8: Why Do We See Different Stars at Different Times of Year.",
+  "learningObjectives": [
+    "Distinguish changes over one night from changes over several months.",
+    "Use Earth's orbit to explain why night faces different star fields.",
+    "Plan observations that separate a seasonal change from clouds or timing."
+  ],
+  "estimatedDuration": 40,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 4",
+    "earth and space"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/midnight-through-the-year.svg"
+    ]
+  }
+}

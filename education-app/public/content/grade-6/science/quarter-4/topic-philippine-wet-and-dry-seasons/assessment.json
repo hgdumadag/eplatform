@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q4-topic-philippine-wet-and-dry-seasons-assessment",
+  "examType": "assessment",
+  "title": "Why Does the Philippines Have Wet and Dry Seasons? Assessment",
+  "description": "Apply what you learned to new situations, compare evidence, and choose explanations.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Station A averages 260 mm in August and 35 mm in February. Station B averages 180 mm and 220 mm in those months. What can you infer?",
+      "explanation": "The pattern depends on the station.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Every station must be wetter in August",
+        "Both stations have identical seasonal patterns",
+        "February always has no rain",
+        "A is wetter in August than February, but B shows the reverse"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Two towns lie on opposite sides of a mountain. Moist winds reach town R first and climb the slope. What can explain R receiving more rain?",
+      "explanation": "Moist rising air can produce more rain on the side that faces the wind.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Both sides must get exactly the same rain",
+        "Air cools as it rises on the incoming side",
+        "The other side must have a colder ocean every day",
+        "The mountain stops all air before it rises"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A beach gets one downpour in its usually drier month. What does it show?",
+      "explanation": "One event does not erase a long-term pattern.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The beach must be wettest every year in that month",
+        "All long-term data are now wrong",
+        "The climate immediately changed on that day",
+        "A dry-season month can still have wet weather"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "The eastern coast gets rain in January while a western town is dry. What is a possible explanation?",
+      "explanation": "An eastern coast can receive rain from incoming moist air during Amihan.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Every coastal town always gets the same rain",
+        "Amihan air crosses water and moistens before meeting the eastern coast",
+        "Air loses all moisture whenever it crosses water",
+        "All rain comes only from Habagat in June"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "You need an outdoor date two months away. What use of rainfall history is reasonable?",
+      "explanation": "Climate helps choose a period, but a forecast helps for the date.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Choose a usually drier period, then check a forecast closer to the date",
+        "Use the history to guarantee clear skies",
+        "Ignore the place where the event will occur",
+        "Replace all current forecasts with one map"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Town P averages 30 mm in April and 210 mm in October. How much wetter is October on the record?",
+      "explanation": "Subtract 30 mm from 210 mm to compare the two monthly averages.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "180 mm",
+        "240 mm",
+        "70 mm",
+        "210 mm"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Which record is stronger evidence for a local wet season?",
+      "explanation": "Long records at the same place show a repeated pattern.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "One afternoon of rain from another island",
+        "A single comparison of two weather forecasts",
+        "Monthly rainfall from the same station across many years",
+        "A photo with no date or location"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A cyclone stays offshore, yet the west coast gets heavy rain. Which idea explains why this is possible?",
+      "explanation": "Cyclones can change wind and moisture far from their centres.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The west coast cannot get rain from moving air",
+        "Heavy rain only occurs at the exact centre",
+        "Rainfall is set by the name of the month alone",
+        "The system can strengthen moist winds even away from its centre"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "Why should a climate graph label both the location and the units?",
+      "explanation": "The reader needs context and units to compare records.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Rainfall varies by place, and units tell what the numbers measure",
+        "Location tells tomorrow's exact forecast",
+        "Units guarantee the record is correct",
+        "The label should replace the monthly values"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "A student compares a long-term April average for one city with one rainy April day in another. What improves the comparison?",
+      "explanation": "Compare the same kind of summary before judging a difference.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Add another single day from the first city",
+        "Use only the larger number regardless of its unit",
+        "Use long-term April averages from both cities",
+        "Remove the names of both places"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "If a usually dry month in the west has one wet year, what is needed before saying the typical pattern changed?",
+      "explanation": "A shift in a climate pattern takes more evidence than one unusual month.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "One more wet afternoon that year",
+        "The current temperature only",
+        "Many years of comparable readings that show a persistent change",
+        "A photograph of a puddle"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "Two graphs show different peak months in different provinces. What caption best fits?",
+      "explanation": "Regional rainfall can differ because wind, location, and land shape matter.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The province with higher rain is always wetter each day",
+        "Rainy patterns vary by location; a national summary may hide those differences",
+        "All provinces should have identical wet seasons",
+        "One province's graph must be fake"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

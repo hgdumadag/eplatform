@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q4-topic-constellations-navigation-and-filipino-sky-knowledge",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 4,
+  "topicName": "Reading the Sky: Constellations, Navigation, and Indigenous Filipino Knowledge",
+  "description": "Grade 6 Science, Quarter 4, Lesson 10: Reading the Sky: Constellations, Navigation, and Indigenous Filipino Knowledge.",
+  "learningObjectives": [
+    "Recognize a star pattern without assuming the stars are close together in space.",
+    "Use a sky chart to infer a direction and explain when the method is limited.",
+    "Compare documented ways people name and use stars without treating them as one tradition."
+  ],
+  "estimatedDuration": 45,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 4",
+    "earth and space"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/polaris-pointer-stars.svg"
+    ]
+  }
+}

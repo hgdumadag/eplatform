@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q4-topic-seasonal-night-sky-assessment",
+  "examType": "assessment",
+  "title": "Why Do We See Different Stars at Different Times of Year? Assessment",
+  "description": "Apply what you learned to new situations, compare evidence, and choose explanations.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "One student sees Orion at 8 p.m. in January. Another does not see it at 8 p.m. in July from the same clear site. What best explains the change?",
+      "explanation": "Months apart, the night side looks toward different parts of the sky.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Earth's orbit has changed the viewing direction of the night side",
+        "Orion must have changed its shape",
+        "The school clock is broken because two seasons differ",
+        "The stars must have stopped shining"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A camera records a star pattern every hour on one night. What cause does this test most directly?",
+      "explanation": "The hours are long enough for spin to change the view, not for a full yearly trip.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A full yearly orbit during the night",
+        "Rotation during the night",
+        "The age of the solar system",
+        "The creation of new stars that evening"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A January photo at 7 p.m. differs from a March photo at midnight. How would you improve the test of months?",
+      "explanation": "Hold the observation time and viewpoint steady to isolate the month.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Point the second camera at a different direction",
+        "Take both at one local time from the same place",
+        "Compare an indoor light with a star",
+        "Keep time and month different in every test"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A paper model puts Earth right of the Sun. In which direction should you mark the midnight view?",
+      "explanation": "The midnight side faces away from the Sun.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "To the left, toward the Sun",
+        "Upward no matter where the Sun lies",
+        "To the right, away from the Sun",
+        "Into the centre of the Sun"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Move the paper Earth to the position opposite its starting point. Where does the midnight arrow now point?",
+      "explanation": "The away-from-Sun direction reverses when Earth crosses to the other side.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Straight at the Sun",
+        "In the same direction as before",
+        "Only to the North Pole",
+        "Roughly the opposite way from before"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "You could not see a star through one window. Which check reduces the chance that the roof simply blocked it?",
+      "explanation": "A clear line of sight helps distinguish a blocked view from a change in the sky.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Look only at the floor",
+        "Wait for a rainy night with the same blocked view",
+        "Use a safe clear spot with a view in the same direction",
+        "Change the city and the hour at once"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A pupil plots the same group of stars at 8 p.m. and 10 p.m. The group is lower but keeps its pattern. What does that suggest?",
+      "explanation": "Rotation makes the whole pattern appear to shift.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The group broke apart and re-formed in two hours",
+        "Earth's spin moved the apparent position more than the grouping itself changed",
+        "A planet stopped Earth's axis",
+        "The teacher's calendar changed the stars"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Why might two observers at different latitudes see different patterns even on the same evening?",
+      "explanation": "Latitude affects which parts of the sky are visible above the horizon.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "One observer must have stopped Earth's rotation",
+        "Each has a different Sun",
+        "Their views of the sky extend above different horizons",
+        "Longitude is the only thing that can affect any view"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "Which diary entry is strongest evidence for a month-to-month comparison?",
+      "explanation": "A defined time, place, and direction make comparisons possible.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Clear sky, date, 8 p.m., marked direction from the same gate, labelled sketch",
+        "A report of rain without sky direction or time",
+        "A picture with no date or place",
+        "“Some stars sometime outside”"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "A friend claims the bright Sun makes distant stars stop shining. What is the better explanation?",
+      "explanation": "Light can make a faint object hard to detect without changing its source.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Every distant star stops at sunrise",
+        "The stars are blocked by clouds at every place",
+        "All stars around the Sun cool each morning",
+        "Sunlight in the sky makes stars difficult to see in the day"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "In which pair are the motions correctly matched?",
+      "explanation": "The hourly view is dominated by the spin, while the changing night view by month is linked to the orbit.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Daily change: rotation; seasonal night view: orbit",
+        "Both changes: the Sun going out",
+        "Daily change: yearly orbit; seasonal view: rotation alone",
+        "Both changes: the Moon circling Earth"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "A teacher repeats the sky model after twelve months. What should return roughly to its earlier state?",
+      "explanation": "Earth completes roughly one orbit in a year, so the seasonal sky repeats.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The exact position of every passing cloud",
+        "A record of whether the observer was awake",
+        "The weather on every street",
+        "Earth's place in its orbit and its seasonal night view"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

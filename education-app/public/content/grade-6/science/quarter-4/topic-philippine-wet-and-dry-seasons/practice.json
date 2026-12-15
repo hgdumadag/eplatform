@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q4-topic-philippine-wet-and-dry-seasons-practice",
+  "examType": "practice",
+  "title": "Why Does the Philippines Have Wet and Dry Seasons? Practice",
+  "description": "Recall and explain key ideas, apply them, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What does climate describe?",
+      "explanation": "Climate describes expected patterns over a long record.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Patterns of weather over many years",
+        "A single event on a mountain",
+        "The rain during one hour only",
+        "The wind on one street just now"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What is Habagat?",
+      "explanation": "Habagat often brings moist winds from the southwest.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A daily turn of Earth",
+        "The northeast monsoon",
+        "A type of volcano",
+        "The southwest monsoon"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "What is Amihan?",
+      "explanation": "Amihan is the seasonal wind from the northeast.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "An ocean current that never changes",
+        "The southwest monsoon",
+        "The northeast monsoon",
+        "A type of eclipse"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Where can incoming air pick up moisture?",
+      "explanation": "Water can evaporate from the sea into the air.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only inside a dry classroom",
+        "From a star chart",
+        "Only above a closed map",
+        "Over warm water"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Why can air rising up a mountain lead to rain?",
+      "explanation": "Rising air often cools, which can help water droplets form.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It cools and some water vapour can turn into drops",
+        "The mountain creates new water without air",
+        "It warms and all liquid water vanishes instantly",
+        "The wind always reverses at the foot of the mountain"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which is wetter at the sample west coast station, January or July?",
+      "explanation": "The table gives 280 mm for July and 40 mm for January.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "They are equal",
+        "Neither has any rain",
+        "July",
+        "January"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Which is drier at the sample east coast station, January or April?",
+      "explanation": "The east station has 135 mm in April and 300 mm in January.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "They have the same rainfall",
+        "April",
+        "January",
+        "October"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "What is best for checking if rain is expected tomorrow at your school?",
+      "explanation": "A short-term local forecast answers a question about one day.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A fixed calendar that never changes",
+        "A current local weather forecast",
+        "An old rainfall chart from another island",
+        "A nationwide climate average alone"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

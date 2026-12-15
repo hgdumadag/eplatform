@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q4-topic-past-eruptions-and-forecasting-unrest-evidence",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "step-reveal",
+  "title": "Unrest Evidence Desk",
+  "prompt": "Use the four days of example readings to decide what you can report. These are not operational thresholds.",
+  "props": {
+    "steps": [
+      {
+        "title": "Describe the trend",
+        "content": "Compare Day 1 with Day 4. Counts rise from 4 to 25 and ground movement rises from 0 mm to 9 mm."
+      },
+      {
+        "title": "Find the gap",
+        "content": "The gas instrument did not report on Days 3 and 4. A blank reading is missing, not zero."
+      },
+      {
+        "title": "Write a cautious claim",
+        "content": "Two measures differ from the first day. Verify the instruments and check other explanations. The change does not give an exact time or prove an eruption will occur."
+      },
+      {
+        "title": "Choose a next check",
+        "content": "Restore the gas instrument and compare readings at another site. Multiple lines of evidence can make a forecast stronger."
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "**Describe the trend:** Compare Day 1 with Day 4. Counts rise from 4 to 25 and ground movement rises from 0 mm to 9 mm.\n\n**Find the gap:** The gas instrument did not report on Days 3 and 4. A blank reading is missing, not zero.\n\n**Write a cautious claim:** Two measures differ from the first day. Verify the instruments and check other explanations. The change does not give an exact time or prove an eruption will occur.\n\n**Choose a next check:** Restore the gas instrument and compare readings at another site. Multiple lines of evidence can make a forecast stronger."
+  }
+}

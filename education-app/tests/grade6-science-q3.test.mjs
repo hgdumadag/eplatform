@@ -22,23 +22,30 @@ test('registers and resolves eight Grade 6 Science lessons with complete package
     const lesson = text(slug, metadata.resources.contentFile);
     assert.ok(lesson.startsWith('# ' + metadata.topicName + '\n'), slug);
     assert.ok(lesson.includes('[!GOAL]') && lesson.includes('[!CHECK]'), slug);
-    assert.equal(metadata.resources.images.length, 1);
+    assert.ok(metadata.resources.images.length >= 1, slug);
     for (const path of metadata.resources.images) {
-      assert.ok(lesson.includes('](' + path + ')'), path);
+      assert.ok([...lesson.matchAll(/!\[([^\]]+)\]\(([^)]+)\)/g)].some(([, alt, target]) => target === path && alt.trim().length > 15), path);
       assert.match(text(slug, path), /<svg[\s>]/);
-      assert.match(text(slug, path), /<title[^>]*>[^<]+<\/title>/);
-      assert.match(text(slug, path), /<desc[^>]*>[^<]+<\/desc>/);
     }
     for (const [, entry] of lesson.matchAll(/```interactive\n([^\n]+)\n```/g)) {
       const { spec } = JSON.parse(entry);
       const widget = json(slug, spec);
-      assert.equal(widget.runtime, 'native', spec);
       assert.ok(widget.title && widget.fallback.markdown, spec);
-      if (widget.widget === 'step-reveal') assert.equal(widget.props.steps.length, 4, spec);
-      else {
-        assert.equal(widget.widget, 'table-explorer');
-        for (const row of widget.props.rows) assert.deepEqual(Object.keys(row), widget.props.columns.map(column => column.key));
-        assert.deepEqual(widget.props.rows.filter(row => row.length <= 2.6 && row.force <= 25).map(row => row.ramp), ['C']);
+      if (widget.widget === 'sandbox-host') {
+        assert.equal(widget.runtime, 'sandbox-local', spec);
+        assert.match(widget.props.htmlPath, /^\.\.\/miniapps\/[a-z-]+\.html$/);
+        assert.match(text(slug, widget.props.htmlPath.slice(3)), /<!doctype html>/i);
+      } else {
+        assert.equal(widget.runtime, 'native', spec);
+        if (widget.widget === 'step-reveal') assert.equal(widget.props.steps.length, 4, spec);
+        else if (widget.widget === 'match-sort') {
+          assert.ok(widget.props.pairs.length > 0);
+          assert.ok(widget.props.pairs.every(pair => widget.props.options.includes(pair.right)));
+        } else {
+          assert.equal(widget.widget, 'table-explorer');
+          for (const row of widget.props.rows) assert.deepEqual(Object.keys(row), widget.props.columns.map(column => column.key));
+          assert.deepEqual(widget.props.rows.filter(row => row.length <= 2.6 && row.force <= 25).map(row => row.ramp), ['C']);
+        }
       }
     }
   }

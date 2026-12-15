@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q4-topic-earth-rotation-day-and-night",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 4,
+  "topicName": "Why Do We Have Day and Night? Earth’s Rotation",
+  "description": "Grade 6 Science, Quarter 4, Lesson 7: Why Do We Have Day and Night? Earth’s Rotation.",
+  "learningObjectives": [
+    "Use a model to show why one location moves through day and night.",
+    "Explain why the Sun seems to cross the sky each day.",
+    "Use a rotation model to compare times at two places."
+  ],
+  "estimatedDuration": 45,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 4",
+    "earth and space"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/a-day-on-a-turning-earth.svg"
+    ]
+  }
+}

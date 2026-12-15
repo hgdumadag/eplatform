@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q4-topic-seasonal-night-sky-practice",
+  "examType": "practice",
+  "title": "Why Do We See Different Stars at Different Times of Year? Practice",
+  "description": "Recall and explain key ideas, apply them, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What mainly changes the view in the space of one evening?",
+      "explanation": "A changing position as Earth spins changes where stars appear.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Stars all turning off",
+        "Earth's rotation",
+        "Earth's entire yearly trip",
+        "The Sun moving around Earth once each night"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What mainly changes which star fields face Earth's night side over months?",
+      "explanation": "Over months Earth faces away from the Sun in different directions.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Earth's orbit around the Sun",
+        "The daily path of one car",
+        "Earth jumping to another solar system",
+        "A single cloud moving away"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "About how long is one Earth revolution around the Sun?",
+      "explanation": "One revolution takes about a year.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "One year",
+        "One evening",
+        "One day",
+        "One week"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Why are many stars in the Sun's direction hard to see from the ground?",
+      "explanation": "Daylight is too bright for most distant stars to be easily seen.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "They have stopped shining",
+        "They fall below Earth's surface",
+        "All stars move nearer the Sun that day",
+        "Bright daylight hides them"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Which variable is best held the same for a seasonal sky comparison?",
+      "explanation": "Keep the local time and place the same while changing the month.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The month",
+        "The number of weeks between photos",
+        "Local observation time",
+        "The Earth's position in its orbit"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What does a constellation mean in modern astronomy?",
+      "explanation": "Astronomical constellations are named areas.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A cloud layer around Earth",
+        "A group that always travels close together in space",
+        "A named region of the sky",
+        "A date on the calendar"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Why might a star be hidden on one cloudy night?",
+      "explanation": "Clouds can hide a star without changing it.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The sky has lost its axis",
+        "The star stopped shining",
+        "Earth stopped rotating",
+        "Clouds block its light from your view"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Which sky direction does the midnight side generally face?",
+      "explanation": "Midnight views point away from the Sun, and that direction changes over the year.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only straight north",
+        "Away from the Sun",
+        "Directly at the Sun",
+        "Always toward the same star field all year"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q4-topic-philippine-volcanoes-and-hazard-maps-practice",
+  "examType": "practice",
+  "title": "Volcanoes Close to Home: Mapping Philippine Volcanoes and Their Hazards Practice",
+  "description": "Recall and explain key ideas, apply them, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Which map is best for finding the province of a volcano?",
+      "explanation": "A locator map shows geographical position.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A time zone table",
+        "A gas reading graph",
+        "A forecast chart",
+        "A locator map"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Which part of a map explains its shaded areas and symbols?",
+      "explanation": "Read the legend to learn what each mark stands for.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The legend",
+        "The border",
+        "The photograph",
+        "The page number"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Where is Mayon?",
+      "explanation": "Mayon is in Albay in the Bicol Region.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Pampanga, Luzon",
+        "Albay, Luzon",
+        "Negros Island",
+        "Batangas, Luzon"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Which example is on Negros?",
+      "explanation": "Kanlaon spans parts of Negros Occidental and Negros Oriental.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Kanlaon",
+        "Mayon",
+        "Taal",
+        "Pinatubo"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What can carry fine ash away from the slopes?",
+      "explanation": "Wind can move ash through the air before it falls.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only a road",
+        "Wind",
+        "The map border",
+        "A compass needle"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which path often matters most when mapping a lahar zone?",
+      "explanation": "Water and volcanic debris can follow low channels.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The far edge of a cloud",
+        "A line of longitude by itself",
+        "A ridge between two basins",
+        "A downstream river channel"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Why might a map show two hazard symbols at one place?",
+      "explanation": "An area can be exposed to several distinct hazards.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Two symbols cancel the hazard",
+        "The volcano has two names",
+        "More than one process could affect it",
+        "The map must show just one date"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "What helps answer if a marked road is closed today?",
+      "explanation": "Current notices, not a general locator, tell you about present restrictions.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A list of volcano names",
+        "Only a photo with no date",
+        "The current bulletin and local instructions",
+        "Only a school locator sketch"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

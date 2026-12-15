@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q4-topic-constellations-navigation-and-filipino-sky-knowledge-practice",
+  "examType": "practice",
+  "title": "Reading the Sky: Constellations, Navigation, and Indigenous Filipino Knowledge Practice",
+  "description": "Recall and explain key ideas, apply them, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What is an asterism?",
+      "explanation": "An asterism is a pattern, such as Orion's Belt.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A gas released from a volcano",
+        "A recognizable pattern of stars",
+        "A shadow cast by the Moon",
+        "A path Earth follows around the Sun"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What does Polaris help you find from the Philippines if you can identify it?",
+      "explanation": "Polaris lies near the sky direction of Earth's north axis.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The direction of every star all night",
+        "The way to any port by itself",
+        "The exact hour without other data",
+        "A direction close to true north"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Why can a building hide Polaris in the Philippines?",
+      "explanation": "A low northern sight line is easily blocked.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It shines only in the Southern Hemisphere",
+        "It is always directly overhead",
+        "It is low above the northern horizon",
+        "It vanishes at midnight each day"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What information helps you pick a star chart?",
+      "explanation": "Observer location and time affect the sky view.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Where and when you will observe",
+        "Only the tallest nearby building",
+        "Only the cover colour",
+        "The Moon's weight"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What does a museum source connect Balatik with?",
+      "explanation": "The National Museum describes Balatik in the context of a traditional hunt.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A hunting trap pattern linked to the Orion area",
+        "The Moon's dark shadow",
+        "Every Filipino name for Polaris",
+        "A volcanic mountain in Luzon"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What is navigation?",
+      "explanation": "Navigation helps people find where they are or where to go.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Changing a telescope's colour",
+        "Identifying every cloud by name",
+        "Finding position or choosing a direction to travel",
+        "Making a star produce more light"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Which statement is true of a familiar pattern of stars?",
+      "explanation": "A pattern shows sight lines, not the distances between the stars.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The line drawn on the chart physically joins them",
+        "Its stars can be at very different distances from Earth",
+        "Every culture must name it the same way",
+        "All the stars must sit beside one another in space"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Which source belongs on a caption about a documented star tradition?",
+      "explanation": "Attribution helps a reader see what was recorded and by whom.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "An unrelated weather chart",
+        "A guessing game with no sources",
+        "An unlabeled picture of stars",
+        "The museum or community account that describes it"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

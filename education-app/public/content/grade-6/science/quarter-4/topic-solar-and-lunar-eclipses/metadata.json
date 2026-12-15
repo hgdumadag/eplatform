@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q4-topic-solar-and-lunar-eclipses",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 4,
+  "topicName": "When Shadows Line Up: Solar and Lunar Eclipses",
+  "description": "Grade 6 Science, Quarter 4, Lesson 9: When Shadows Line Up: Solar and Lunar Eclipses.",
+  "learningObjectives": [
+    "Use the order of the Sun, Earth, and Moon to explain both eclipse types.",
+    "Explain why eclipses do not happen every new or full Moon.",
+    "Choose a safe viewing method for a solar eclipse."
+  ],
+  "estimatedDuration": 45,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 4",
+    "earth and space"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/two-eclipse-alignments.svg"
+    ]
+  }
+}

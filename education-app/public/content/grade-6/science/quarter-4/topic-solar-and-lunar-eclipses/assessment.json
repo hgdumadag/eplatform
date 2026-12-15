@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q4-topic-solar-and-lunar-eclipses-assessment",
+  "examType": "assessment",
+  "title": "When Shadows Line Up: Solar and Lunar Eclipses Assessment",
+  "description": "Apply what you learned to new situations, compare evidence, and choose explanations.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A diagram shows the Sun, Earth, and Moon in that order. The dark cone behind Earth reaches the Moon. What event does it show?",
+      "explanation": "The Moon enters Earth's shadow.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A daily sunrise",
+        "New Moon without an eclipse",
+        "Total solar eclipse",
+        "Lunar eclipse"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "An observer is outside the Moon's shadow during a solar eclipse. What will that observer generally see if the Sun is up and skies are clear?",
+      "explanation": "The eclipse can be seen only from locations affected by the Moon's shadow.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The Sun without an eclipse from that location",
+        "A shadow that blocks the entire Sun",
+        "A red Moon moving across Earth",
+        "A total solar eclipse every time"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A person outside the track of totality is inside the outer shadow. What do they see with safe viewing?",
+      "explanation": "The penumbra gives only a partial solar eclipse.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Earth blocking the Moon",
+        "Part of the Sun blocked",
+        "The entire Sun blocked during totality",
+        "No Sun because the Moon becomes dark"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A model new Moon passes above the Sun–Earth line. What should the model show?",
+      "explanation": "The Moon needs close alignment to cast its shadow on Earth.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Earth's shadow covers the Sun",
+        "The Moon stops orbiting",
+        "Its shadow can pass above Earth, so there is no solar eclipse",
+        "Every new Moon makes a total eclipse"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Why might a wider area see a lunar eclipse than a total solar eclipse?",
+      "explanation": "A lunar eclipse changes the view of the Moon for many observers who can see it.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Earth has no shadow during a lunar eclipse",
+        "A lunar eclipse is visible only from one street",
+        "The Moon's central solar shadow covers the entire planet",
+        "Many places on the night side can see the same Moon in Earth's shadow"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A friend uses ordinary sunglasses to look at a partial eclipse. What safe alternative should you suggest?",
+      "explanation": "Regular sunglasses do not filter sunlight enough for direct eclipse viewing.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Wear a second ordinary pair and keep staring",
+        "Use an approved indirect projection and view the projected image",
+        "Watch through a hole held to the eye",
+        "Look through an unfiltered camera viewfinder"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "You swap the two balls so the large one blocks light from the small one. What model does that make if the large ball is Earth?",
+      "explanation": "The Earth ball lies between the lamp and the Moon ball.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A lunar eclipse model",
+        "A model in which both shadows vanish",
+        "A solar eclipse model",
+        "A model of noon at the poles"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "During a central solar eclipse a ring of bright Sun remains. Which explanation fits?",
+      "explanation": "That view is an annular eclipse, with a bright ring beyond the Moon.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The Moon has produced sunlight of its own",
+        "The Sun has stopped shining at the centre for all of Earth",
+        "The Moon appears too small to cover the Sun fully",
+        "Earth is blocking the Moon"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "Why is moving the model Moon up a little useful?",
+      "explanation": "A small shift can make the shadow miss, as it often does in the real system.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It tests whether close alignment is needed for the shadow to hit Earth",
+        "It tests whether the Sun lamp has enough batteries",
+        "It makes the Sun travel around Earth once",
+        "It proves the real Moon can never tilt"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Someone predicts every full Moon will be eclipsed. Which model best challenges it?",
+      "explanation": "The tilt makes most full Moons pass above or below the shadow.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A map that shows only one observer",
+        "A straight line repeated with no change every month",
+        "A model with the lamp turned off",
+        "A tilted Moon path with most full Moons missing Earth's shadow"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Why can the Moon look red during a total lunar eclipse?",
+      "explanation": "Earth's atmosphere filters and bends some sunlight into Earth's shadow.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The Sun turns blue and the light source vanishes",
+        "Some sunlight travels through Earth's air before reaching it",
+        "Volcanic ash covers the Moon's surface that day",
+        "The Moon heats up enough to produce red light"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "Two teams want to watch an eclipse. Which plan needs special eye-safety steps for direct views?",
+      "explanation": "A solar eclipse involves viewing the Sun. The lunar eclipse is safe to view directly.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The team viewing only a lunar eclipse at night",
+        "Both teams must use ordinary sunglasses",
+        "The team viewing a solar eclipse",
+        "Neither, as long as the Moon is visible"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}
