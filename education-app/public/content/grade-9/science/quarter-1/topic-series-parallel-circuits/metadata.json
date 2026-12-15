@@ -7,16 +7,14 @@
   "description": "Self-paced Grade 9 Physics lesson on series and parallel circuits, aligned to MATATAG Quarter 1 Force, Motion, and Energy.",
   "learningObjectives": [
     "Compare series and parallel circuit paths",
-    "Predict what happens when one load fails",
-    "Identify circuit symbols for common parts",
+    "Predict what happens when a branch or loop opens",
+    "Recognize a source and lamps in a simple circuit diagram",
     "Explain why homes use parallel wiring"
   ],
   "prerequisites": [
-    "Balanced and unbalanced forces",
-    "Basic motion descriptions",
-    "Simple circuit and wave ideas from earlier grades"
+    "Identify a source, lamps, and a complete conducting path."
   ],
-  "estimatedDuration": 55,
+  "estimatedDuration": 30,
   "difficulty": "intermediate",
   "tags": [
     "science",

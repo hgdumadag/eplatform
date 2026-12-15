@@ -1,7 +1,7 @@
 # Covalent Bonding: Sharing Electrons
 
 > [!GOAL]
-> Explain covalent bonding as electron sharing between nonmetal atoms that forms molecules.
+> Explain how atoms, often nonmetals, share electrons in covalent bonds. Covalent bonds can form molecules or extended networks.
 
 ## Estimated Time and Difficulty
 
@@ -71,7 +71,7 @@ Covalent substances often exist as individual molecules rather than ionic lattic
 ## Key Idea Box
 
 > [!IMPORTANT]
-> Explain covalent bonding as electron sharing between nonmetal atoms that forms molecules. In chemistry, strong answers connect **observable evidence** to **particles, electrons, bonds, or structure**.
+> Explain how atoms, often nonmetals, share electrons in covalent bonds. Covalent bonds can form molecules or extended networks. In chemistry, strong answers connect **observable evidence** to **particles, electrons, bonds, or structure**.
 
 ## Worked Examples
 
@@ -81,25 +81,23 @@ H₂O has two hydrogen atoms bonded to one oxygen atom.
 
 ### Carbon dioxide
 
-CO₂ has one carbon atom bonded to two oxygen atoms.
+CO₂ has one carbon atom bonded to two oxygen atoms. A simple model is **O=C=O**. Each double line stands for two shared electron pairs in one carbon–oxygen double bond.
+
+![Carbon dioxide model: one carbon in the center, with a double bond to each oxygen](./images/carbon-dioxide-model.svg)
 
 
 ## Guided Practice
 
-Try these on your own before checking the explanations.
+How many shared electron pairs are represented by each double line in O=C=O?
 
-1. Name the most important particle, bond, or structure in this lesson.
-2. Give one everyday example connected to the lesson.
-3. Explain the example using the vocabulary above.
-
-> [!TIP]
-> A strong science explanation often follows this pattern: **claim → evidence → particle-level reason**.
+> [!TIP] Check your reasoning
+> Two pairs per carbon–oxygen double bond, four shared pairs across the two bonds.
 
 ## Misconception Alerts
 
-- **Trap:** Covalent bonding is sharing, not electron transfer.
-- **Trap:** A molecule is not the same as an ionic crystal lattice.
-- **Trap:** Subscripts count atoms in the molecule; they are not charges.
+- **Remember:** Covalent bonding is sharing, not electron transfer.
+- **Remember:** A molecule is not the same as an ionic crystal lattice.
+- **Remember:** Subscripts count atoms in the molecule; they are not charges.
 
 ## Error Analysis
 
@@ -138,4 +136,4 @@ Covalent Bonding: Sharing Electrons helps explain the Grade 9 chemistry big idea
 ## Practice and Assessment
 
 > [!PRACTICE]
-> Complete `practice.json` first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, complete `assessment.json` as your checkpoint for Chemistry - Lesson 7: Covalent Bonding: Sharing Electrons.
+> Take the Practice Quiz first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, take the Assessment as your checkpoint for Chemistry - Lesson 7: Covalent Bonding: Sharing Electrons.

@@ -8,5 +8,8 @@
     "contentFile": "content.md",
     "practiceExam": "practice.json",
     "assessmentExam": "assessment.json"
-  }
+  },
+  "learningObjectives": [
+    "Classify living components and nonliving conditions in Philippine ecosystems and explain one interaction."
+  ]
 }

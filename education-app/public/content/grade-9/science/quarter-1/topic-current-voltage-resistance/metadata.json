@@ -7,16 +7,14 @@
   "description": "Self-paced Grade 9 Physics lesson on current, voltage, and resistance, aligned to MATATAG Quarter 1 Force, Motion, and Energy.",
   "learningObjectives": [
     "Define current, voltage, and resistance",
-    "Describe how voltage pushes current",
+    "Explain voltage as energy transferred per unit charge",
     "Describe how resistance opposes current",
-    "Use the idea of Ohm's Law qualitatively"
+    "Apply Ohm’s law to simple circuits"
   ],
   "prerequisites": [
-    "Balanced and unbalanced forces",
-    "Basic motion descriptions",
-    "Simple circuit and wave ideas from earlier grades"
+    "Use a power source, load, and complete path."
   ],
-  "estimatedDuration": 55,
+  "estimatedDuration": 30,
   "difficulty": "intermediate",
   "tags": [
     "science",

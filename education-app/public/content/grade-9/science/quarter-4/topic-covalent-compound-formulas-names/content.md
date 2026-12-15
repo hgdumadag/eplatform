@@ -48,9 +48,9 @@ Use the visual as a model. Identify what is being observed, counted, transferred
 
 ## Main Concept Explanation
 
-### Idea 1: A covalent formula tells how many atoms of each element are in one molecule
+### Idea 1: A molecular formula tells how many atoms of each element are in one molecule
 
-A covalent formula tells how many atoms of each element are in one molecule.
+A molecular formula tells how many atoms of each element are in one molecule.
 
 ### Idea 2: A subscript is the small number written after an element symbol
 
@@ -89,25 +89,29 @@ Many simple covalent compounds have common names, such as water and ammonia.
 
 ### NH₃
 
-1 N atom and 3 H atoms.
+1 N atom and 3 H atoms. The common name is ammonia.
+
+### Naming a compound from its formula
+
+For simple binary molecular compounds, prefixes tell how many atoms of each element are present: mono- means one, di- two, tri- three, tetra- four, and penta- five. Usually omit mono- on the first element and end the second element name in -ide. CO₂ is carbon dioxide. CO is carbon monoxide.
+
+### Writing a formula from its name
+
+Dinitrogen pentoxide has two nitrogen atoms and five oxygen atoms per molecule, so its formula is N₂O₅.
 
 
 ## Guided Practice
 
-Try these on your own before checking the explanations.
+Write the formula for dinitrogen monoxide, then name CO₂.
 
-1. Name the most important particle, bond, or structure in this lesson.
-2. Give one everyday example connected to the lesson.
-3. Explain the example using the vocabulary above.
-
-> [!TIP]
-> A strong science explanation often follows this pattern: **claim → evidence → particle-level reason**.
+> [!TIP] Check your reasoning
+> Dinitrogen monoxide is N₂O. CO₂ is carbon dioxide.
 
 ## Misconception Alerts
 
-- **Trap:** A missing subscript means 1, not 0.
-- **Trap:** Subscripts are atom counts in covalent molecules, not charges.
-- **Trap:** Do not change subscripts when simply reading a formula.
+- **Remember:** A missing subscript means 1, not 0.
+- **Remember:** Subscripts are atom counts in covalent molecules, not charges.
+- **Remember:** Do not change subscripts when simply reading a formula.
 
 ## Error Analysis
 
@@ -146,4 +150,4 @@ Writing Formulas and Names of Covalent Compounds helps explain the Grade 9 chemi
 ## Practice and Assessment
 
 > [!PRACTICE]
-> Complete `practice.json` first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, complete `assessment.json` as your checkpoint for Chemistry - Lesson 8: Writing Formulas and Names of Covalent Compounds.
+> Take the Practice Quiz first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, take the Assessment as your checkpoint for Chemistry - Lesson 8: Writing Formulas and Names of Covalent Compounds.

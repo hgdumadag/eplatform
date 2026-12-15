@@ -8,5 +8,8 @@
     "contentFile": "content.md",
     "practiceExam": "practice.json",
     "assessmentExam": "assessment.json"
-  }
+  },
+  "learningObjectives": [
+    "Explain how a gene is part of DNA, how DNA is packaged in a chromosome, and how nuclear gene variants can be inherited."
+  ]
 }

@@ -27,7 +27,7 @@ Try these before reading. If one feels hard, slow down and use the examples care
 
 | Term | Meaning |
 |---|---|
-| valence electron | An electron in the outermost shell of an atom. |
+| valence electron | For the main-group elements in this lesson, an electron in the outermost occupied shell. |
 | outer shell | The farthest occupied electron shell. |
 | group | A vertical column in the periodic table. |
 | octet | A stable arrangement with eight valence electrons for many atoms. |
@@ -48,9 +48,9 @@ Use the visual as a model. Identify what is being observed, counted, transferred
 
 ## Main Concept Explanation
 
-### Idea 1: Valence electrons are the electrons in the outermost shell
+### Idea 1: For these main-group atoms, count the electrons in the outermost occupied shell
 
-Valence electrons are the electrons in the outermost shell. They are the electrons most involved in bonding.
+For the main-group atoms discussed here, valence electrons are the electrons in the outermost occupied shell. They are the electrons most involved in bonding.
 
 ### Idea 2: For many main-group elements, the group number helps identify valence electrons: Group 1 has 1, Group 2 has 2, Group 16 has 6, and Group 17 has 7
 
@@ -58,7 +58,7 @@ For many main-group elements, the group number helps identify valence electrons:
 
 ### Idea 3: Atoms often form bonds to reach a more stable outer shell
 
-Atoms often form bonds to reach a more stable outer shell. For many atoms, this means eight valence electrons, called an octet.
+Atoms often form bonds to reach a more stable outer shell. For many main-group atoms this is modeled with eight valence electrons (an octet). It is a useful shortcut, not a universal rule; the first shell is full at two electrons, as in helium.
 
 ### Idea 4: Sodium has 1 valence electron and tends to lose it
 
@@ -82,20 +82,16 @@ Sodium has 1 valence electron; chlorine has 7. This sets up electron transfer in
 
 ## Guided Practice
 
-Try these on your own before checking the explanations.
+How many valence electrons does a neutral Group 17 chlorine atom have?
 
-1. Name the most important particle, bond, or structure in this lesson.
-2. Give one everyday example connected to the lesson.
-3. Explain the example using the vocabulary above.
-
-> [!TIP]
-> A strong science explanation often follows this pattern: **claim → evidence → particle-level reason**.
+> [!TIP] Check your reasoning
+> Seven. For main-group elements in Groups 13–18, subtract ten from the group number; helium is an exception.
 
 ## Misconception Alerts
 
-- **Trap:** All electrons do not participate equally in bonding; valence electrons matter most.
-- **Trap:** The group number rule is most useful for main-group elements, not every transition metal detail.
-- **Trap:** Atoms do not “want” like people; this is shorthand for becoming more stable.
+- **Remember:** All electrons do not participate equally in bonding; valence electrons matter most.
+- **Remember:** The group number rule is most useful for main-group elements, not every transition metal detail.
+- **Remember:** Atoms do not “want” like people; this is shorthand for becoming more stable.
 
 ## Error Analysis
 
@@ -133,4 +129,4 @@ Valence Electrons Revisited helps explain the Grade 9 chemistry big idea: atoms 
 ## Practice and Assessment
 
 > [!PRACTICE]
-> Complete `practice.json` first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, complete `assessment.json` as your checkpoint for Chemistry - Lesson 3: Valence Electrons Revisited.
+> Take the Practice Quiz first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, take the Assessment as your checkpoint for Chemistry - Lesson 3: Valence Electrons Revisited.

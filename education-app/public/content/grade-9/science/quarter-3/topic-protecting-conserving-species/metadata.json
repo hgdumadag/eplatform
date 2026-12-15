@@ -8,5 +8,8 @@
     "contentFile": "content.md",
     "practiceExam": "practice.json",
     "assessmentExam": "assessment.json"
-  }
+  },
+  "learningObjectives": [
+    "Match a documented threat to a conservation response and choose a result to monitor."
+  ]
 }

@@ -48,13 +48,13 @@ Use the visual as a model. Identify what is being observed, counted, transferred
 
 ## Main Concept Explanation
 
-### Idea 1: In metallic bonding, metal atoms release valence electrons into a shared pool
+### Idea 1: In the metallic-bonding model, some valence electrons are shared throughout the solid
 
-In metallic bonding, metal atoms release valence electrons into a shared pool.
+In the metallic-bonding model, some valence electrons are shared throughout the solid.
 
 ### Idea 2: The metal becomes a lattice of positive metal ions surrounded by mobile electrons
 
-The metal becomes a lattice of positive metal ions surrounded by mobile electrons.
+The solid metal has a lattice of positive ion cores surrounded by mobile electrons. The electrons are delocalized within the metal, not lost from it.
 
 ### Idea 3: The mobile electrons can move through the structure, explaining electrical and thermal conductivity
 
@@ -86,20 +86,16 @@ Layers of metal ions can shift, so aluminum can be shaped without shattering.
 
 ## Guided Practice
 
-Try these on your own before checking the explanations.
+Which particles move to carry electric charge through a solid copper wire?
 
-1. Name the most important particle, bond, or structure in this lesson.
-2. Give one everyday example connected to the lesson.
-3. Explain the example using the vocabulary above.
-
-> [!TIP]
-> A strong science explanation often follows this pattern: **claim → evidence → particle-level reason**.
+> [!TIP] Check your reasoning
+> Delocalized electrons move through the solid; the positive ion cores remain in the lattice.
 
 ## Misconception Alerts
 
-- **Trap:** Metals do not conduct because atoms fly through the wire; mobile electrons carry charge.
-- **Trap:** Malleability does not mean weak bonding; the electron sea still holds the structure together.
-- **Trap:** Metallic bonding is different from ionic and covalent bonding.
+- **Remember:** Metals do not conduct because atoms fly through the wire; mobile electrons carry charge.
+- **Remember:** Malleability does not mean weak bonding; the electron sea still holds the structure together.
+- **Remember:** Metallic bonding is different from ionic and covalent bonding.
 
 ## Error Analysis
 
@@ -138,4 +134,4 @@ Metallic Bonding and Structures helps explain the Grade 9 chemistry big idea: at
 ## Practice and Assessment
 
 > [!PRACTICE]
-> Complete `practice.json` first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, complete `assessment.json` as your checkpoint for Chemistry - Lesson 9: Metallic Bonding and Structures.
+> Take the Practice Quiz first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, take the Assessment as your checkpoint for Chemistry - Lesson 9: Metallic Bonding and Structures.

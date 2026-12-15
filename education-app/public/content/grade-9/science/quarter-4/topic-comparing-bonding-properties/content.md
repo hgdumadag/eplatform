@@ -54,11 +54,11 @@ Ionic substances often have high melting points because strong attractions hold 
 
 ### Idea 2: Solid ionic substances do not conduct well because ions are locked in place
 
-Solid ionic substances do not conduct well because ions are locked in place. When molten or dissolved, ions can move and carry charge.
+Solid ionic substances do not conduct well because ions are locked in place. When molten, or when a soluble ionic compound dissolves, its ions can move and carry charge. An ionic crystal can be brittle: shifting a layer can bring like charges next to each other, and their repulsion can split the crystal.
 
 ### Idea 3: Small covalent molecules often have lower melting points and usually do not conduct electricity because they do not have mobile charged particles
 
-Small covalent molecules often have lower melting points and usually do not conduct electricity because they do not have mobile charged particles.
+Substances made of small neutral molecules often melt at lower temperatures because the attractions between molecules are relatively weak. They usually do not conduct. Extended covalent networks are different: diamond does not fit the low-melting pattern, and graphite conducts electricity through mobile electrons.
 
 ### Idea 4: Metals conduct electricity and heat because electrons are mobile
 
@@ -90,20 +90,16 @@ Copper conducts as a solid because of mobile electrons.
 
 ## Guided Practice
 
-Try these on your own before checking the explanations.
+Table salt does not conduct well as a solid but salt water conducts. What changed?
 
-1. Name the most important particle, bond, or structure in this lesson.
-2. Give one everyday example connected to the lesson.
-3. Explain the example using the vocabulary above.
-
-> [!TIP]
-> A strong science explanation often follows this pattern: **claim → evidence → particle-level reason**.
+> [!TIP] Check your reasoning
+> The ions can move and carry charge in solution; in solid salt they are held in place.
 
 ## Misconception Alerts
 
-- **Trap:** Solid salt not conducting does not mean ionic compounds never conduct; molten or dissolved ions can move.
-- **Trap:** A low melting point does not automatically mean “weak atoms”; it often reflects weaker attractions between small molecules.
-- **Trap:** Metals are not ionic just because they have positive ions; their mobile electron sea is the key.
+- **Remember:** Solid salt not conducting does not mean ionic compounds never conduct; molten or dissolved ions can move.
+- **Remember:** A low melting point does not automatically mean “weak atoms”; it often reflects weaker attractions between small molecules.
+- **Remember:** Metals are not ionic just because they have positive ions; their mobile electron sea is the key.
 
 ## Error Analysis
 
@@ -142,4 +138,4 @@ Comparing the Properties of Ionic, Covalent, and Metallic Substances helps expla
 ## Practice and Assessment
 
 > [!PRACTICE]
-> Complete `practice.json` first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, complete `assessment.json` as your checkpoint for Chemistry - Lesson 10: Comparing the Properties of Ionic, Covalent, and Metallic Substances.
+> Take the Practice Quiz first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, take the Assessment as your checkpoint for Chemistry - Lesson 10: Comparing the Properties of Ionic, Covalent, and Metallic Substances.

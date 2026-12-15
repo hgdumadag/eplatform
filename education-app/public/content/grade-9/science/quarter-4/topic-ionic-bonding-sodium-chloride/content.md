@@ -48,9 +48,9 @@ Use the visual as a model. Identify what is being observed, counted, transferred
 
 ## Main Concept Explanation
 
-### Idea 1: An ionic bond begins with electron transfer
+### Idea 1: Electron transfer is one way to model how the ions form
 
-An ionic bond begins with electron transfer. A metal atom loses electron(s), and a nonmetal atom gains electron(s).
+In this model, a sodium atom loses an electron and a chlorine atom gains it. The ionic bond is the attraction between the resulting ions, not the electron transfer itself.
 
 ### Idea 2: In sodium chloride, sodium loses one valence electron and becomes Na⁺
 
@@ -62,7 +62,7 @@ The positive and negative ions attract. That electrical attraction is the ionic 
 
 ### Idea 4: Ionic compounds do not usually exist as one isolated pair only
 
-Ionic compounds do not usually exist as one isolated pair only. They form repeating lattices of many ions.
+In solid sodium chloride, many sodium and chloride ions form a repeating three-dimensional lattice. NaCl records their 1-to-1 ratio, not a discrete molecule.
 
 ## Key Idea Box
 
@@ -82,20 +82,16 @@ Potassium and chlorine usually form ionic KCl because potassium is a metal and c
 
 ## Guided Practice
 
-Try these on your own before checking the explanations.
+Does NaCl describe a single isolated pair in a salt crystal?
 
-1. Name the most important particle, bond, or structure in this lesson.
-2. Give one everyday example connected to the lesson.
-3. Explain the example using the vocabulary above.
-
-> [!TIP]
-> A strong science explanation often follows this pattern: **claim → evidence → particle-level reason**.
+> [!TIP] Check your reasoning
+> No. It gives the 1-to-1 ratio of sodium to chloride ions in the repeating lattice.
 
 ## Misconception Alerts
 
-- **Trap:** The electron is transferred, not shared equally.
-- **Trap:** The bond is the attraction between ions, not the electron itself.
-- **Trap:** NaCl is neutral overall because the charges balance.
+- **Remember:** The electron is transferred, not shared equally.
+- **Remember:** The bond is the attraction between ions, not the electron itself.
+- **Remember:** NaCl is neutral overall because the charges balance.
 
 ## Error Analysis
 
@@ -134,4 +130,4 @@ Ionic Bonding: The Story of Sodium Chloride helps explain the Grade 9 chemistry 
 ## Practice and Assessment
 
 > [!PRACTICE]
-> Complete `practice.json` first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, complete `assessment.json` as your checkpoint for Chemistry - Lesson 5: Ionic Bonding: The Story of Sodium Chloride.
+> Take the Practice Quiz first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, take the Assessment as your checkpoint for Chemistry - Lesson 5: Ionic Bonding: The Story of Sodium Chloride.

@@ -64,9 +64,9 @@ Mg²⁺ and O²⁻ balance 1-to-1, so the formula is MgO.
 
 Mg²⁺ needs two Cl⁻ ions to balance +2 with -2, so the formula is MgCl₂.
 
-### Idea 5: For naming simple binary ionic compounds, write the metal name first, then change the nonmetal ending to -ide: magnesium chloride, sodium chloride, magnesium oxide
+### Idea 5: For the fixed-charge binary compounds here, name the metal first and the nonmetal ion second with an -ide ending: magnesium chloride, sodium chloride, magnesium oxide
 
-For naming simple binary ionic compounds, write the metal name first, then change the nonmetal ending to -ide: magnesium chloride, sodium chloride, magnesium oxide.
+For the fixed-charge binary compounds here, name the metal first and the nonmetal ion second with an -ide ending: magnesium chloride, sodium chloride, magnesium oxide.
 
 ## Key Idea Box
 
@@ -87,23 +87,23 @@ Mg²⁺ plus O²⁻ gives MgO.
 
 K⁺ plus Cl⁻ gives KCl.
 
+### When a metal can have different charges
+
+Use a Roman numeral for the metal ion charge: FeCl₂ is iron(II) chloride and FeCl₃ is iron(III) chloride.
+
 
 ## Guided Practice
 
-Try these on your own before checking the explanations.
+Al³⁺ and O²⁻ combine to make a neutral compound. What are its formula and name?
 
-1. Name the most important particle, bond, or structure in this lesson.
-2. Give one everyday example connected to the lesson.
-3. Explain the example using the vocabulary above.
-
-> [!TIP]
-> A strong science explanation often follows this pattern: **claim → evidence → particle-level reason**.
+> [!TIP] Check your reasoning
+> Two aluminum ions total +6 and three oxide ions total −6: Al₂O₃, aluminum oxide.
 
 ## Misconception Alerts
 
-- **Trap:** Do not write charges in the final formula for a neutral compound.
-- **Trap:** The subscript 2 in MgCl₂ applies only to chlorine.
-- **Trap:** Do not change the metal name; change the nonmetal ending to -ide.
+- **Remember:** Do not write charges in the final formula for a neutral compound.
+- **Remember:** The subscript 2 in MgCl₂ applies only to chlorine.
+- **Remember:** Do not change the metal name; change the nonmetal ending to -ide.
 
 ## Error Analysis
 
@@ -142,4 +142,4 @@ Writing Formulas and Names of Ionic Compounds helps explain the Grade 9 chemistr
 ## Practice and Assessment
 
 > [!PRACTICE]
-> Complete `practice.json` first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, complete `assessment.json` as your checkpoint for Chemistry - Lesson 6: Writing Formulas and Names of Ionic Compounds.
+> Take the Practice Quiz first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, take the Assessment as your checkpoint for Chemistry - Lesson 6: Writing Formulas and Names of Ionic Compounds.

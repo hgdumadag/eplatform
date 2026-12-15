@@ -2,147 +2,36 @@
 
 > [!GOAL] Learning Goal
 >
-> By the end of this lesson, you should be able to research ways to protect and conserve endangered or economically important species using secondary sources.
+> Match a documented threat to a conservation response and choose a result to monitor.
 
-## Estimated Time and Difficulty
+## Start here
 
-| Estimated Time | Difficulty | Best Study Setup |
-|---|---|---|
-| 45-60 minutes | Grade 9 Life Science | Notebook, pen, and space to redraw the diagrams |
+Conservation can protect habitats, reduce threats or help populations recover. A protected area works only when it addresses the relevant threats and rules are implemented. Captive breeding may help some species, but it does not remove habitat loss in the wild. A suitable strategy depends on the species and the source of harm.
 
-## What You Should Already Know
+## A model to read
 
-Before starting, recall these ideas from earlier science lessons:
+![Match threat, action and result. Threat: loss of nesting trees   →   action: protect breeding habitat. Result to track: occupied nests counted consistently over time](./images/lesson-model.svg)
 
-- Offspring inherit genetic information from parents.
-- Organisms interact with both living and non-living parts of ecosystems.
-- Scientific explanations are stronger when they use models, evidence, and examples.
-- Philippine ecosystems include forests, wetlands, mangroves, reefs, and human communities.
+## Worked example
 
-## Quick Readiness Check
+If loss of nesting trees is the documented threat, protect remaining nesting habitat and restore native trees where appropriate. Compare the number of occupied nests over several seasons; planting trees alone is an activity count, not evidence of recovery.
 
-Answer these in your notebook before reading the explanation.
+## Try it
 
-| Prompt | Your Answer |
-|---|---|
-| What key word or phrase do you already associate with this topic? | |
-| What is one biological or Philippine ecosystem example that may connect to it? | |
-| Which diagram below do you think will help you most? | |
+Read a conservation source below. Identify one documented threat, propose a matching action, and name one measure that would tell you whether the action helped.
 
-After the lesson, return to this table and revise any answer that changed.
-
-## Key Vocabulary
-
-| Term | Student-Friendly Meaning | Example |
-|---|---|---|
-| **Conservation** | protection and careful management of living things and habitats | Restoring mangroves to protect young fish |
-| **Protected area** | a place set aside to protect nature | A wildlife sanctuary or marine protected area |
-| **Captive breeding** | breeding threatened species under human care | A program that increases numbers safely |
-| **Habitat restoration** | repairing damaged habitat | Replanting native trees or mangroves |
-
-## Predict Before You Read
-
-Write a quick prediction for each statement.
-
-1. This lesson can be explained with a labeled model or diagram.
-2. Evidence matters more than simply memorizing the title.
-3. A local Philippine example can help make the concept concrete.
-4. A common misconception can be corrected by tracing cause and effect.
-
-Keep your predictions. Revise them after the worked examples.
-
-## Visual Introduction
-
-![Conservation strategy toolkit](./images/conservation-toolkit.svg)
-
-*Protected areas, laws, breeding, restoration, education.*
-
-![Match threat to solution](./images/threat-solution-match.svg)
-
-*Habitat loss → restoration, hunting → law enforcement.*
-
-![Community conservation loop](./images/community-conservation.svg)
-
-*Science, community, and policy work together.*
-
-Use the diagrams actively: cover the labels, explain them aloud, then check whether your explanation matches the lesson vocabulary.
-
-## Main Concept Explanation
-
-Conservation protects organisms and their habitats. Strategies include protected areas, laws, captive breeding, habitat restoration, and community education.
-
-The important study move is to connect the vocabulary to a clear relationship. Ask yourself: **What parts are involved? What changes or stays the same? What evidence would show that the idea is correct?**
-
-> [!IMPORTANT] Key Idea Box
+> [!TIP] Check your reasoning
 >
-> Conservation protects organisms and their habitats. Strategies include protected areas, laws, captive breeding, habitat restoration, and community education. For this Grade 9 Biology lesson, a strong answer uses correct vocabulary, a labeled diagram, and a relevant example.
+> A plausible answer matches threat and action directly, names the source, and separates effort (work done) from a biological outcome. For example: nesting habitat loss → protect nesting areas → track occupied nests using comparable surveys.
 
-## Worked Examples
+## Sources and further reading
 
-| Example | Biological Explanation |
-|---|---|
-| Protected habitat | A sanctuary reduces hunting and protects breeding sites. |
-| Community action | Education helps local people protect species they depend on. |
+- [IUCN: Red List species assessments (see Threats and Conservation Actions in a species record)](https://www.iucnredlist.org/)
 
-### How to reason through an example
+## Final summary
 
-1. Identify the biological level: molecule, cell, organism, population, community, or ecosystem.
-2. Identify the key parts or causes.
-3. Use a diagram or table to show the relationship.
-4. Explain the result using evidence from the situation.
+Conservation can protect habitats, reduce threats or help populations recover. A protected area works only when it addresses the relevant threats and rules are implemented. Captive breeding may help some species, but it does not remove habitat loss in the wild. A suitable strategy depends on the species and the source of harm.
 
-## Guided Practice
-
-Try these without looking back first.
-
-1. Define **Conservation** in one student-friendly sentence.
-2. Choose one diagram and explain what each label means.
-3. Connect this lesson to one Philippine organism, ecosystem, or community issue.
-4. Write one question you could answer with a reliable secondary source.
-
-## Misconception Alerts
-
-- Conservation is not only about animals; plants, habitats, and economically important species matter too.
-- Captive breeding alone is not enough if habitat threats remain.
-
-## Error Analysis
-
-A student says: “I can answer this by memorizing only one word from the title.”
-
-**What is wrong with that reasoning?** A one-word answer is not enough. A strong science response defines the term, connects it to a process or relationship, and supports it with a diagram or example.
-
-Improved response frame:
-
-> The key idea is **Conservation**. It matters because conservation protects organisms and their habitats. One example is ________, where ________ leads to ________.
-
-## Self-Explanation Prompts
-
-Write 2-3 sentences for each prompt.
-
-1. How do the three diagrams show different sides of the same lesson?
-2. Which vocabulary term is easiest to confuse, and how will you remember it?
-3. What local or Philippine example could make this lesson more concrete?
-
-## Extension Challenge
-
-Create your own fourth diagram for this lesson. It may be a flowchart, comparison table, labeled model, or local ecosystem map. Keep the labels short and include one sentence explaining the evidence behind it.
-
-## Mastery Checklist
-
-Before taking the practice exam, confirm that you can:
-
-- [ ] state the main idea in your own words;
-- [ ] correctly use at least three vocabulary terms;
-- [ ] explain each of the three diagrams;
-- [ ] apply the idea to a relevant biological or Philippine ecosystem example;
-- [ ] avoid the misconception alerts listed above.
-
-## Final Summary
-
-Protecting and Conserving Species helps you understand Grade 9 Life Science by connecting models, evidence, and local examples. The lesson is not just a vocabulary list: you should be able to explain the relationships shown in the diagrams and use them in a new situation.
-
-## Practice and Assessment
-
-> [!PRACTICE]
+> [!TIP] Exam Plan
 >
-> Complete `practice.json` first to check your understanding. Then answer `assessment.json` when you can explain the diagrams without looking at the labels.
+> Take the Practice Quiz first and review the explanations. Then take the Assessment when you can explain the lesson in your own words.

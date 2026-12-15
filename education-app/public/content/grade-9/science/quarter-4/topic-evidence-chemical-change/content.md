@@ -28,7 +28,7 @@ Try these before reading. If one feels hard, slow down and use the examples care
 | Term | Meaning |
 |---|---|
 | chemical change | A change that forms one or more new substances. |
-| precipitate | A solid that forms when two solutions are mixed. |
+| precipitate | A solid that separates from a solution, often because a reaction produces an insoluble substance. |
 | limewater | A clear calcium hydroxide solution that turns milky when carbon dioxide forms calcium carbonate. |
 | variable | A factor that can change in an investigation. |
 | reliable | Trustworthy because the result is repeated or checked. |
@@ -60,9 +60,9 @@ Common evidence includes gas formation, color or odor change, energy change, and
 
 In the limewater test, carbon dioxide reacts with clear limewater to form solid calcium carbonate. The milky appearance is evidence that a new substance formed.
 
-### Idea 4: A valid investigation changes only the factor being tested
+### Idea 4: In a fair test with one independent variable, change the factor you are testing and keep other relevant factors constant
 
-A valid investigation changes only the factor being tested. A reliable investigation repeats trials or uses repeated observations so the pattern is not a one-time accident.
+In a fair test with one independent variable, change the factor you are testing and keep other relevant factors constant. A reliable investigation repeats trials or uses repeated observations so the pattern is not a one-time accident.
 
 ## Key Idea Box
 
@@ -82,20 +82,16 @@ Two clear solutions are mixed. A visible solid appears. This is stronger evidenc
 
 ## Guided Practice
 
-Try these on your own before checking the explanations.
+A clear mixture turns cloudy. What would strengthen the claim that a new solid formed?
 
-1. Name the most important particle, bond, or structure in this lesson.
-2. Give one everyday example connected to the lesson.
-3. Explain the example using the vocabulary above.
-
-> [!TIP]
-> A strong science explanation often follows this pattern: **claim → evidence → particle-level reason**.
+> [!TIP] Check your reasoning
+> Look for solid particles that can be separated, repeat the observation under the same conditions, and compare with an unmixed control. Cloudiness alone is not proof.
 
 ## Misconception Alerts
 
-- **Trap:** Bubbles do not always prove chemical change; boiling water also bubbles.
-- **Trap:** A color change can be evidence, but it should be interpreted with the whole situation.
-- **Trap:** A fair test needs controlled variables, not just one exciting observation.
+- **Remember:** Bubbles do not always prove chemical change; boiling water also bubbles.
+- **Remember:** A color change can be evidence, but it should be interpreted with the whole situation.
+- **Remember:** A fair test needs controlled variables, not just one exciting observation.
 
 ## Error Analysis
 
@@ -134,4 +130,4 @@ Evidence of a Chemical Change helps explain the Grade 9 chemistry big idea: atom
 ## Practice and Assessment
 
 > [!PRACTICE]
-> Complete `practice.json` first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, complete `assessment.json` as your checkpoint for Chemistry - Lesson 1: Evidence of a Chemical Change.
+> Take the Practice Quiz first for low-stakes feedback. Review every explanation, especially for missed questions. When you are ready, take the Assessment as your checkpoint for Chemistry - Lesson 1: Evidence of a Chemical Change.

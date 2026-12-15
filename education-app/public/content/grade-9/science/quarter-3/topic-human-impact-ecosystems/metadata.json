@@ -8,5 +8,8 @@
     "contentFile": "content.md",
     "practiceExam": "practice.json",
     "assessmentExam": "assessment.json"
-  }
+  },
+  "learningObjectives": [
+    "Use an evidence chain to explain one possible effect of a human activity on an ecosystem."
+  ]
 }
