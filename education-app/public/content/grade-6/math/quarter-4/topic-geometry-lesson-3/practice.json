@@ -13,12 +13,12 @@
       "type": "multiple-choice",
       "question": "A circle has a diameter of 10 cm. What radius should be used in the area formula?",
       "options": [
-        "5 cm",
         "10 cm",
+        "5 cm",
         "20 cm",
         "100 cm"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Radius is half of diameter, so r = 10 / 2 = 5 cm.",
       "points": 12
     },
@@ -73,12 +73,12 @@
       "type": "multiple-choice",
       "question": "Which expression correctly finds the area of a circle with diameter 18 inches using pi = 3.14?",
       "options": [
-        "3.14(9^2)",
+        "3.14(36^2)",
         "3.14(18^2)",
         "18(3.14^2)",
-        "3.14(36^2)"
+        "3.14(9^2)"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "The radius is 18 / 2 = 9, so the correct expression is 3.14(9^2).",
       "points": 12
     },

@@ -12,8 +12,13 @@
       "id": "q1",
       "type": "multiple-choice",
       "question": "Which unit should you choose for the capacity of a drinking glass?",
-      "options": ["mL", "cm²", "m³", "cm"],
-      "correctAnswer": 0,
+      "options": [
+        "cm²",
+        "mL",
+        "m³",
+        "cm"
+      ],
+      "correctAnswer": 1,
       "explanation": "A drinking glass holds liquid, and milliliters are suitable for smaller liquid amounts.",
       "points": 10
     },
@@ -21,7 +26,12 @@
       "id": "q2",
       "type": "multiple-choice",
       "question": "Which unit should you choose for the volume of a large storage room?",
-      "options": ["m³", "mL", "cm²", "L only"],
+      "options": [
+        "m³",
+        "mL",
+        "cm²",
+        "L only"
+      ],
       "correctAnswer": 0,
       "explanation": "A storage room is a large 3D space, so cubic meters are suitable.",
       "points": 10
@@ -47,13 +57,13 @@
       "type": "multiple-choice",
       "question": "Which choice correctly matches the object to a suitable unit?",
       "options": [
-        "Swimming pool capacity: L or kL",
-        "Dice volume: mL",
+        "Water bottle capacity: cm²",
+        "Dice volume: cm²",
         "Notebook cover area: L",
-        "Water bottle capacity: cm²"
+        "Swimming pool capacity: L or kL"
       ],
-      "correctAnswer": 0,
-      "explanation": "A swimming pool holds a large amount of water, so L or kL is suitable.",
+      "correctAnswer": 3,
+      "explanation": "A swimming pool’s capacity is conventionally expressed in liters or kiloliters. A die’s volume needs a volume unit, not square centimeters.",
       "points": 10
     },
     {
@@ -68,8 +78,13 @@
       "id": "q7",
       "type": "multiple-choice",
       "question": "Which item is best matched with liters?",
-      "options": ["A bucket of water", "A pencil length", "The area of a card", "The volume of a dice"],
-      "correctAnswer": 0,
+      "options": [
+        "The area of a card",
+        "A pencil length",
+        "A bucket of water",
+        "The volume of a dice"
+      ],
+      "correctAnswer": 2,
       "explanation": "A bucket holds liquid, so liters are suitable.",
       "points": 10
     },

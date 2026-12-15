@@ -13,12 +13,12 @@
       "type": "multiple-choice",
       "question": "A circle has diameter 16 cm. What radius should be used in A = pi r^2?",
       "options": [
-        "8 cm",
         "16 cm",
+        "8 cm",
         "32 cm",
         "256 cm"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Radius is half of diameter, so r = 16 / 2 = 8 cm.",
       "points": 10
     },
@@ -43,12 +43,12 @@
       "type": "multiple-choice",
       "question": "A circular pond has diameter 30 feet. Using pi = 3.14, what is its area?",
       "options": [
-        "706.5 square feet",
-        "2826 square feet",
         "94.2 square feet",
+        "2826 square feet",
+        "706.5 square feet",
         "188.4 square feet"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The radius is 30 / 2 = 15. Then A = 3.14(15^2) = 3.14(225) = 706.5 square feet.",
       "points": 10
     },
@@ -73,12 +73,12 @@
       "type": "multiple-choice",
       "question": "Which solution step must come before calculating area when the given measurement is diameter?",
       "options": [
-        "Divide the diameter by 2 to find the radius",
+        "Add 3.14 to the diameter",
         "Multiply the diameter by 2 to find the radius",
         "Square the diameter",
-        "Add 3.14 to the diameter"
+        "Divide the diameter by 2 to find the radius"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "The area formula uses radius, so the diameter must first be divided by 2.",
       "points": 10
     },

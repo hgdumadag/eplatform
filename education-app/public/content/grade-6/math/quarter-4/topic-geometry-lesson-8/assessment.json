@@ -13,12 +13,12 @@
       "type": "multiple-choice",
       "question": "A circular flower garden has radius 8 m. Using $\\pi = 3.14$, what is the planting area?",
       "options": [
-        "200.96 square meters",
-        "50.24 square meters",
         "25.12 square meters",
+        "50.24 square meters",
+        "200.96 square meters",
         "401.92 square meters"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The garden is a whole circle: $3.14(8^2)=3.14(64)=200.96$ square meters.",
       "points": 10
     },
@@ -51,12 +51,12 @@
       "type": "multiple-choice",
       "question": "A semicircle entry mat has radius 6 ft. Which value is its area using $\\pi = 3.14$?",
       "options": [
-        "56.52 square feet",
+        "36 square feet",
         "113.04 square feet",
         "18.84 square feet",
-        "36 square feet"
+        "56.52 square feet"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "A semicircle area is $\\frac{1}{2}(3.14)(6^2)=\\frac{1}{2}(113.04)=56.52$ square feet.",
       "points": 10
     },

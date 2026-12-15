@@ -13,12 +13,12 @@
       "type": "multiple-choice",
       "question": "A circular garden bed has radius 5 m. Which expression finds its area using $\\pi = 3.14$?",
       "options": [
-        "$3.14(5^2)$",
+        "$5^2 \\div 3.14$",
         "$3.14(10^2)$",
         "$2(3.14)(5)$",
-        "$5^2 \\div 3.14$"
+        "$3.14(5^2)$"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "A whole circular garden uses $A = \\pi r^2$. With radius 5 m, the expression is $3.14(5^2)$.",
       "points": 12
     },
@@ -65,12 +65,12 @@
       "type": "multiple-choice",
       "question": "An entry mat is a semicircle with radius 4 dm. What area expression should be used?",
       "options": [
-        "$\\frac{1}{2}(3.14)(4^2)$",
-        "$3.14(4^2)$",
         "$2(3.14)(4)$",
+        "$3.14(4^2)$",
+        "$\\frac{1}{2}(3.14)(4^2)$",
         "$3.14(8^2)$"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "A semicircle is half of a circle, so use $\\frac{1}{2}\\pi r^2$.",
       "points": 12
     },
