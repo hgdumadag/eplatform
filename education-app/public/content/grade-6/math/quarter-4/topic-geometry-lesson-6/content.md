@@ -254,7 +254,7 @@ Answer these in your notebook or aloud.
 
 ## Extension Challenge
 
-A rectangular garden is 18 m by 12 m. Two identical circular ponds, each with diameter 4 m, are removed from the planting area. A semicircular patio with radius 3 m is also removed. Find the planting area left.
+A rectangular garden is 18 m by 12 m. Two identical circular ponds, each with diameter 4 m, are removed from the planting area. A semicircular patio with radius 3 m is also removed. All three cutouts fit within the rectangle and do not overlap. Find the planting area left.
 
 **Plan:**
 
@@ -263,7 +263,7 @@ A rectangular garden is 18 m by 12 m. Two identical circular ponds, each with di
 - One semicircle area: $\frac{1}{2}(3.14)(3^2)$
 - Subtract all removed parts from the rectangle.
 
-**Check your result:** The planting area should be a little less than $216$ square meters, not close to zero.
+**Check your result:** The planting area is $216 - 25.12 - 14.13 = 176.75$ square meters.
 
 ## Mastery Checklist
 

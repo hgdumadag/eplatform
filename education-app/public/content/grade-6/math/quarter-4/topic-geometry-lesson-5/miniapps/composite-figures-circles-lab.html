@@ -361,7 +361,8 @@
     }
 
     function checkEstimate() {
-      const value = Number(estimate.value);
+      const input = estimate.value.trim();
+      const value = input === "" ? NaN : Number(input);
       const answer = figures[currentKey].answer;
       if (!Number.isFinite(value)) {
         estimateFeedback.textContent = "Enter a number first.";

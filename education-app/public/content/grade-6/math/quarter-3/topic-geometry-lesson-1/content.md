@@ -401,8 +401,8 @@ Check whether each statement is true for you:
 
 Choose units by asking what is being measured.
 
-- **Volume** means 3D space. Use cubic units such as cm³ or m³.
-- **Capacity** means how much a container can hold. Use liquid units such as mL or L.
+- **Volume** means 3D space. Cubic units such as cm³ or m³ are common for solid objects.
+- **Capacity** means how much a container can hold. Liquid capacity is commonly stated in mL or L. These are volume units too: 1 mL = 1 cm³.
 - **Area** is flat surface and uses square units, so cm² is not a volume or capacity unit.
 
 The most important mistake to avoid is choosing a unit just because it looks familiar. Match the unit to the object, the size, and the question.

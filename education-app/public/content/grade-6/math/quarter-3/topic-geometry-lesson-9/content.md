@@ -48,8 +48,8 @@ A circle is more than a round shape. It is a set of points that are all the same
 | --- | --- | --- | --- |
 | Circle | All points the same distance from the center | round boundary | bicycle wheel outline |
 | Center | Fixed point in the middle of a circle | dot in the middle | point O |
-| Radius | Segment from the center to the circle | half-way reach | \(OA\) |
-| Diameter | Segment across the circle through the center | full width through center | \(BC\) |
+| Radius | Segment from the center to the circle | half-way reach | $OA$ |
+| Diameter | Segment across the circle through the center | full width through center | $BC$ |
 | Circumference | Distance around the circle | outside boundary | rim of a plate |
 | Compass | Tool for drawing circles with a fixed distance | point and pencil | construction tool |
 
@@ -135,8 +135,8 @@ Circumference means the distance around the circle. In this lesson, you only nee
 **Solution:**
 
 - Point O is the **center**.
-- Segment \(OA\) is a **radius** because it goes from the center to the circle.
-- Segment \(BC\) is a **diameter** because it passes through the center and has endpoints on the circle.
+- Segment $OA$ is a **radius** because it goes from the center to the circle.
+- Segment $BC$ is a **diameter** because it passes through the center and has endpoints on the circle.
 - The outside boundary is the **circumference**.
 
 **Why it works:** Each label is based on where the part is located, not just how long it looks.
@@ -174,12 +174,22 @@ $$d = 2(6) = 12$$
 **Problem:** A circle has diameter 16 cm. Find its radius.
 
 <details><summary>Hint 1</summary>The radius is half the diameter.</details>
-<details><summary>Hint 2</summary>Compute \(16 \div 2\).</details>
-<details><summary>Show Solution</summary>The radius is \(8\text{ cm}\).</details>
+<details>
+<summary>Hint 2</summary>
+
+Compute $16 \div 2$.
+
+</details>
+<details>
+<summary>Show Solution</summary>
+
+The radius is $8\text{ cm}$.
+
+</details>
 
 ### Guided Practice 2
 
-**Problem:** Segment \(PQ\) has endpoints on a circle, but it does not pass through the center. Is \(PQ\) a diameter?
+**Problem:** Segment $PQ$ has endpoints on a circle, but it does not pass through the center. Is $PQ$ a diameter?
 
 <details><summary>Hint 1</summary>A diameter must pass through the center.</details>
 <details><summary>Hint 2</summary>Check whether the segment crosses the middle point.</details>
@@ -191,7 +201,12 @@ $$d = 2(6) = 12$$
 
 <details><summary>Hint 1</summary>The compass opening equals the radius.</details>
 <details><summary>Hint 2</summary>Measure from the compass point to the pencil point.</details>
-<details><summary>Show Solution</summary>Open the compass to \(5\text{ cm}\).</details>
+<details>
+<summary>Show Solution</summary>
+
+Open the compass to $5\text{ cm}$.
+
+</details>
 
 ## Mini-Quiz with Answer Checking
 
@@ -218,8 +233,8 @@ Answer each item. Draw a quick sketch when it helps.
 1. The center is the point exactly in the middle of the circle.
 2. The radius should start at O and end on the circle.
 3. The diameter should have endpoints on the circle and pass through O.
-4. **14 cm.** Diameter is twice the radius: \(2 \times 7 = 14\).
-5. **10 m.** Radius is half the diameter: \(20 \div 2 = 10\).
+4. **14 cm.** Diameter is twice the radius: $2 \times 7 = 14$.
+5. **10 m.** Radius is half the diameter: $20 \div 2 = 10$.
 6. The circumference is the distance around the circle, or the outside boundary.
 7. Every radius starts at the same center and ends on the circle, so each one is the fixed circle distance.
 8. Mark the center, set the compass opening to 4 cm, place the point on the center, rotate without changing the opening, and label the circle.
@@ -250,14 +265,14 @@ Answer each item. Draw a quick sketch when it helps.
 
 **Incorrect student solution:**
 
-A student labels segment \(AB\) as a diameter because it goes from one side of the circle to the other. The segment does not pass through point O, the center.
+A student labels segment $AB$ as a diameter because it goes from one side of the circle to the other. The segment does not pass through point O, the center.
 
 **Question:** What mistake did the student make? How would you fix it?
 
 <details>
 <summary>Reveal Mistake</summary>
 
-The student forgot that a diameter must pass through the center. Segment \(AB\) is not a diameter.
+The student forgot that a diameter must pass through the center. Segment $AB$ is not a diameter.
 
 </details>
 
@@ -283,8 +298,8 @@ Use the diagram to answer:
 <summary>Reveal Answers</summary>
 
 1. Point O is the center.
-2. Segment \(OP\) is a radius.
-3. Segment \(RS\) is a diameter.
+2. Segment $OP$ is a radius.
+3. Segment $RS$ is a diameter.
 4. The arrow to the outside boundary labels the circumference.
 
 </details>

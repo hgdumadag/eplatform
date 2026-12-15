@@ -147,7 +147,7 @@ A circular pond has radius 4 m. A rope is placed around the edge. How much rope 
 
 ### Practice B
 
-A circular sign has diameter 14 in. How much paint is needed to cover one side?
+A circular sign has diameter 14 in. What area needs to be painted on one side?
 
 > [!PRACTICE] Check
 >

@@ -349,14 +349,14 @@
       if (normalize(document.getElementById('match2').value) === 'ml') score++;
       if (normalize(document.getElementById('match3').value) === 'm3') score++;
       var good = score === 3;
-      setFeedback('matchFeedback', 'Score: ' + score + ' of 3. ' + (good ? 'All matches are reasonable.' : 'Use cubic units for solid space and liquid units for capacity.'), good);
+      setFeedback('matchFeedback', 'Score: ' + score + ' of 3. ' + (good ? 'All matches are reasonable.' : 'Match the customary unit to the object and its size.'), good);
       parent.postMessage({ type: 'checkpoint', checkpointId: 'unit-match-checked' }, '*');
     }
 
     function checkQuiz() {
       var score = 0;
       var q1 = normalize(document.getElementById('quiz1').value);
-      if (['cm3', 'cm^3', 'm3', 'm^3', 'cubicunits', 'cubicunit'].includes(q1)) score++;
+      if (['cm3', 'cm^3', 'cm³', 'm3', 'm^3', 'm³', 'cubiccentimeter', 'cubiccentimeters', 'cubiccentimetre', 'cubiccentimetres', 'cubicmetre', 'cubicmetres', 'cubicmeter', 'cubicmeters', 'cubicunits', 'cubicunit'].includes(q1)) score++;
       if (normalize(document.getElementById('quiz2').value) === 'l') score++;
       if (normalize(document.getElementById('quiz3').value) === 'area') score++;
       if (normalize(document.getElementById('quiz4').value) === 'm3') score++;

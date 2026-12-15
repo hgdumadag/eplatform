@@ -193,8 +193,8 @@
         <h2>2. Guided Formula Checks</h2>
         <p>Select every statement that is a good formula reason.</p>
         <div class="choices" id="guided">
-          <label class="choice"><input type="checkbox" value="good"> Use $A=\pi r^2$ because the question asks for circular space covered.</label>
-          <label class="choice"><input type="checkbox" value="bad"> Use $C=\pi d$ because the question asks for square meters of grass.</label>
+          <label class="choice"><input type="checkbox" value="good"> Use A = πr² because the question asks for circular space covered.</label>
+          <label class="choice"><input type="checkbox" value="bad"> Use C = πd because the question asks for square meters of grass.</label>
           <label class="choice"><input type="checkbox" value="good"> Use half circumference because only the curved edge of a semicircle is needed.</label>
           <label class="choice"><input type="checkbox" value="bad"> Count a shared diameter as outside border every time.</label>
         </div>
@@ -217,7 +217,7 @@
           </div>
           <div>
             <p>A playground is an 18 m by 11 m rectangle with a semicircle attached to one 11 m side.</p>
-            <p>Find the total area. Then find the outside border length.</p>
+            <p>Find the total area. Then find the outside border length. Use π ≈ 3.14 and round both answers to the nearest hundredth.</p>
             <div class="row">
               <label>Total area in m²<input id="areaAnswer" type="number" step="0.01" placeholder="Try first"></label>
               <label>Border length in m<input id="borderAnswer" type="number" step="0.01" placeholder="Try first"></label>
@@ -241,7 +241,7 @@
         <div class="choices" id="quiz">
           <label class="choice"><input type="radio" name="quiz1" value="a"> $C=\pi d$</label>
           <label class="choice"><input type="radio" name="quiz1" value="b"> $A=\pi r^2$</label>
-          <label class="choice"><input type="radio" name="quiz1" value="c"> $A=l\times w$</label>
+          <label class="choice"><input type="radio" name="quiz1" value="c"> A = l × w</label>
         </div>
         <button type="button" onclick="checkQuiz()">Submit Mini-Quiz</button>
         <div id="quizFeedback" class="feedback" aria-live="polite"></div>
@@ -297,13 +297,11 @@
     function checkTry() {
       const area = document.getElementById('areaAnswer').value;
       const border = document.getElementById('borderAnswer').value;
-      const just = document.getElementById('justifyAnswer').value.toLowerCase();
-      const hasReason = just.includes('area') && (just.includes('border') || just.includes('circumference') || just.includes('around'));
-      const ok = closeEnough(area, 245.49) && closeEnough(border, 64.27) && hasReason;
+      const ok = area !== '' && border !== '' && closeEnough(area, 245.49) && closeEnough(border, 64.27);
       const box = document.getElementById('tryFeedback');
-      box.textContent = ok ? 'Strong work. Your numbers and justification match the problem.' : 'Check radius 5.5, half circumference for the curve, and a justification sentence.';
+      box.textContent = ok ? 'Both numbers match. Compare your explanation with the reveal: area covers the inside; border length traces the outside and skips the shared edge.' : 'Check radius 5.5, use half the circumference for the curve, and enter both measurements.';
       box.className = 'feedback ' + (ok ? 'ok' : 'no');
-      if (area || border || just) mark('s-try');
+      if (ok) mark('s-try');
     }
     function toggleReveal() {
       const reveal = document.getElementById('reveal');

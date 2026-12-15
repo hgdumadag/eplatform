@@ -188,16 +188,32 @@
   </main>
   <script>
     function normalize(value){return String(value||'').trim().toLowerCase().replace(/\s+/g,'').replace(/,/g,'');}
-    function numberValue(value){var cleaned=normalize(value).replace(/cm|m|units?|meters?|centimeters?/g,''); var num=Number(cleaned); return Number.isFinite(num)?num:NaN;}
+    function numberValue(value, unit, required) {
+      var text = String(value == null ? '' : value).trim().toLowerCase()
+        .replace(/\s+/g, '').replace(/²/g,'2').replace(/³/g,'3').replace(/\^([23])/g,'$1');
+      var parts = /^([+-]?(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+))([a-z.]*[23]?)$/.exec(text);
+      if (!parts || (required && !parts[2])) return NaN;
+      var aliases = {
+        cm3:['cm3','cubiccentimeter','cubiccentimeters','cubiccentimetre','cubiccentimetres'],
+        dm3:['dm3','cubicdecimeter','cubicdecimeters','cubicdecimetre','cubicdecimetres'],
+        cm2:['cm2','squarecentimeter','squarecentimeters','squarecentimetre','squarecentimetres'],
+        m2:['m2','squaremeter','squaremeters','squaremetre','squaremetres'],
+        l:['l','liter','liters','litre','litres'],
+        m:['m','meters','meter','metres','metre'], cm:['cm','centimeters','centimeter','centimetres','centimetre'],
+        ft:['ft','ft.','foot','feet'], in:['in','in.','inch','inches'],
+        unit:['unit','units','linearunit','linearunits'], cubic:['cubicunit','cubicunits','unit3','units3']
+      };
+      return (!parts[2] || (aliases[unit] || []).includes(parts[2])) ? Number(parts[1].replace(/,/g, '')) : NaN;
+    }
     function setFeedback(id,message,good){var node=document.getElementById(id); node.textContent=message; node.className='feedback '+(good?'good':'bad'); resize();}
     function toggle(id){var node=document.getElementById(id); node.style.display=node.style.display==='block'?'none':'block'; parent.postMessage({type:'requestHint'},'*'); resize();}
     function closeEnough(a,b){return Math.abs(a-b)<0.000001;}
-    function checkReadiness(){var score=0; if(normalize(pre1.value)==='circle')score++; if(normalize(pre2.value)==='endpoints')score++; if(numberValue(pre3.value)===6)score++; if(normalize(pre4.value)==='circumference')score++; var good=score>=3; setFeedback('preFeedback','Score: '+score+' of 4. '+(good?'Continue to the diagram lab.':'Review basic terms, then try again.'),good); parent.postMessage({type:'checkpoint',checkpointId:'readiness-checked'},'*');}
+    function checkReadiness(){var score=0; if(normalize(pre1.value)==='circle')score++; if(normalize(pre2.value)==='endpoints')score++; if(numberValue(pre3.value,'cm')===6)score++; if(normalize(pre4.value)==='circumference')score++; var good=score>=3; setFeedback('preFeedback','Score: '+score+' of 4. '+(good?'Continue to the diagram lab.':'Review basic terms, then try again.'),good); parent.postMessage({type:'checkpoint',checkpointId:'readiness-checked'},'*');}
     function updateCircle(){var r=Number(radiusChoice.value); radiusText.textContent='r = '+r+' cm'; diameterText.textContent='diameter = '+(2*r)+' cm'; openingText.textContent='compass opening = '+r+' cm'; resize();}
-    function checkOpening(){var r=Number(radiusChoice.value); var actual=numberValue(openingAnswer.value); var good=closeEnough(actual,r); setFeedback('openingFeedback',good?'Correct. The compass opening equals the radius: '+r+' cm.':'The compass opening should equal the radius, so use '+r+' cm.',good); parent.postMessage({type:'checkpoint',checkpointId:'builder-checked'},'*');}
-    function checkOne(inputId,feedbackId,answer,goodMsg,badMsg){var actual=numberValue(document.getElementById(inputId).value); var good=closeEnough(actual,answer); setFeedback(feedbackId,good?goodMsg:badMsg,good);}
+    function checkOpening(){var r=Number(radiusChoice.value); var actual=numberValue(openingAnswer.value,'cm'); var good=closeEnough(actual,r); setFeedback('openingFeedback',good?'Correct. The compass opening equals the radius: '+r+' cm.':'The compass opening should equal the radius, so use '+r+' cm.',good); parent.postMessage({type:'checkpoint',checkpointId:'builder-checked'},'*');}
+    function checkOne(inputId,feedbackId,answer,goodMsg,badMsg){var actual=numberValue(document.getElementById(inputId).value,inputId==='guided1'?'cm':'m'); var good=closeEnough(actual,answer); setFeedback(feedbackId,good?goodMsg:badMsg,good);}
     function checkDiameterChoice(){var good=normalize(guided3.value)==='through-center'; setFeedback('guidedFeedback3',good?'Correct. A diameter crosses the circle through the center.':'Check the center. A diameter must pass through it.',good);}
-    function checkQuiz(){var score=0; if(normalize(quiz1.value)==='radius')score++; if(normalize(quiz2.value)==='circumference')score++; if(numberValue(quiz3.value)===22)score++; if(normalize(quiz4.value)==='false')score++; var good=score>=3; setFeedback('quizFeedback','Score: '+score+' of 4. '+(good?'Good. You are ready to label diagrams.':'Review radius, diameter, and circumference, then try again.'),good); parent.postMessage({type:'checkpoint',checkpointId:'mini-quiz-checked'},'*');}
+    function checkQuiz(){var score=0; if(normalize(quiz1.value)==='radius')score++; if(normalize(quiz2.value)==='circumference')score++; if(numberValue(quiz3.value,'unit')===22)score++; if(normalize(quiz4.value)==='false')score++; var good=score>=3; setFeedback('quizFeedback','Score: '+score+' of 4. '+(good?'Good. You are ready to label diagrams.':'Review radius, diameter, and circumference, then try again.'),good); parent.postMessage({type:'checkpoint',checkpointId:'mini-quiz-checked'},'*');}
     function checkMastery(){var boxes=Array.from(document.querySelectorAll('.mastery')); var checked=boxes.filter(function(box){return box.checked;}).length; var all=checked===boxes.length; setFeedback('masteryFeedback',all?'You look ready for the practice exam.':'You checked '+checked+' of '+boxes.length+'. Revisit any unchecked skill before the assessment.',all); parent.postMessage({type:'checkpoint',checkpointId:'mastery-checked'},'*');}
     function resize(){parent.postMessage({type:'resize',height:Math.min(980,document.documentElement.scrollHeight+20)},'*');}
     window.addEventListener('load',function(){parent.postMessage({type:'ready'},'*'); updateCircle(); resize();});

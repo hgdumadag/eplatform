@@ -47,11 +47,11 @@ A composite figure is made from two or more simpler shapes. For perimeter, the i
 
 | Term | Meaning | Visual or Symbolic Cue | Example |
 | --- | --- | --- | --- |
-| Perimeter | Distance around the outside of a figure | trace the boundary | \(P = 2l + 2w\) for a rectangle |
+| Perimeter | Distance around the outside of a figure | trace the boundary | $P = 2l + 2w$ for a rectangle |
 | Composite figure | A figure made from simpler shapes | joined rectangles | L-shape or step shape |
 | Boundary | The outside edge of a figure | outline only | the sides you can trace without lifting your pencil |
 | Interior segment | A line inside the figure | divider, not outside | a dashed split line |
-| Missing side | A side length not directly labeled | use matching totals | \(15 - 9 = 6\) |
+| Missing side | A side length not directly labeled | use matching totals | $15 - 9 = 6$ |
 | Linear unit | Unit for length | cm, m, units | perimeter is 34 cm |
 
 ## Try Before You Read
@@ -86,10 +86,10 @@ In the figure:
 
 - the full top width is 14 cm
 - one horizontal part is 8 cm
-- the missing horizontal part is \(14 - 8 = 6\) cm
+- the missing horizontal part is $14 - 8 = 6$ cm
 - the full height is 11 cm
 - one vertical part is 5 cm
-- the missing vertical part is \(11 - 5 = 6\) cm
+- the missing vertical part is $11 - 5 = 6$ cm
 
 ## Main Concept Explanation
 
@@ -186,24 +186,54 @@ $$13 + 4 + 5 + 5 + 8 + 9 = 44$$
 **Problem:** An L-shape has outside side lengths 16 cm, 6 cm, 7 cm, 4 cm, 9 cm, and 10 cm. Find the perimeter.
 
 <details><summary>Hint 1</summary>Perimeter means add all outside side lengths.</details>
-<details><summary>Hint 2</summary>Compute \(16 + 6 + 7 + 4 + 9 + 10\).</details>
-<details><summary>Show Solution</summary>\(16 + 6 + 7 + 4 + 9 + 10 = 52\). The perimeter is **52 cm**.</details>
+<details>
+<summary>Hint 2</summary>
+
+Compute $16 + 6 + 7 + 4 + 9 + 10$.
+
+</details>
+<details>
+<summary>Show Solution</summary>
+
+$16 + 6 + 7 + 4 + 9 + 10 = 52$. The perimeter is **52 cm**.
+
+</details>
 
 ### Guided Practice 2
 
 **Problem:** A step shape has a full width of 18 m. One horizontal part is 11 m. Find the missing horizontal part.
 
 <details><summary>Hint 1</summary>The horizontal parts must add to the full width.</details>
-<details><summary>Hint 2</summary>Compute \(18 - 11\).</details>
-<details><summary>Show Solution</summary>\(18 - 11 = 7\). The missing horizontal side is **7 m**.</details>
+<details>
+<summary>Hint 2</summary>
+
+Compute $18 - 11$.
+
+</details>
+<details>
+<summary>Show Solution</summary>
+
+$18 - 11 = 7$. The missing horizontal side is **7 m**.
+
+</details>
 
 ### Guided Practice 3
 
 **Problem:** A composite figure has outside sides 10 units, 3 units, 4 units, 5 units, 6 units, and 8 units. Find the perimeter.
 
 <details><summary>Hint 1</summary>All six listed sides are on the outside boundary.</details>
-<details><summary>Hint 2</summary>Add \(10 + 3 + 4 + 5 + 6 + 8\).</details>
-<details><summary>Show Solution</summary>The perimeter is \(36\) units.</details>
+<details>
+<summary>Hint 2</summary>
+
+Add $10 + 3 + 4 + 5 + 6 + 8$.
+
+</details>
+<details>
+<summary>Show Solution</summary>
+
+The perimeter is $36$ units.
+
+</details>
 
 ## Mini-Quiz with Answer Checking
 
@@ -233,13 +263,13 @@ Find each answer. Show your boundary trace or list of outside sides.
 <details>
 <summary>Reveal Independent Practice Answers</summary>
 
-1. **34 cm.** \(9 + 5 + 4 + 3 + 5 + 8 = 34\).
-2. **7 m.** \(20 - 13 = 7\).
-3. **9 cm.** \(15 - 6 = 9\).
-4. **50 m.** \(14 + 7 + 5 + 4 + 9 + 11 = 50\).
+1. **34 cm.** $9 + 5 + 4 + 3 + 5 + 8 = 34$.
+2. **7 m.** $20 - 13 = 7$.
+3. **9 cm.** $15 - 6 = 9$.
+4. **50 m.** $14 + 7 + 5 + 4 + 9 + 11 = 50$.
 5. **The dashed interior segment is not part of the outside boundary.** Adding it makes the answer too large.
-6. **22 units.** \(6 + 2 + 4 + 3 + 2 + 5 = 22\).
-7. **40 cm.** \(12 + 5 + 4 + 3 + 8 + 8 = 40\).
+6. **22 units.** $6 + 2 + 4 + 3 + 2 + 5 = 22$.
+7. **40 cm.** $12 + 5 + 4 + 3 + 8 + 8 = 40$.
 8. **Perimeter is length around a shape.** Linear measurements use units like cm or m; square units are for area.
 
 </details>
@@ -268,7 +298,7 @@ Find each answer. Show your boundary trace or list of outside sides.
 
 **Incorrect student solution:**
 
-A student adds \(10 + 4 + 6 + 5 + 4 + 9 + 5\) and says the perimeter is \(43\) cm.
+A student adds $10 + 4 + 6 + 5 + 4 + 9 + 5$ and says the perimeter is $43$ cm.
 
 **Question:** What mistake did the student make? What should the student do instead?
 

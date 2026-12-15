@@ -50,7 +50,7 @@ Use $\pi \approx 3.14$ unless a problem tells you to use a different value.
 
 Use this thinking path before calculating:
 
-1. **Read for the action.** Cover, fill, paint, and tile usually mean area. Fence, border, trim, and go around usually mean circumference or perimeter.
+1. **Read for the action.** Covering, painting, or tiling a flat surface usually calls for area. Filling a container calls for volume. Fence, border, trim, and go around usually mean circumference or perimeter.
 2. **Name the shapes.** Separate rectangles, triangles, circles, and semicircles.
 3. **Mark the needed numbers.** Convert diameter to radius if an area formula needs $r$.
 4. **Write a formula reason.** For example: "I used $C=\pi d$ because the problem asks for the circular border."

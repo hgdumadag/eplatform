@@ -233,7 +233,7 @@
       <p>Which design is a tessellation?</p>
       <button type="button" class="secondary" onclick="toggle('thinkingGuide')">Reveal Thinking Guide</button>
       <button type="button" class="secondary" onclick="toggle('beforeAnswer')">Reveal Explanation</button>
-      <div id="thinkingGuide" class="hint">Check whether the shapes repeat, whether there are gaps, and whether any shapes overlap.</div>
+      <div id="thinkingGuide" class="hint">Check whether the tiles cover the whole surface, leaving no gaps or overlapping interiors.</div>
       <div id="beforeAnswer" class="hint">Design A is a tessellation. Design B repeats, but the circles leave gaps, so it is not a tessellation.</div>
     </section>
 
@@ -286,7 +286,7 @@
       <button type="button" class="secondary" onclick="toggle('guidedHint2')">Hint 2</button>
       <button type="button" onclick="checkGuided()">Check Classifications</button>
       <button type="button" class="secondary" onclick="toggle('guidedSolution')">Show Solution</button>
-      <div id="guidedHint1" class="hint">A tessellation must pass all three checks: repeat, no gaps, no overlaps.</div>
+      <div id="guidedHint1" class="hint">Look for full coverage without gaps or overlapping interiors.</div>
       <div id="guidedHint2" class="hint">The honeycomb has no visible spaces. The triangle pattern has shapes covering the same space.</div>
       <div id="guidedSolution" class="hint">Pattern 1 is a tessellation. Pattern 2 is not a tessellation because it has overlaps.</div>
       <div id="guidedFeedback" class="feedback" aria-live="polite">Your classification feedback will appear here.</div>
@@ -294,7 +294,7 @@
 
     <section class="card" aria-labelledby="quiz-title">
       <h2 id="quiz-title">Mini-Quiz</h2>
-      <label>1. A tessellation must have repeated shapes, no gaps, and no:
+      <label>1. A tessellation covers the whole surface with no gaps and no:
         <input id="quiz1" type="text" autocomplete="off" aria-label="Answer for quiz question 1">
       </label>
       <label>2. Same-size square floor tiles placed edge-to-edge are:
@@ -377,7 +377,7 @@
       if (normalize(document.getElementById('quiz3').value) === 'no') score++;
       if (normalize(document.getElementById('quiz4').value) === 'yes') score++;
       var good = score >= 3;
-      setFeedback('quizFeedback', 'Score: ' + score + ' of 4. ' + (good ? 'Nice work. You are classifying with the tessellation rule.' : 'Revisit the rule: repeat, no gaps, no overlaps.'), good);
+      setFeedback('quizFeedback', 'Score: ' + score + ' of 4. ' + (good ? 'Nice work. You are classifying with the tessellation rule.' : 'Revisit the rule: full coverage, no gaps, no overlapping interiors.'), good);
       parent.postMessage({ type: 'checkpoint', checkpointId: 'mini-quiz-checked' }, '*');
     }
 

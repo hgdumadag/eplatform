@@ -6,7 +6,7 @@
   <g font-family="Arial, sans-serif" font-size="21">
     <rect x="80" y="115" width="210" height="110" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="3"/>
     <text x="185" y="154" text-anchor="middle" font-weight="700" fill="#064e3b">Inside Space</text>
-    <text x="185" y="188" text-anchor="middle" fill="#064e3b">cover, paint, fill</text>
+    <text x="185" y="188" text-anchor="middle" fill="#064e3b">cover, paint, tile</text>
     <rect x="345" y="115" width="210" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
     <text x="450" y="154" text-anchor="middle" font-weight="700" fill="#1e3a8a">Circular Edge</text>
     <text x="450" y="188" text-anchor="middle" fill="#1e3a8a">around, border</text>

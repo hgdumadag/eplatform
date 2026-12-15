@@ -22,5 +22,5 @@
     <text x="165" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#064e3b">r = 4 cm</text>
     <text x="130" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#065f46">Use A = 3.14(4²)</text>
   </g>
-  <text x="340" y="335" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#374151">A line across the whole circle is diameter, not radius.</text>
+  <text x="340" y="335" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#374151">A diameter joins two points on the circle through its center.</text>
 </svg>

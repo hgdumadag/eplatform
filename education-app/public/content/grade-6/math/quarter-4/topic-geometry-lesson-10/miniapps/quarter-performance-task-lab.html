@@ -317,28 +317,28 @@
       },
       accent: {
         label: "Accent Lobby",
-        needed: ["length and width", "triangle height", "radius", "area coverage"],
-        prompt: "Rectangle 10 m by 8 m, a semicircle on one 8 m side, and a triangle with base 10 m and height 3 m. Tile boxes cover 6 square meters.",
-        area: 120.12,
+        needed: ["length and width", "radius", "area coverage"],
+        prompt: "Rectangle 10 m by 8 m, a semicircle on one 8 m side, and a triangular accent marked inside the rectangle. It uses the same tiles and does not extend the floor. Tile boxes cover 6 square meters.",
+        area: 105.12,
         boundary: 40.56,
-        material: 21,
+        material: 18,
         materialText: "Tile boxes",
-        work: "Rectangle area: 10 x 8 = 80\nSemicircle radius: 8 / 2 = 4\nSemicircle area: 1/2 x 3.14 x 4^2 = 25.12\nTriangle area: 1/2 x 10 x 3 = 15\nTotal area: 80 + 25.12 + 15 = 120.12 square m\nBoundary for base shape: 10 + 10 + 8 + (3.14 x 4) = 40.56 m\nTile boxes: 120.12 / 6 = 20.02, so round up to 21 boxes",
+        work: "Rectangle area: 10 x 8 = 80\nSemicircle radius: 8 / 2 = 4\nSemicircle area: 1/2 x 3.14 x 4^2 = 25.12\nThe accent is inside the rectangle, so it adds no floor area.\nTotal area: 80 + 25.12 = 105.12 square m\nOutside boundary: 10 + 10 + 8 + (3.14 x 4) = 40.56 m\nTile boxes: 105.12 / 6 = 17.52, so round up to 18 boxes",
         quiz: {
           q: "Which value should be rounded up for tile buying?",
-          choices: ["20.02 boxes", "40.56 meters", "8 meter diameter"],
+          choices: ["17.52 boxes", "40.56 meters", "8 meter diameter"],
           correct: 0
         },
-        frame: "My design combines a rectangle, semicircle, and triangular accent. Its total area is 120.12 square meters, so the surface material estimate is 21 tile boxes. Its base outside boundary is 40.56 meters.",
+        frame: "My design combines a rectangle, semicircle, and triangular accent. The accent is inside the rectangle. The total floor area is 105.12 square meters, so the surface material estimate is 18 tile boxes. The outside boundary is 40.56 meters.",
         svg: `<svg viewBox="0 0 560 330" role="img" aria-label="Accent lobby with rectangle semicircle and triangle">
           <rect width="560" height="330" fill="#ffffff"/>
           <path d="M116 120h260a70 70 0 0 1 0 140H116z" fill="#dcfce7" stroke="#15803d" stroke-width="5"/>
-          <path d="M116 120l130-70 130 70z" fill="#ffe4e6" stroke="#be123c" stroke-width="5"/>
+          <path d="M136 145l110 53 110 -53z" fill="#ffe4e6" stroke="#be123c" stroke-width="5"/>
           <line x1="376" y1="120" x2="376" y2="260" stroke="#0f172a" stroke-width="3" stroke-dasharray="8 8"/>
           <line x1="376" y1="190" x2="446" y2="190" stroke="#b45309" stroke-width="4"/>
           <text x="400" y="176" font-size="18" font-family="Arial" fill="#92400e" font-weight="700">r = 4 m</text>
           <text x="208" y="292" font-size="18" font-family="Arial" fill="#166534" font-weight="700">10 m by 8 m</text>
-          <text x="220" y="44" font-size="18" font-family="Arial" fill="#9f1239" font-weight="700">triangle h = 3 m</text>
+          <text x="220" y="44" font-size="18" font-family="Arial" fill="#9f1239" font-weight="700">accent is inside the rectangle</text>
         </svg>`
       }
     };
