@@ -272,7 +272,7 @@ Solve these on paper.
 2. Set up a proportion for $\triangle ABC \sim \triangle PQR$ using $AB$, $PQ$, $BC$, and $QR$.
 3. Solve $\dfrac{x}{18} = \dfrac{5}{6}$.
 4. Similar triangles have corresponding sides $7$ and $14$, and $11$ and $x$. Find $x$.
-5. In a nested triangle, $AD = 5$, $AB = 12$, $AE = 8$, and $AC = x$. Find $x$.
+5. In $\triangle ABC$, $D$ is on $AB$, $E$ is on $AC$, and $DE \parallel BC$. Suppose $AD = 5$, $AB = 12$, $AE = 8$, and $AC = x$. Find $x$.
 6. A side splitter gives $AD = 6$, $DB = 9$, $AE = 10$, and $EC = x$. Find $x$.
 7. Explain why $\dfrac{AB}{DE} = \dfrac{AC}{EF}$ is wrong for $\triangle ABC \sim \triangle DEF$.
 8. Write one check you can do before using cross-products.

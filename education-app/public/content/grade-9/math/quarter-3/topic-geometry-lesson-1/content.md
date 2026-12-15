@@ -24,11 +24,11 @@ Similarity is connected to matching parts. Before reading, check that you can:
 
 > [!CHECK] Pre-Check
 >
-> 1. In $\\triangle ABC$, which side is opposite vertex $A$?
+> 1. In $\triangle ABC$, which side is opposite vertex $A$?
 > 2. Simplify the ratio $8:12$.
-> 3. If $A$ matches $D$, $B$ matches $E$, and $C$ matches $F$, which angle matches $\\angle B$?
+> 3. If $A$ matches $D$, $B$ matches $E$, and $C$ matches $F$, which angle matches $\angle B$?
 >
-> Answers: $\\overline{BC}$; $2:3$; $\\angle E$.
+> Answers: $\overline{BC}$; $2:3$; $\angle E$.
 
 ## Try Before You Read
 
@@ -60,14 +60,14 @@ Similar figures do not need to be congruent. They may be larger or smaller.
 The important idea is this:
 
 $$
-\\text{same shape} + \\text{matching parts in order} = \\text{possible similarity}
+\text{same shape} + \text{matching parts in order} = \text{possible similarity}
 $$
 
 Congruent figures are always similar because their scale factor is $1$. But similar figures do not have to be congruent.
 
 > [!IMPORTANT] Similarity Test
 >
-> To identify similarity, check both kinds of evidence: corresponding angles match, and corresponding side lengths form equal ratios.
+> To identify similarity, check that corresponding angles match and side lengths are proportional. For triangles, a shortcut such as AA or SSS is enough to establish both properties.
 
 ### 2. Equal Corresponding Angles
 
@@ -79,9 +79,9 @@ In the diagram:
 
 | Triangle 1 | Triangle 2 |
 | --- | --- |
-| $\\angle A$ | $\\angle D$ |
-| $\\angle B$ | $\\angle E$ |
-| $\\angle C$ | $\\angle F$ |
+| $\angle A$ | $\angle D$ |
+| $\angle B$ | $\angle E$ |
+| $\angle C$ | $\angle F$ |
 
 If the angle pairs match, the shapes have the same corner pattern. For triangles, three matching angles are enough to prove similarity.
 
@@ -94,18 +94,18 @@ Sides must grow or shrink by the same multiplier.
 For the triangles in the diagram:
 
 $$
-\\frac{DE}{AB}=\\frac{6}{3}=2
+\frac{DE}{AB}=\frac{8}{4}=2
 $$
 
 $$
-\\frac{EF}{BC}=\\frac{8}{4}=2
+\frac{EF}{BC}=\frac{10}{5}=2
 $$
 
 $$
-\\frac{DF}{AC}=\\frac{10}{5}=2
+\frac{DF}{AC}=\frac{6}{3}=2
 $$
 
-All three ratios are equal, so the scale factor from $\\triangle ABC$ to $\\triangle DEF$ is $2$.
+All three ratios are equal, so the scale factor from $\triangle ABC$ to $\triangle DEF$ is $2$.
 
 > [!TIP] Ratio Direction
 >
@@ -120,19 +120,19 @@ A similarity statement is not just a list of letters. The order tells which part
 If $A$ matches $D$, $B$ matches $E$, and $C$ matches $F$, then write:
 
 $$
-\\triangle ABC \\sim \\triangle DEF
+\triangle ABC \sim \triangle DEF
 $$
 
 This means:
 
-- $A \\leftrightarrow D$
-- $B \\leftrightarrow E$
-- $C \\leftrightarrow F$
-- $AB \\leftrightarrow DE$
-- $BC \\leftrightarrow EF$
-- $AC \\leftrightarrow DF$
+- $A \leftrightarrow D$
+- $B \leftrightarrow E$
+- $C \leftrightarrow F$
+- $AB \leftrightarrow DE$
+- $BC \leftrightarrow EF$
+- $AC \leftrightarrow DF$
 
-The statement $\\triangle ABC \\sim \\triangle DFE$ would be wrong because it would match $B$ with $F$ and $C$ with $E$.
+The statement $\triangle ABC \sim \triangle DFE$ would be wrong because it would match $B$ with $F$ and $C$ with $E$.
 
 ---
 
@@ -152,22 +152,22 @@ $AB$ with $DE$, $BC$ with $EF$, and $AC$ with $DF$.
 **Step 2: Compare ratios in one direction.**
 
 $$
-\\frac{DE}{AB}=\\frac{10}{4}=2.5
+\frac{DE}{AB}=\frac{10}{4}=2.5
 $$
 
 $$
-\\frac{EF}{BC}=\\frac{15}{6}=2.5
+\frac{EF}{BC}=\frac{15}{6}=2.5
 $$
 
 $$
-\\frac{DF}{AC}=\\frac{20}{8}=2.5
+\frac{DF}{AC}=\frac{20}{8}=2.5
 $$
 
 **Step 3: Conclude.**  
-The ratios are equal. If the corresponding angles also match, then:
+All three pairs of corresponding sides are proportional, so the triangles are similar by SSS:
 
 $$
-\\triangle ABC \\sim \\triangle DEF
+\triangle ABC \sim \triangle DEF
 $$
 
 ## Worked Example 2: Write the Similarity Statement
@@ -183,14 +183,14 @@ The marks show:
 So the correct statement is:
 
 $$
-\\triangle PQR \\sim \\triangle XYZ
+\triangle PQR \sim \triangle XYZ
 $$
 
 > [!CHECK] Try It
 >
 > If $M$ matches $T$, $N$ matches $U$, and $O$ matches $V$, write the similarity statement.
 >
-> Answer: $\\triangle MNO \\sim \\triangle TUV$.
+> Answer: $\triangle MNO \sim \triangle TUV$.
 
 ---
 
@@ -200,10 +200,10 @@ Not every resized-looking figure is similar. If one direction is stretched more 
 
 ![A rectangle scaled correctly and a distorted rectangle that is not similar](images/non-example-distortion.svg)
 
-In the non-example, the width doubled but the height did not double. The side ratios do not match:
+In the non-example, the height doubled but the width stayed the same. The side ratios do not match:
 
 $$
-\\frac{\\text{new width}}{\\text{old width}} \\ne \\frac{\\text{new height}}{\\text{old height}}
+\frac{\text{new width}}{\text{old width}} \ne \frac{\text{new height}}{\text{old height}}
 $$
 
 That means the figures are not similar.
@@ -228,10 +228,10 @@ That means the figures are not similar.
 
 ### Problem 1: Find the Scale Factor
 
-$AB=5$ and $DE=15$. If $AB$ corresponds to $DE$, what is the scale factor from $\\triangle ABC$ to $\\triangle DEF$?
+$AB=5$ and $DE=15$. If $AB$ corresponds to $DE$, what is the scale factor from $\triangle ABC$ to $\triangle DEF$?
 
 **Hint 1:** Compare new length to original length.  
-**Hint 2:** $15 \\div 5 = 3$.  
+**Hint 2:** $15 \div 5 = 3$.
 **Answer:** The scale factor is $3$.
 
 ### Problem 2: Check Proportional Sides
@@ -255,7 +255,7 @@ One rectangle is $3$ by $5$. Another rectangle is $6$ by $8$. Are the rectangles
 If $A$ matches $L$, $B$ matches $M$, and $C$ matches $N$, write the similarity statement.
 
 **Hint:** Put matching vertices in the same positions.  
-**Answer:** $\\triangle ABC \\sim \\triangle LMN$.
+**Answer:** $\triangle ABC \sim \triangle LMN$.
 
 ---
 

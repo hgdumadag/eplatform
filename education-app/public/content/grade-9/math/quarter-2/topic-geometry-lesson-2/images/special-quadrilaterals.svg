@@ -21,7 +21,7 @@
     <polygon points="85,290 190,290 165,355 45,355" fill="#ecfeff"/>
     <text x="83" y="390" stroke="none">Trapezoid</text>
     <text x="43" y="415" font-size="14" stroke="none">at least 1 pair parallel</text>
-    <polygon points="365,270 455,335 365,390 305,335" fill="#eef2ff"/>
+    <polygon points="375,270 450,335 375,390 300,335" fill="#eef2ff"/>
     <text x="351" y="415" stroke="none">Kite</text>
     <polygon points="610,270 710,300 690,380 590,350" fill="#ffffff"/>
     <text x="604" y="415" stroke="none">Quadrilateral</text>

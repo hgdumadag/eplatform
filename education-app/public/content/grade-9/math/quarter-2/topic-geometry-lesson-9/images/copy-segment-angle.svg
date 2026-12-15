@@ -9,7 +9,7 @@
   </g>
   <circle cx="70" cy="120" r="5" fill="#0f172a"/><circle cx="210" cy="120" r="5" fill="#0f172a"/>
   <circle cx="70" cy="245" r="5" fill="#0f172a"/><circle cx="210" cy="245" r="5" fill="#2563eb"/>
-  <path d="M70 120 A140 140 0 0 1 210 245" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M205 207 A140 140 0 0 1 205 283" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 5"/>
   <text x="60" y="100" font-family="Arial, sans-serif" font-size="16">A</text><text x="214" y="100" font-family="Arial, sans-serif" font-size="16">B</text>
   <text x="58" y="270" font-family="Arial, sans-serif" font-size="16">P</text><text x="214" y="270" font-family="Arial, sans-serif" font-size="16">Q</text>
   <text x="72" y="302" fill="#1d4ed8" font-family="Arial, sans-serif" font-size="16">same compass width: AB = PQ</text>

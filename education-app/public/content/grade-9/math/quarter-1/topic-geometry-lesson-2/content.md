@@ -125,7 +125,7 @@ When reading a protractor:
 3. Choose the scale that starts at that $0^\circ$.
 4. Read where the other ray crosses the scale.
 
-![Protractor reading showing a 50 degree angle](images/protractor-reading.svg)
+![Protractor with 50 degrees measured from the right-hand zero and 130 degrees from the left-hand zero](images/protractor-reading.svg)
 
 > [!TIP] Scale Check
 >

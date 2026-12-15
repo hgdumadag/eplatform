@@ -91,8 +91,8 @@ To copy $\angle A$:
 1. Draw a new ray with endpoint $P$.
 2. Draw an arc centered at $A$ that crosses both sides of the angle.
 3. With the same radius, draw an arc centered at $P$.
-4. Copy the distance between the two original arc intersections.
-5. Mark the matching point on the new arc and draw the second side of the angle.
+4. Mark where the new arc crosses the new ray. Set the compass width to the distance between the two original intersections.
+5. Center the compass on the marked point and draw an arc to meet the new arc on the chosen side of the ray. Draw the second ray from $P$ through that intersection.
 
 The reason this works is that the same compass widths create congruent segments, which create matching triangles around the angle.
 
@@ -105,7 +105,7 @@ For an SSS triangle with sides $AB$, $AC$, and $BC$:
 1. Draw the base $\overline{AB}$.
 2. Set the compass to length $AC$ and draw an arc from $A$.
 3. Set the compass to length $BC$ and draw an arc from $B$.
-4. The arc intersection is point $C$.
+4. Choose an arc intersection on the desired side of the base and label it $C$. Strict triangle inequalities give two mirror-image choices; a tangent or disjoint pair of arcs cannot make a nondegenerate triangle.
 5. Connect $A$ to $C$ and $B$ to $C$.
 
 Because all three side lengths match the given lengths, the constructed triangle is congruent to the intended triangle by **SSS Congruence**.
@@ -127,7 +127,9 @@ Triangle centers come from repeated construction of secondary parts:
 | Centroid | Medians | Balancing point of the triangle |
 | Orthocenter | Altitudes | Intersection of perpendiculars from vertices |
 
-You usually only need two of the same type of secondary part to locate a center. The third should pass through the same point if the construction is accurate.
+To bisect an angle, use one arc from its vertex to mark both rays, then draw equal-radius arcs from those two marks so they intersect inside the angle. Join this intersection to the vertex. To construct an altitude, draw the perpendicular from a vertex to the line containing the opposite side; extend the side if necessary.
+
+Two of the same type of secondary part locate each center. The third should pass through the same point if the construction is accurate.
 
 ### 4. Justifying Constructions with Congruence
 

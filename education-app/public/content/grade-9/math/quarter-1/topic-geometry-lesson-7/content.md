@@ -144,7 +144,7 @@ Examples:
 
 | Angle pair | Location clue | Side clue | Example |
 | --- | --- | --- | --- |
-| Corresponding | one interior or exterior at each intersection | matching position | $\angle 1$ and $\angle 5$ |
+| Corresponding | one interior angle and one exterior angle, at different intersections | matching position | $\angle 1$ and $\angle 5$ |
 | Alternate interior | both interior | opposite sides | $\angle 3$ and $\angle 6$ |
 | Alternate exterior | both exterior | opposite sides | $\angle 1$ and $\angle 8$ |
 | Same-side interior | both interior | same side | $\angle 3$ and $\angle 5$ |
@@ -260,7 +260,7 @@ Use the standard numbered diagram from the Visual Introduction.
 
 > [!WARNING] Mistake 2: Treating corresponding as "same side"
 >
-> Corresponding angles are in matching positions at the two intersections. Some corresponding pairs are on the same side of the transversal, but the key idea is matching position.
+> Corresponding angles are in matching positions at the two intersections. Corresponding angles lie on the same side of the transversal, in matching positions.
 
 > [!WARNING] Mistake 3: Forgetting to identify the interior region
 >

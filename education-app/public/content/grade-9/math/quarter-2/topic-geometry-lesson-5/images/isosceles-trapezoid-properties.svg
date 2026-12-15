@@ -2,7 +2,7 @@
   <title id="title">Isosceles trapezoid properties</title>
   <desc id="desc">An isosceles trapezoid with congruent legs, congruent base angles, and congruent diagonals marked to show relationships used in measure problems.</desc>
   <rect width="720" height="360" fill="#fffdf8"/>
-  <text x="32" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#28364c">Isosceles trapezoid: one condition, three useful facts</text>
+  <text x="32" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#28364c">Isosceles trapezoid: exactly one parallel pair</text>
   <g transform="translate(70 82)">
     <polygon points="85,198 455,198 355,44 185,44" fill="#fff0d8" stroke="#8a5a00" stroke-width="4"/>
     <line x1="185" y1="44" x2="85" y2="198" stroke="#b33b35" stroke-width="6"/>

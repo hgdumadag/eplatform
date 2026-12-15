@@ -84,14 +84,10 @@ Use the diagram markings in this order:
 
 ## Worked Example 1: Similarity Plus 45-45-90
 
-![Worked 45-45-90 similarity example](images/similarity-45-45-90.svg)
-
-In the diagram, the small right triangle is similar to the larger right triangle. The small triangle has a leg of $4$ that corresponds to a leg of $12$ in the larger triangle. The larger triangle is a 45-45-90 triangle. Find its hypotenuse.
+Two 45-45-90 triangles are similar. The small triangle has a leg of $4$ units. The larger triangle has three times the perimeter of the small triangle. Find the larger hypotenuse.
 
 **Step 1: Find the scale factor.**  
-The corresponding legs are $4$ and $12$.
-
-$$\text{scale factor}=\frac{12}{4}=3$$
+Perimeters scale by the same factor as side lengths. The scale factor is 3, so the corresponding large leg is $4(3)=12$.
 
 **Step 2: Use the special triangle ratio.**  
 A 45-45-90 triangle has equal legs, so the other large leg is also $12$.
@@ -101,6 +97,8 @@ A 45-45-90 triangle has equal legs, so the other large leg is also $12$.
 $$h=12\sqrt{2}$$
 
 **Complete answer:** The hypotenuse is $12\sqrt{2}$ units because the large triangle is a 45-45-90 triangle with leg length $12$.
+
+![Worked 45-45-90 similarity example](images/similarity-45-45-90.svg)
 
 > [!TIP] Bridge Side
 >
@@ -137,11 +135,9 @@ $$\text{long leg}=12.5\sqrt{3}$$
 
 A chain helps when the problem has more than two moves.
 
-![Ratio and proportion chain from similar triangles to special triangle ratio](images/proportion-chain.svg)
+Example chain: In similar triangles, a side of length 4 corresponds to one of length 12. A different leg of length 3 in the small triangle corresponds to an unknown leg $x$ in the large triangle.
 
-Example chain:
-
-$$\frac{\text{small leg}}{\text{large leg}}=\frac{3}{9}$$
+$$\frac{4}{12}=\frac{3}{x}\quad\Rightarrow\quad x=9$$
 
 So the large leg is $9$. If that large leg is the short leg of a 30-60-90 triangle, then:
 

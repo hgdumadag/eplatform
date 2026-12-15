@@ -30,6 +30,8 @@ Answer these before starting.
 3. Which angle measures stay the same when polygons are similar?
 4. In a 45-45-90 triangle, how are the two legs related?
 
+**Quick Recall answers:** Each corresponding length; it becomes one-fourth as long; corresponding angles stay equal; the two legs have equal lengths.
+
 > [!TARGET] Target Skill
 >
 > Use the same scale factor for every corresponding length, then explain how your model measurements prove the drawing or model is similar to the actual object.
@@ -142,7 +144,7 @@ If a model ramp has short leg 2 cm, then:
 
 > [!TIP] Project Choice
 >
-> Use at least one special triangle part when the shape needs a precise slanted measurement. Label the triangle type and the side relationship you used.
+> Include one special-triangle part in this task, such as a roof brace or ramp. Label the triangle type and the side relationship you used.
 
 ## 5. Record Measurements in a Table
 
@@ -170,7 +172,7 @@ A strong explanation includes:
 1. the scale factor
 2. at least three actual-to-model measurement pairs
 3. a statement that corresponding side ratios are equal
-4. one special triangle relationship, if used
+4. one special triangle relationship used in the design
 5. labels and units on the final drawing or model
 
 ### Model Explanation Template
@@ -185,7 +187,7 @@ Before using the practice or assessment, check that you can do each item.
 
 - I can state that quarter scale means scale factor $\frac{1}{4}$.
 - I can multiply actual measurements by $\frac{1}{4}$.
-- I can verify similar polygons using equal side ratios.
+- I can check that the corresponding angles are equal and that the model-to-actual side ratios all equal $1/4$.
 - I can use a 45-45-90 or 30-60-90 relationship for a triangular part.
 - I can organize actual and model measurements in a table.
 - I can explain my scale factor and measurement choices in complete sentences.

@@ -97,7 +97,7 @@ $$AB = 6\text{ cm}$$
 
 ### 2. Copying or Marking a Segment
 
-To copy a segment, transfer its length to a new starting point.
+To copy a segment, align the ruler’s zero with the new starting point and mark the measured length on the new ray. You can also transfer the length with a compass set to the original endpoints.
 
 ![Copying a segment length from AB to a new segment CD](images/copy-segment-reference.svg)
 
@@ -132,6 +132,8 @@ Suppose you need to construct $m\angle PQR = 50^\circ$.
 After constructing, measure your result.
 
 ![Precision check comparing required and actual segment and angle measurements](images/precision-check.svg)
+
+*Diagram is schematic; use the labeled measurements.*
 
 Use this idea:
 

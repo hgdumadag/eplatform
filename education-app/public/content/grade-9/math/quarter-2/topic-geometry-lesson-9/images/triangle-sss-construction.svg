@@ -5,8 +5,8 @@
   <text x="42" y="44" fill="#0f172a" font-family="Arial, sans-serif" font-size="24" font-weight="700">Construct a triangle from three side lengths</text>
   <line x1="150" y1="300" x2="520" y2="300" stroke="#0f172a" stroke-width="4"/>
   <circle cx="150" cy="300" r="6" fill="#0f172a"/><circle cx="520" cy="300" r="6" fill="#0f172a"/>
-  <path d="M150 300 A230 230 0 0 1 359 75" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="7 6"/>
-  <path d="M520 300 A250 250 0 0 0 359 75" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="M150 69.488 A230.512 230.512 0 0 1 330 156" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="M520 61.596 A238.404 238.404 0 0 0 330 156" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 6"/>
   <line x1="150" y1="300" x2="330" y2="156" stroke="#0f172a" stroke-width="4"/>
   <line x1="520" y1="300" x2="330" y2="156" stroke="#0f172a" stroke-width="4"/>
   <circle cx="330" cy="156" r="7" fill="#16a34a"/>

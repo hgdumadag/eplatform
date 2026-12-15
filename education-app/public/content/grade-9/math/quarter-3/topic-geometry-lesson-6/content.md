@@ -19,7 +19,9 @@ Before starting, answer these mentally.
 
 1. If two triangles are similar, what is true about their corresponding side ratios?
 2. What does the proportion $\frac{a}{b}=\frac{c}{d}$ mean?
-3. Why should centimeters and meters not be mixed in the same ratio?
+3. Why should the two heights use the same unit, and the two distances use the same unit?
+
+**Quick Recall answers:** Corresponding side ratios are equal. The two fractions have the same value. Use the same unit for both heights and the same unit for both distances.
 
 > [!TARGET] Target Skill
 >
@@ -74,7 +76,7 @@ A mirror problem also uses similar triangles. The mirror sits on the ground. The
 
 ![Similar triangles from a mirror sightline](images/mirror-sightline.svg)
 
-The two triangles share the same mirror angle, so corresponding ratios can be written as:
+On level ground with a horizontal mirror, the light ray makes equal angles with the mirror on its two sides. The two vertical heights also make right angles with the ground, so the triangles are similar by AA. Use corresponding ratios:
 
 $$
 \frac{\text{eye height}}{\text{distance from person to mirror}}=\frac{\text{object height}}{\text{distance from object to mirror}}
@@ -191,7 +193,7 @@ $$
 
 Step 4: State the answer.
 
-The building is **12 m tall**.
+The building is **12 m tall**. Check: the building casts a shadow $16/2.4=6\tfrac{2}{3}$ times as long as the signpost shadow, so its height should be $6\tfrac{2}{3}$ times 1.8 m, which is 12 m.
 
 ## Final Checklist
 

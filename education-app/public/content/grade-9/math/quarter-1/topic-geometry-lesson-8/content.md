@@ -181,15 +181,17 @@ Parallel lines are cut by a transversal. $m\angle X = 41^\circ$. Angle Y is alte
 
 ## Mini-Quiz
 
-1. Corresponding angles are congruent or supplementary?
-2. Same-side interior angles are congruent or supplementary?
+For Questions 1, 2, and 4, assume two parallel lines cut by a transversal.
+
+1. How are corresponding angle measures related?
+2. What is the sum of same-side interior angles?
 3. If one angle in a linear pair is $137^\circ$, what is the other angle?
 4. If $m\angle 1 = 69^\circ$ and $\angle 2$ is alternate interior to $\angle 1$, what is $m\angle 2$?
 
 **Mini-Quiz Answers**
 
-1. Congruent
-2. Supplementary
+1. They are congruent.
+2. $180^\circ$; they are supplementary.
 3. $43^\circ$
 4. $69^\circ$
 
@@ -246,7 +248,7 @@ A student writes:
 Find the mistake.
 
 **Corrected reasoning:**  
-Same-side interior angles are supplementary, not congruent.
+Same-side interior angles are supplementary. They are congruent only when both are right angles.
 
 $$m\angle 2 = 180^\circ - 74^\circ = 106^\circ$$
 

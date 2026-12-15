@@ -19,13 +19,13 @@
   </g>
   <g transform="translate(430 82)">
     <text x="-8" y="-18" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#24445c">Paper kite: adjacent equal sides</text>
-    <polygon points="120,8 225,116 120,238 48,116" fill="#fff3da" stroke="#8a5a00" stroke-width="4"/>
-    <line x1="120" y1="8" x2="225" y2="116" stroke="#c0362c" stroke-width="5"/>
+    <polygon points="120,8 192,116 120,238 48,116" fill="#fff3da" stroke="#8a5a00" stroke-width="4"/>
+    <line x1="120" y1="8" x2="192" y2="116" stroke="#c0362c" stroke-width="5"/>
     <line x1="120" y1="8" x2="48" y2="116" stroke="#c0362c" stroke-width="5"/>
-    <line x1="225" y1="116" x2="120" y2="238" stroke="#356bb3" stroke-width="5"/>
+    <line x1="192" y1="116" x2="120" y2="238" stroke="#356bb3" stroke-width="5"/>
     <line x1="48" y1="116" x2="120" y2="238" stroke="#356bb3" stroke-width="5"/>
     <line x1="120" y1="8" x2="120" y2="238" stroke="#5d3f8c" stroke-width="3" stroke-dasharray="8 7"/>
-    <line x1="48" y1="116" x2="225" y2="116" stroke="#5d3f8c" stroke-width="3"/>
+    <line x1="48" y1="116" x2="192" y2="116" stroke="#5d3f8c" stroke-width="3"/>
     <path d="M116 112 h8 v8 h-8z" fill="none" stroke="#5d3f8c" stroke-width="2"/>
     <text x="-4" y="82" font-family="Arial, sans-serif" font-size="14" fill="#c0362c">equal pair</text>
     <text x="197" y="82" font-family="Arial, sans-serif" font-size="14" fill="#c0362c">equal pair</text>

@@ -22,9 +22,9 @@
   <g transform="translate(386 82)">
     <rect x="0" y="0" width="300" height="270" rx="8" fill="#fff8ec" stroke="#e6c18a"/>
     <text x="16" y="32" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#895200">Mistake: both diagonals bisect</text>
-    <polygon points="145,58 244,138 145,228 66,138" fill="#fff0d5" stroke="#895200" stroke-width="3"/>
+    <polygon points="145,58 224,138 145,228 66,138" fill="#fff0d5" stroke="#895200" stroke-width="3"/>
     <line x1="145" y1="58" x2="145" y2="228" stroke="#6d3ca1" stroke-width="4"/>
-    <line x1="66" y1="138" x2="244" y2="138" stroke="#6d3ca1" stroke-width="4"/>
+    <line x1="66" y1="138" x2="224" y2="138" stroke="#6d3ca1" stroke-width="4"/>
     <path d="M145 138 h15 v15 h-15z" fill="none" stroke="#6d3ca1" stroke-width="2"/>
     <line x1="102" y1="130" x2="102" y2="146" stroke="#111" stroke-width="3"/>
     <line x1="188" y1="130" x2="188" y2="146" stroke="#111" stroke-width="3"/>

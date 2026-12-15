@@ -303,7 +303,7 @@ Answer in one or two sentences.
 Sample responses:
 
 - Inductive reasoning uses patterns to make a conjecture, while deductive reasoning uses accepted facts to prove a conclusion.
-- A conjecture says something is always true, so one example where it fails is enough to make it false.
+- A universal conjecture says something holds in every case, so one counterexample is enough to refute it.
 - A valid reason is a given, definition, postulate, theorem, or accepted property.
 - Use a theorem when you need a conclusion that is guaranteed, not just estimated from a drawing.
 
