@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q2-topic-food-chains-and-food-webs-practice",
+  "examType": "practice",
+  "title": "Who Eats Whom? Building a Food Web Practice",
+  "description": "Recall key ideas and use explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Which is a producer in the rice-field example?",
+      "explanation": "Rice plants use sunlight to make sugars.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Frog",
+        "Grasshopper",
+        "Rice plant",
+        "Hawk"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What does a typical food-chain arrow show in this lesson?",
+      "explanation": "Start the arrow at the food and point to the eater.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Energy moving from food to eater",
+        "The home address of an organism",
+        "Which animal is larger",
+        "The direction an animal faces"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which link shows a grasshopper eating rice leaves?",
+      "explanation": "Energy in rice leaves goes to the grasshopper when it eats them.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Rice plant → hawk",
+        "Rice plant → grasshopper",
+        "Grasshopper → rice plant",
+        "Field mouse → rice plant"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What is a food web?",
+      "explanation": "A web connects several feeding paths.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A set of connected feeding relationships",
+        "One route with no links to other routes",
+        "A list of animal body parts",
+        "A nest made from leaves"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Which organism is a consumer?",
+      "explanation": "A frog obtains energy by eating other organisms.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Living rice plant in sunlight",
+        "Sunlight",
+        "Water",
+        "Frog"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which example is one complete chain from producer to consumers?",
+      "explanation": "The producer is the food at the start, followed by eaters.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Sunlight → rocks → soil",
+        "Rice plant → grasshopper → frog",
+        "Hawk → rice plant → frog",
+        "Frog → grasshopper → rice plant"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "In a food web, an animal can have more than one food source.",
+      "explanation": "Multiple food sources create more than one route through a web.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A food-chain arrow always points toward the prey, starting at the predator.",
+      "explanation": "In this lesson it points from food or prey to the eater.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q2-topic-biotic-and-abiotic-ecosystem-factors-practice",
+  "examType": "practice",
+  "title": "What Keeps a Pond Alive? Living and Nonliving Factors Practice",
+  "description": "Recall key ideas and use explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Which is a biotic factor in a pond?",
+      "explanation": "Algae are living organisms.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Sunlight",
+        "Water depth",
+        "Living algae",
+        "Water temperature"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Which is an abiotic factor?",
+      "explanation": "Dissolved oxygen is a nonliving condition.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Amount of dissolved oxygen",
+        "A tadpole",
+        "Fungi growing on a log",
+        "A living snail"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Why can muddy water change life below the surface?",
+      "explanation": "Suspended particles can reduce light penetration.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It can reduce how much light reaches plants",
+        "It always turns fish into producers",
+        "It makes all the oxygen disappear immediately",
+        "It changes water into a living organism"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What do fish take in through their gills?",
+      "explanation": "Fish obtain oxygen through gills from water.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Light stored in soil",
+        "Seeds from the surface",
+        "Raw sugar from the pond",
+        "Oxygen dissolved in water"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What happens when floating plants shade an area?",
+      "explanation": "Living cover can change the light available below it.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "They make temperature a living factor",
+        "They can reduce light deeper in the water",
+        "They guarantee all fish immediately leave",
+        "They turn light into an animal"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which labels should distinguish freshwater and a living frog?",
+      "explanation": "A habitat feature is different from an organism living in it.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Both are living producers",
+        "Freshwater is nonliving; frog is living",
+        "Freshwater is a predator; frog is a physical condition",
+        "Both are living"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Sunlight can affect the growth of aquatic plants.",
+      "explanation": "Plants use light energy to make sugars.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "An ecosystem contains only living things.",
+      "explanation": "It includes organisms and their nonliving environment.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

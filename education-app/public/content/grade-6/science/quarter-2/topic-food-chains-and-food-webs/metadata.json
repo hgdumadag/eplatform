@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q2-topic-food-chains-and-food-webs",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 2,
+  "topicName": "Who Eats Whom? Building a Food Web",
+  "description": "Grade 6 Science, Quarter 2, Lesson 5: energy flow in food webs.",
+  "learningObjectives": [
+    "Distinguish a food chain from a food web.",
+    "Use arrows to show where energy goes when organisms eat.",
+    "Use a food web to predict a possible effect without claiming certainty."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 2",
+    "energy flow in food webs"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/rice-field-food-web.svg"
+    ]
+  }
+}

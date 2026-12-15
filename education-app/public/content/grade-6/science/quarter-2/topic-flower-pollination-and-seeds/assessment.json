@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q2-topic-flower-pollination-and-seeds-assessment",
+  "examType": "assessment",
+  "title": "From Flower to Seed: How Pollination Works Assessment",
+  "description": "Apply your science ideas to new examples and the observations provided.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A pollen grain is seen on a stigma, but no tube has formed. Which event is confirmed?",
+      "explanation": "The pollen reached the stigma, but there is no evidence cells joined in an ovule.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Seed germination",
+        "Fertilization without pollination",
+        "Pollination, not fertilization",
+        "Both pollination and fertilization"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A pupil draws the pollen tube growing from a stigma toward an ovule. What happens at the ovule during fertilization?",
+      "explanation": "Fertilization is the joining of cells, not the transfer step.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Pollen first lands on the stigma",
+        "A male reproductive cell joins an egg cell",
+        "A seed coat carries the pollen into the air",
+        "A bee reaches the nectar"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "After opening a familiar fruit, a pupil sees several developed seeds. Which structures did the seeds most directly develop from?",
+      "explanation": "Each seed in this model comes from a developing ovule.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Pollen-producing anthers",
+        "Ovules inside the flower's ovary",
+        "Stigmas on different flowers",
+        "Petals outside the flower"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What order best describes how a tomato flower can produce seeds?",
+      "explanation": "Pollen transfer can lead to fertilization, after which seeds develop.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Pollen reaches stigma → fertilization in ovule → seed develops",
+        "Pollen reaches stigma → seed sprouts → fertilization",
+        "Seed develops → pollen reaches stigma → fertilization",
+        "Fertilization → pollen reaches stigma → seed develops"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A bee touches the petals but never contacts pollen or the stigma. What does the observation show?",
+      "explanation": "A flower visit and successful pollen transfer are not the same observation.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Fertilization occurred before the bee arrived",
+        "The visit proves that a seed formed",
+        "A visit occurred, but pollen transfer was not established",
+        "The plant cannot have any pollen"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Pollen travels from one rice flower to a compatible stigma carried by a breeze. What moved the pollen?",
+      "explanation": "Moving air can transfer lightweight pollen.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The plant's roots",
+        "The ovary",
+        "A sprouting seed",
+        "Wind"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A learner labels the flower's stigma “makes pollen.” Which correction is best?",
+      "explanation": "Anther and stigma have different jobs.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The stigma makes pollen only after the seed sprouts",
+        "The stigma and ovary are names for the same part",
+        "The pollen itself is the seed",
+        "The stigma receives pollen; the anther makes it"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A pollen grain arrives on a flower of a different species, but a pollen tube does not grow. What does this show?",
+      "explanation": "Successful fertilization can require compatible pollen.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Pollen arrival may not lead to fertilization if the pollen is incompatible",
+        "All pollen must fertilize any flower it touches",
+        "Flower petals can take over fertilization",
+        "Lack of a tube means pollen never landed"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A bean root grows from a mature seed after it is planted. Which event is this?",
+      "explanation": "The seed is now beginning to grow into a new plant.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Fertilization of an ovule in a flower",
+        "Germination",
+        "Pollination",
+        "Pollen tube formation"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "A student wants a diagram to show where a seed starts forming. Where should the arrow point?",
+      "explanation": "Seed development starts in the ovule after fertilization in this model.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "To a fertilized ovule inside the ovary",
+        "To pollen still in its anther",
+        "To the stigma before pollen arrives",
+        "To the edge of a petal"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "The transfer of pollen and the joining of reproductive cells are different events.",
+      "explanation": "Those events are pollination and fertilization, respectively.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "A bee must be present for all kinds of flowers to be pollinated.",
+      "explanation": "Other animals, wind, or self-pollination can transfer pollen in different plants.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

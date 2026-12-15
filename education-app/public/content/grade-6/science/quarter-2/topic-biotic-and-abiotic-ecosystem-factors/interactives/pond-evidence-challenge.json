@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q2-topic-biotic-and-abiotic-ecosystem-factors-evidence",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "step-reveal",
+  "title": "Pond Evidence Challenge",
+  "prompt": "Make your own claim before revealing each check.",
+  "props": {
+    "steps": [
+      {
+        "title": "Predict",
+        "content": "After a storm, a marker can be seen only 12 cm down instead of 30 cm. Which condition has changed, and what might happen to plants below the surface?"
+      },
+      {
+        "title": "Separate observation from inference",
+        "content": "We observed that the marker was visible to a shallower depth: water clarity decreased. It is reasonable to predict less light for plants, but the marker is not a direct light reading."
+      },
+      {
+        "title": "Pick a useful check",
+        "content": "Measure light at the same depth before and after, with comparable lighting or a reference reading above the water. This would help test the explanation."
+      },
+      {
+        "title": "Limit your claim",
+        "content": "Do not claim that all plants died or that every fish left. The record does not show those outcomes. Look for plant growth or fish counts separately."
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "**Predict:** After a storm, a marker can be seen only 12 cm down instead of 30 cm. Which condition has changed, and what might happen to plants below the surface?\n\n**Separate observation from inference:** We observed that the marker was visible to a shallower depth: water clarity decreased. It is reasonable to predict less light for plants, but the marker is not a direct light reading.\n\n**Pick a useful check:** Measure light at the same depth before and after, with comparable lighting or a reference reading above the water. This would help test the explanation.\n\n**Limit your claim:** Do not claim that all plants died or that every fish left. The record does not show those outcomes. Look for plant growth or fish counts separately."
+  }
+}

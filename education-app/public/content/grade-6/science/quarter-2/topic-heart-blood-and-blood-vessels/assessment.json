@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q2-topic-heart-blood-and-blood-vessels-assessment",
+  "examType": "assessment",
+  "title": "Follow a Drop of Blood: The Heart, Blood, and Blood Vessels Assessment",
+  "description": "Apply your science ideas to new examples and the observations provided.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A drop has just picked up oxygen in lung capillaries. Where does it go before it reaches the foot?",
+      "explanation": "Blood from the lungs returns to the left side, which pumps it to the body.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Right side of the heart",
+        "Back into a lung airway",
+        "Directly into a foot vein",
+        "Left side of the heart"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A map shows blood flowing from the heart to the lungs. How should that vessel be labeled?",
+      "explanation": "Direction of blood flow identifies the pulmonary artery.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "An artery, because blood is flowing away from the heart",
+        "An airway, because it leads to a lung",
+        "A capillary, because it goes toward a lung",
+        "A vein, because the blood has less oxygen"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "An arrow on a model goes straight from foot capillaries to the lungs. What stop is missing?",
+      "explanation": "Blood returning from the body goes through the right side before reaching the lungs.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Left side of the heart",
+        "Stomach",
+        "Right side of the heart",
+        "Brain"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "At a leg muscle, which change in the blood makes sense as it passes through capillaries?",
+      "explanation": "Capillaries exchange materials; working muscle takes oxygen from blood.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "All blood changes into muscle",
+        "Some oxygen leaves the blood and enters the muscle",
+        "Oxygen moves only from the muscle into the blood",
+        "Carbon dioxide is the only material that can move"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A diagram shows a vessel bringing oxygen-rich blood from a lung into the heart. What would correct the label “artery”?",
+      "explanation": "Oxygen content can vary, but veins always carry blood toward the heart.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Call it a vein because it carries blood toward the heart",
+        "Keep artery because it carries oxygen-rich blood",
+        "Call it an airway because it carries oxygen",
+        "Call it a capillary because it is near a lung"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What role does a red blood cell play on a trip to a hand?",
+      "explanation": "The heart supplies the pumping force; red cells transport oxygen.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It joins air tubes together",
+        "It replaces the vessel wall",
+        "It pushes blood by beating",
+        "It carries oxygen for the hand's cells"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Which ordered trace starts in the left heart and returns there?",
+      "explanation": "The left heart supplies the body; the right heart supplies the lungs.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Left heart → body → right heart → lungs → left heart",
+        "Left heart → right heart → body → lungs → left heart",
+        "Left heart → lungs → body → right heart → left heart",
+        "Left heart → body → lungs → left heart → right heart"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A body diagram shows materials moving between a tiny blood vessel and skin cells. Which feature explains the thin wall?",
+      "explanation": "Capillaries have thin walls where exchange can occur.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It lets the vessel beat like the heart",
+        "It makes exchanging materials easier",
+        "It prevents blood from reaching the skin",
+        "It traps all materials inside the blood"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A teammate says the lungs push the blood to the toes. What is a better description?",
+      "explanation": "Gas exchange and pumping are jobs of different organs.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Veins make blood without needing a pump",
+        "The lungs exchange gases; the heart provides the pumping force",
+        "The toes pull all blood from the lungs",
+        "The lungs send air directly into vessels in the toes"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Which pair correctly describes blood on the return trip from body cells?",
+      "explanation": "Blood delivers materials and picks up wastes while continuing to circulate.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It has just left the left heart without reaching any cells",
+        "It has turned into a new type of tissue",
+        "It has delivered some oxygen and may carry some carbon dioxide away",
+        "It has delivered all of its oxygen and is now empty"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Blood can reach a leg after leaving the left side of the heart.",
+      "explanation": "The left side sends blood out to body tissues, including the leg.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "An artery changes into a vein whenever the amount of oxygen drops.",
+      "explanation": "Artery and vein describe flow direction, not oxygen level.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

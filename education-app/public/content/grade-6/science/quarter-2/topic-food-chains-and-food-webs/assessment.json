@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q2-topic-food-chains-and-food-webs-assessment",
+  "examType": "assessment",
+  "title": "Who Eats Whom? Building a Food Web Assessment",
+  "description": "Apply your science ideas to new examples and the observations provided.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A garden study observes caterpillars eating leaves and a bird eating caterpillars. Which arrows represent both links?",
+      "explanation": "The arrows follow energy from each food to its eater.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Leafy plant → bird → caterpillar",
+        "Leafy plant → caterpillar → bird",
+        "Bird → caterpillar → leafy plant",
+        "Caterpillar → leafy plant → bird"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Two fish species eat the same small shrimp. Where should the arrows start in a food web?",
+      "explanation": "Each feeding link transfers energy from shrimp to a fish.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Both arrows start at the shrimp",
+        "Both arrows start at the fish",
+        "Only the larger fish starts an arrow",
+        "One arrow points from fish to shrimp and the other between fish"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "An egret eats insects and small fish in a wetland. Which statement best uses this evidence?",
+      "explanation": "Two foods create two incoming feeding links to the same consumer.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The fish gets its energy from the egret",
+        "The egret is a producer because it has two foods",
+        "The insects and fish must eat each other",
+        "The egret is a consumer on more than one feeding path"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "In a small pond model, algae → snail and algae → tadpole are the only producer links. If algae declines, what is the most direct prediction?",
+      "explanation": "Both organisms obtain energy from the algae shown, but a decline is not proof of extinction.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Both snail and tadpole have less of the food shown",
+        "Only the tadpole loses sunlight directly",
+        "Every snail and tadpole is already gone",
+        "Both automatically get more food"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A mangrove bird eats crabs or insects. Crabs become temporarily scarce. What can the web support?",
+      "explanation": "More than one link can provide another route for energy.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The bird must stop eating altogether",
+        "The bird becomes a producer",
+        "Insects are an alternative food shown for the bird",
+        "All the insects will disappear the same day"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which part of a diagram should connect two routes if both routes include a frog?",
+      "explanation": "A web connects paths through shared organisms.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Draw two unrelated frogs and remove the connecting links",
+        "Use the same frog node at their meeting point",
+        "Put arrows toward whichever is drawn above",
+        "Replace the frog with sunlight"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A pupil says “the fish arrow points at the heron, so the heron feeds the fish.” What is the right reading?",
+      "explanation": "The arrowhead points at the eater.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Energy from the fish goes to the heron when the heron eats it",
+        "Both organisms must eat each other",
+        "The arrow tells only which side of the pond the heron lives on",
+        "Energy from the heron goes to the fish when the fish eats it"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Which finding would justify adding grass seed → field mouse to a new model?",
+      "explanation": "A food-web link needs evidence of a feeding relationship.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Mice walked outside a patch of grass once",
+        "Field mice were observed eating the grass seeds",
+        "Mice and grass seeds looked the same color",
+        "Grass seeds spread even where mice were absent"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A web shows a hawk connected to two separate prey. What does it NOT show by itself?",
+      "explanation": "A simple link shows which organisms are connected, not how much is eaten.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "That food energy may pass from each prey to the hawk",
+        "That two feeding routes are represented",
+        "That the hawk is a consumer",
+        "Exactly how many of each prey the hawk eats each week"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "If one branch is deleted from a web but another still links a producer to a consumer, what remains?",
+      "explanation": "A web can lose a link while another feeding path remains.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "All producers become consumers",
+        "All arrows must reverse direction",
+        "At least one food chain is still represented",
+        "There can be no feeding relationship left"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A producer in a food web uses an outside energy source such as sunlight.",
+      "explanation": "Plants capture energy from sunlight to make sugars.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "All predators shown on a food web must depend on exactly one prey species.",
+      "explanation": "One predator can have multiple food sources.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

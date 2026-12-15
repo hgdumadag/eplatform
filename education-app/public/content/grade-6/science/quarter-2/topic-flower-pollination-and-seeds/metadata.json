@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q2-topic-flower-pollination-and-seeds",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 2,
+  "topicName": "From Flower to Seed: How Pollination Works",
+  "description": "Grade 6 Science, Quarter 2, Lesson 2: plant reproduction.",
+  "learningObjectives": [
+    "Identify parts of a flower that produce and receive pollen.",
+    "Distinguish pollination from fertilization.",
+    "Explain how fertilization can lead to seeds and fruits."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 2",
+    "plant reproduction"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

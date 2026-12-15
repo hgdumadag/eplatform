@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q2-topic-competition-and-predation",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 2,
+  "topicName": "Compete or Hunt? How Organisms Interact",
+  "description": "Grade 6 Science, Quarter 2, Lesson 7: competition and predation.",
+  "learningObjectives": [
+    "Distinguish competition for limited resources from predation.",
+    "Recognize competition within and between species.",
+    "Use observations and simple comparisons to explain an interaction."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 2",
+    "competition and predation"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

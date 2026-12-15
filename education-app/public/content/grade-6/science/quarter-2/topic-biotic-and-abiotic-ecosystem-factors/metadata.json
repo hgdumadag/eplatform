@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q2-topic-biotic-and-abiotic-ecosystem-factors",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 2,
+  "topicName": "What Keeps a Pond Alive? Living and Nonliving Factors",
+  "description": "Grade 6 Science, Quarter 2, Lesson 8: biotic and abiotic factors.",
+  "learningObjectives": [
+    "Distinguish living organisms from nonliving conditions in an ecosystem.",
+    "Explain how lighting, temperature, water, or oxygen affects pond life.",
+    "Interpret observations without confusing a possible explanation with a proven cause."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 2",
+    "biotic and abiotic factors"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q2-topic-plant-propagation-methods-practice",
+  "examType": "practice",
+  "title": "Can You Grow a Plant Without a Seed? Cuttings, Budding, Layering, and Grafting Practice",
+  "description": "Recall key ideas and use explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Which method removes a stem before it grows its own roots?",
+      "explanation": "The severed piece is encouraged to form roots in cutting.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Budding",
+        "Growing from seed",
+        "Cutting",
+        "Layering"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Which method keeps a stem attached to the parent until roots develop?",
+      "explanation": "Layering starts roots on an attached stem.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Layering",
+        "Pollination",
+        "Budding",
+        "Cutting"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "What is the rooted part of a graft called?",
+      "explanation": "The rootstock supplies the rooted base of a graft.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Stigma",
+        "Rootstock",
+        "Seed coat",
+        "Scion"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What part is joined to rootstock in budding?",
+      "explanation": "Budding uses a single bud as the joining piece.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "One seed",
+        "One bud",
+        "A whole flower with its stalk",
+        "One ripe fruit"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Which question gives a measurable result for a rooting test?",
+      "explanation": "Count success using a common deadline and criterion.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Which plant is always best?",
+        "Which group has the nicest label?",
+        "Which pot looks friendliest?",
+        "How many stems show roots by day 21?"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "How many stems per method should this classroom comparison start with?",
+      "explanation": "Repeats within each method help check whether the result is typical.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "At least three comparable stems",
+        "A different number chosen after seeing results",
+        "Only the stems that already have roots",
+        "One stem total"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Cuttings must begin with pollination and fertilization.",
+      "explanation": "Cuttings grow new plants from existing plant parts rather than seeds.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Two compatible plant parts can be joined in grafting without becoming a genetic blend.",
+      "explanation": "The scion and rootstock grow together while staying genetically distinct.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    }
+  ]
+}

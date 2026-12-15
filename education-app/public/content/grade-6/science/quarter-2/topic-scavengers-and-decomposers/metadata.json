@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q2-topic-scavengers-and-decomposers",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 2,
+  "topicName": "Nature’s Cleanup Crew: Scavengers and Decomposers",
+  "description": "Grade 6 Science, Quarter 2, Lesson 6: scavengers and decomposition.",
+  "learningObjectives": [
+    "Distinguish eating dead material from chemically breaking it down.",
+    "Describe how decomposers make nutrients available again.",
+    "Explain why matter cycles but energy flows through an ecosystem."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 2",
+    "scavengers and decomposition"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

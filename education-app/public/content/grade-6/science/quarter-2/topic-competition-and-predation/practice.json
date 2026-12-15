@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q2-topic-competition-and-predation-practice",
+  "examType": "practice",
+  "title": "Compete or Hunt? How Organisms Interact Practice",
+  "description": "Recall key ideas and use explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What is competition in an ecosystem?",
+      "explanation": "Competition arises when using a resource can leave less for another organism.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Organisms using the same scarce resource",
+        "One animal catching and eating another",
+        "A plant making its own sugars",
+        "A leaf changing color"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Which is a clear example of predation?",
+      "explanation": "The frog catches and eats living prey.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Two birds using the same limited nesting spaces",
+        "Two seedlings needing the same sunlight",
+        "A fish drifting next to another fish",
+        "A frog catching and eating a live insect"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "What is the prey in “a lizard catches a moth”?",
+      "explanation": "The prey is the animal caught by the predator.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Light",
+        "Moth",
+        "Lizard",
+        "Branch"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What can plants compete for?",
+      "explanation": "Plants can shade each other and limit available light.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Animal backbones",
+        "Pollen tubes in other species",
+        "Light",
+        "Darkness as their only fuel"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "When can two different species compete?",
+      "explanation": "Competition can occur within or between species.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "When they need the same limited resource",
+        "Only when they have the same name",
+        "Only when both eat each other",
+        "Never"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What is an example of competition within a species?",
+      "explanation": "Members of the same species can need the same scarce resource.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A lizard catches a moth",
+        "Two frogs of the same species use the same small supply of insect prey",
+        "A hawk catches a mouse",
+        "A rice plant is watered"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Competition always requires a visible fight.",
+      "explanation": "Using up food or shading a neighbor can reduce availability without direct contact.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A gecko can be a predator of an insect while also competing with another gecko for food.",
+      "explanation": "Those are different pairs and different interactions.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    }
+  ]
+}

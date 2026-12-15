@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q2-topic-vertebrates-and-invertebrates-assessment",
+  "examType": "assessment",
+  "title": "With or Without a Backbone? Animals Around Us Assessment",
+  "description": "Apply your science ideas to new examples and the observations provided.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Two photos show a flying maya bird and a flying butterfly. Which evidence best separates them in a backbone sort?",
+      "explanation": "Flight is shared; internal structure distinguishes the groups.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Both have wings so both have backbones",
+        "A bird has a vertebral column; a butterfly lacks one",
+        "Only the larger flyer is a vertebrate",
+        "Neither flies with leg muscles so neither is a vertebrate"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A learner says a shrimp is a fish because it swims. What is the better classification?",
+      "explanation": "A shrimp lacks a vertebral column and has the features of a crustacean.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It is a crustacean without a backbone",
+        "It is a reptile because it has a hard surface",
+        "It is a vertebrate because it lives underwater",
+        "It is a bird because its body has segments"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "How can a shell-covered turtle and a shell-covered snail be placed correctly?",
+      "explanation": "External coverings do not reliably show the presence of a backbone.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Both are invertebrates because their coverings are hard",
+        "The turtle has a backbone; the snail does not",
+        "Both are vertebrates because both have shells",
+        "Only the snail is a vertebrate because it leaves a trail"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A class card shows a joint-legged animal without a backbone and with eight walking legs like a common spider. Which group is the best fit?",
+      "explanation": "These clues fit a spider-like arachnid rather than a typical six-legged insect.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Amphibian",
+        "Insect",
+        "Arachnid",
+        "Mammal"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A frog lives near water, and a squid lives in seawater. Which observation would classify them most reliably?",
+      "explanation": "Habitat does not define whether an animal has a backbone.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "How bright each animal's color is",
+        "How close each animal is to the shore",
+        "Whether both can move in water",
+        "Whether each has a vertebral column"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A learner tries to sort carabao, frog, and shrimp into vertebrates. Which member should move to the other group?",
+      "explanation": "Carabao and frog have backbones. A shrimp does not.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Shrimp",
+        "None of the three",
+        "Carabao",
+        "Frog"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A photo shows the outside of a new animal, but you cannot tell if it has a backbone. What is the best next step?",
+      "explanation": "Reliable evidence of internal structure is better than guessing from a photo.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Guess that any soft animal lacks a backbone",
+        "Assume wings mean it is a bird",
+        "Sort it by which schoolmate saw it first",
+        "Look up a reliable anatomical diagram of that species"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A card reads “mollusk, no backbone, can swim and has arms.” Which example best matches?",
+      "explanation": "A squid is a swimming invertebrate mollusk with arms.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Gecko",
+        "Squid",
+        "Frog",
+        "Tilapia"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "Why does an earthworm remain an invertebrate even though it has many body segments?",
+      "explanation": "Body segments alone are not a vertebral column.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Segments are small backbones that are too hard to see",
+        "Only a shell can make it a vertebrate",
+        "The segments are not vertebrae and there is no backbone",
+        "Its habitat contains earth"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Which two animals belong on the vertebrate side even though they look and move very differently?",
+      "explanation": "Geckos and tilapia both have a vertebral column.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "House gecko and tilapia",
+        "Snail and frog",
+        "Shrimp and crab",
+        "Butterfly and spider"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A crab can have a firm exoskeleton and still be an invertebrate.",
+      "explanation": "The skeleton is on the outside; the animal still lacks a backbone.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "Every animal living in water belongs to the fish group.",
+      "explanation": "Water habitats also contain animals such as crabs, squid, and mammals.",
+      "points": 1,
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}
