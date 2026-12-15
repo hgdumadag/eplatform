@@ -1,0 +1,15 @@
+{
+  "id": "grade-6-lever-balance",
+  "version": "1.0",
+  "runtime": "sandbox-local",
+  "widget": "sandbox-host",
+  "title": "Virtual Lever Laboratory",
+  "prompt": "Predict, change a setting and observe the balance.",
+  "props": {
+    "htmlPath": "../miniapps/lever-balance.html",
+    "height": 690
+  },
+  "fallback": {
+    "markdown": "| Load coins | Load distance | Effort coins | Effort distance | Result |\n|---|---|---|---|---|\n|4|5 cm|2|5 cm|Load tips down|\n|4|5 cm|2|10 cm|Balanced|\n|6|4 cm|3|8 cm|Balanced|"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "grade-6-lever-detective",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "match-sort",
+  "title": "Lever Detective",
+  "prompt": "Identify the middle part before selecting the class.",
+  "props": {
+    "options": [
+      "First class",
+      "Second class",
+      "Third class"
+    ],
+    "pairs": [
+      {
+        "left": "Scissors",
+        "right": "First class"
+      },
+      {
+        "left": "Wheelbarrow",
+        "right": "Second class"
+      },
+      {
+        "left": "Tweezers",
+        "right": "Third class"
+      },
+      {
+        "left": "Hinged nutcracker",
+        "right": "Second class"
+      },
+      {
+        "left": "Seesaw",
+        "right": "First class"
+      },
+      {
+        "left": "Forearm lifting a book",
+        "right": "Third class"
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "Classify scissors, a wheelbarrow, tweezers, a hinged nutcracker, a seesaw and a forearm lifting a book. Check the F–L–E table."
+  }
+}

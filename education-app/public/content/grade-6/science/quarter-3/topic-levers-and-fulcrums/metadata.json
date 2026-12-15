@@ -4,13 +4,15 @@
   "subject": "science",
   "quarter": 3,
   "topicName": "Lift More with Less Force: How Levers Work",
-  "description": "Grade 6 Science, Quarter 3, Lesson 2: Lift More with Less Force: How Levers Work.",
+  "description": "Two-session Grade 6 lesson with a ruler experiment, seven labelled diagrams, a virtual balance lab and lever classification practice.",
   "learningObjectives": [
     "Locate the fulcrum, effort, and load in a lever.",
     "Identify the three lever classes by what sits in the middle.",
-    "Use distance from the fulcrum to explain why one setup is easier."
+    "Use distance from the fulcrum to explain why one setup is easier.",
+    "Apply the balance rule to simple whole-number problems.",
+    "Explain the trade-off between force and distance."
   ],
-  "estimatedDuration": 30,
+  "estimatedDuration": 100,
   "difficulty": "beginner",
   "tags": [
     "science",
@@ -19,13 +21,20 @@
     "simple machines"
   ],
   "lastUpdated": "2026-12-15",
-  "version": "1.0",
+  "version": "2.0",
   "resources": {
     "contentFile": "content.md",
     "practiceExam": "practice.json",
     "assessmentExam": "assessment.json",
     "images": [
-      "images/lever-arms.svg"
+      "images/door-test.svg",
+      "images/lever-parts.svg",
+      "images/effort-distance.svg",
+      "images/ruler-experiment.svg",
+      "images/balance-rule.svg",
+      "images/lever-classes.svg",
+      "images/wheelbarrow.svg",
+      "images/forearm.svg"
     ]
   }
 }
