@@ -2,7 +2,7 @@
   "examId": "grade-9-science-q1-topic-current-voltage-resistance-assessment",
   "examType": "assessment",
   "title": "Current, Voltage, and Resistance Assessment",
-  "description": "Check understanding of current, voltage, and resistance.",
+  "description": "Apply voltage, current and resistance to new circuits, graphs and explanations.",
   "passingScore": 70,
   "timeLimit": 30,
   "totalQuestions": 12,
@@ -11,140 +11,170 @@
     {
       "id": "q1",
       "questionId": "q1",
-      "type": "multiple-choice",
-      "question": "A virtual 6 V source is connected across a 3 Ω resistor. What current flows?",
-      "correctAnswer": 2,
-      "explanation": "Ohm’s law gives 6 V ÷ 3 Ω = 2 A.",
+      "question": "With a switch open, the voltmeter across the battery reads 4.5 V, but the series ammeter reads zero. Which explanation fits?",
+      "explanation": "A source voltage is not enough for sustained current; there must also be a complete conducting path.",
       "points": 8,
+      "type": "multiple-choice",
+      "correctAnswer": 2,
       "options": [
-        "3 A",
-        "0.5 A",
-        "2 A",
-        "18 A"
+        "A bulb must consume every charge before it reaches the meter",
+        "A voltmeter always reads the same as an ammeter",
+        "The battery has a voltage difference but the circuit has a gap",
+        "The ammeter reading proves the battery has no voltage"
       ]
     },
     {
       "id": "q2",
       "questionId": "q2",
-      "type": "true-false",
-      "question": "Diagrams can help explain current, voltage, and resistance by showing variables, arrows, or relationships.",
-      "correctAnswer": "true",
-      "explanation": "Physics diagrams connect observations to causes and effects.",
-      "points": 8
+      "question": "A fixed resistor carries 18 mA at 3 V. In the ideal model, what happens when the voltage is increased to 9 V?",
+      "explanation": "The voltage triples at fixed resistance, so current also triples.",
+      "points": 8,
+      "type": "multiple-choice",
+      "correctAnswer": 2,
+      "options": [
+        "It carries 6 mA",
+        "It carries 18 mA",
+        "It carries 54 mA",
+        "It carries 27 mA"
+      ]
     },
     {
       "id": "q3",
       "questionId": "q3",
-      "type": "multiple-choice",
-      "question": "The voltage across a fixed 4 Ω resistor rises from 4 V to 8 V. What happens to current?",
-      "correctAnswer": 0,
-      "explanation": "Current is proportional to voltage when resistance stays fixed.",
+      "question": "For two closed test circuits both supplied with 5 V, one resistor is 250 Ω and the other 500 Ω. Which draws the larger current, and by what factor?",
+      "explanation": "The 250 Ω resistance is half as large; I=V/R gives twice the current.",
       "points": 8,
+      "type": "multiple-choice",
+      "correctAnswer": 0,
       "options": [
-        "It doubles",
-        "It halves",
-        "It stays the same",
-        "It quadruples"
+        "The 250 Ω resistor draws twice as much",
+        "The 500 Ω resistor draws twice as much",
+        "The 250 Ω resistor draws half as much",
+        "Both draw the same current"
       ]
     },
     {
       "id": "q4",
       "questionId": "q4",
-      "type": "fill-in",
-      "question": "The overall force after forces are combined is called the ____ force.",
-      "correctAnswer": "net",
-      "explanation": "Net force means the overall or combined force on an object.",
-      "points": 8
+      "question": "A 300 Ω resistor carries 15 mA. What is the voltage across it?",
+      "explanation": "Convert 15 mA to 0.015 A, then multiply by 300 Ω to get 4.5 V.",
+      "points": 8,
+      "type": "multiple-choice",
+      "correctAnswer": 1,
+      "options": [
+        "45 V",
+        "4.5 V",
+        "0.45 V",
+        "4,500 V"
+      ]
     },
     {
       "id": "q5",
       "questionId": "q5",
-      "type": "short-answer",
-      "question": "In 1–2 sentences, explain one everyday example of current, voltage, and resistance.",
-      "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
-      "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
-      "points": 8
+      "question": "A circuit test shows 7.2 V across a resistor and 24 mA through it. What is the resistance?",
+      "explanation": "24 mA is 0.024 A. Divide 7.2 V by 0.024 A to get 300 Ω.",
+      "points": 8,
+      "type": "multiple-choice",
+      "correctAnswer": 3,
+      "options": [
+        "0.3 Ω",
+        "30 Ω",
+        "600 Ω",
+        "300 Ω"
+      ]
     },
     {
       "id": "q6",
       "questionId": "q6",
-      "type": "multiple-choice",
-      "question": "Two circuits have the same voltage. Their resistors are 2 Ω and 6 Ω. Which draws more current?",
-      "correctAnswer": 3,
-      "explanation": "At fixed voltage a smaller resistance allows more current.",
+      "question": "A graph displays current on the vertical axis and voltage on the horizontal axis. What shape fits an ideal ohmic resistor with fixed resistance?",
+      "explanation": "Current is proportional to voltage at fixed resistance, including zero current at zero voltage.",
       "points": 8,
+      "type": "multiple-choice",
+      "correctAnswer": 0,
       "options": [
-        "Neither draws current",
-        "The 6 Ω circuit",
-        "Both draw the same current",
-        "The 2 Ω circuit"
+        "An upward straight line through the origin",
+        "An upward curve that bends more steeply at each step",
+        "A horizontal line above zero",
+        "A downward curve approaching zero"
       ]
     },
     {
       "id": "q7",
       "questionId": "q7",
-      "type": "true-false",
-      "question": "A complete scientific explanation should include evidence or a reason, not just a one-word answer.",
-      "correctAnswer": "true",
-      "explanation": "Science explanations should justify the answer.",
-      "points": 8
+      "question": "A student increases voltage and resistance to three times their original values in an ideal closed circuit. How does the current change?",
+      "explanation": "The numerator and denominator of I=V/R increase by the same factor.",
+      "points": 8,
+      "type": "multiple-choice",
+      "correctAnswer": 0,
+      "options": [
+        "It stays the same",
+        "It increases ninefold",
+        "It triples",
+        "It becomes one third as large"
+      ]
     },
     {
       "id": "q8",
       "questionId": "q8",
-      "type": "multiple-choice",
-      "question": "Which reading is a measure of energy transferred per unit charge?",
-      "correctAnswer": 1,
-      "explanation": "Voltage is energy transferred per unit charge.",
+      "question": "A battery runs a bulb in a steady one-loop circuit. Where does electrical energy go in the bulb?",
+      "explanation": "Current is a rate of charge flow and can stay constant while the bulb transfers energy.",
       "points": 8,
+      "type": "multiple-choice",
+      "correctAnswer": 1,
       "options": [
-        "9 A",
-        "9 V",
-        "9 Ω",
-        "9 W"
+        "It vanishes when charge stops existing",
+        "Some is transferred into light and heat",
+        "None is transferred because current is the same on both sides",
+        "It is all stored inside passing electrons"
       ]
     },
     {
       "id": "q9",
       "questionId": "q9",
-      "type": "fill-in",
-      "question": "A quantity with size and direction can be represented by an arrow called a ____.",
-      "correctAnswer": "vector",
-      "explanation": "A vector has magnitude and direction and is often shown by an arrow.",
-      "points": 9
+      "question": "A flashlight maker wants to compare the voltage across two different lamps. Where should the voltmeter be represented in the drawing?",
+      "explanation": "Voltage across a lamp is a difference between its two terminals.",
+      "points": 9,
+      "type": "multiple-choice",
+      "correctAnswer": 1,
+      "options": [
+        "Across an isolated piece of wire with no connection to the lamp",
+        "Across the terminals of the lamp under test",
+        "In series with the lamp",
+        "Only on one lamp terminal without a second connection"
+      ]
     },
     {
       "id": "q10",
       "questionId": "q10",
-      "type": "short-answer",
-      "question": "What is one misconception about current, voltage, and resistance that you should avoid?",
-      "correctAnswer": "Voltage is not the same as current. Voltage is the push; current is the flow that results when a circuit path exists.",
-      "explanation": "The misconception alert in the lesson identifies a common incorrect idea.",
-      "points": 9
+      "question": "Why does a bird on one power line usually have very little current through its body?",
+      "explanation": "The voltage difference across the bird, not the voltage of the wire relative to ground, is the key idea here.",
+      "points": 9,
+      "type": "multiple-choice",
+      "correctAnswer": 3,
+      "options": [
+        "Feathers prevent all electric current",
+        "There is always no voltage anywhere along an operating line",
+        "Power lines have no current when a bird lands",
+        "The two contact points have almost the same voltage"
+      ]
     },
     {
       "id": "q11",
       "questionId": "q11",
-      "type": "multiple-choice",
-      "question": "A fixed resistor carries 3 A when 12 V is across it. What is its resistance?",
-      "correctAnswer": 2,
-      "explanation": "Rearrange Ohm’s law: resistance equals voltage divided by current.",
+      "question": "A resistor that stays ohmic and at constant temperature can have double the current when twice the voltage is applied.",
+      "explanation": "At fixed resistance I scales directly with V.",
       "points": 9,
-      "options": [
-        "9 Ω",
-        "0.25 Ω",
-        "4 Ω",
-        "36 Ω"
-      ]
+      "type": "true-false",
+      "correctAnswer": "true"
     },
     {
       "id": "q12",
       "questionId": "q12",
+      "question": "If the current in a steady series loop is 25 mA just before a lamp, it must be smaller just after the lamp.",
+      "explanation": "Energy is transferred at the lamp, but in a steady single loop the current is the same throughout.",
+      "points": 9,
       "type": "true-false",
-      "question": "The topic Current, Voltage, and Resistance belongs to Grade 9 Quarter 1 Physics: Force, Motion, and Energy.",
-      "correctAnswer": "true",
-      "explanation": "The source module places this topic in Grade 9 Science Quarter 1 Physics.",
-      "points": 9
+      "correctAnswer": "false"
     }
   ]
 }
