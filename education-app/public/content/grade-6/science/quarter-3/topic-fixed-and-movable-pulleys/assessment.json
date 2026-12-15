@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q3-topic-fixed-and-movable-pulleys-assessment",
+  "examType": "assessment",
+  "title": "Pull Down to Lift Up: How Pulleys Work Assessment",
+  "description": "Use what you learned to answer new questions and interpret evidence.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A painter must pull down to raise a light bucket. Reducing force is not required. What is the simplest match?",
+      "explanation": "One fixed pulley redirects the pull without adding a moving wheel.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A movable pulley with the free end pulled up",
+        "One fixed pulley",
+        "A short ramp laid flat",
+        "A wedge under the bucket"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A 90 N load hangs from a moving block held up by three strands. The ideal strands share equally. What is the pull?",
+      "explanation": "Divide the load by the three supporting strands.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "30 N",
+        "270 N",
+        "90 N",
+        "45 N"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A two-strand movable setup must lift a crate by 3 m. How much rope must be taken in?",
+      "explanation": "Each of the two supporting strands shortens by 3 m.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "6 m",
+        "1.5 m",
+        "9 m",
+        "3 m"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A pulley block has two supporting strands. You add a wheel above it to route the free end downward. What changes in the ideal model?",
+      "explanation": "A guide wheel does not add a strand that lifts the moving block.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The load's weight doubles",
+        "The force halves again",
+        "The load now rises twice as far per metre pulled",
+        "The pull direction but not the force needed"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A model lift needs 60 N with one fixed wheel. The same load needs 30 N with a new setup. What would explain the change?",
+      "explanation": "Two supporting rope strands can share the load equally in the model.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A wheel grew larger but the rope path did not change",
+        "Two rope strands now lift the moving load",
+        "A second fixed guide was added without changing supports",
+        "The free rope end was painted"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A helper says a fixed pulley holds a 45 N load with 15 N because its wheel has three spokes. What is wrong?",
+      "explanation": "Count the rope strands that lift the load, not the parts of the wheel.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Fixed wheels work only with 15 N loads",
+        "The load's weight changes when the wheel turns",
+        "Spokes do not count as supporting rope strands",
+        "Every spoke is a supporting rope strand"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A rope section runs from one ceiling wheel to another. It never touches or attaches to the moving block. Should you count it?",
+      "explanation": "That strand does not directly pull up on the moving part.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only if the rope is a bright colour",
+        "Yes, because it is above the block",
+        "Yes, all rope sections count",
+        "No, it does not lift the moving block"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "One setup takes 50 N over 1 m. Another takes 25 N over 2 m for the same lift. Which statement fits?",
+      "explanation": "The second setup halves force but doubles the distance pulled.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The second setup removes half the load's weight",
+        "The numbers prove neither setup works",
+        "The first setup uses more force and more distance",
+        "The smaller force requires more pull distance"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A job needs less pull force and a downward pull. Which plan fits best?",
+      "explanation": "The moving block shares the load and the upper guide changes direction.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A two-strand movable block plus a fixed guide above it",
+        "A wedge beneath a loose rope",
+        "One fixed wheel alone",
+        "Two fixed guide wheels with only one rope end on the load"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "An ideal model predicts 25 N. A scale reads 29 N on the real lift. What should you conclude first?",
+      "explanation": "An ideal model ignored real effects. The reading alone does not tell you the cause.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The real load always weighs exactly 29 N",
+        "The scale reading proves there is only one strand",
+        "Friction or moving pulley weight could raise the reading",
+        "The model proves every scale will read 25 N"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Two teams compare pulley setups. Which procedure gives the cleanest force comparison?",
+      "explanation": "A fair test keeps the load, scale, and lifting method steady.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Use different loads and different scales",
+        "Yank one rope and hold the other still",
+        "Raise the same load slowly in both setups and read the same scale",
+        "Compare rope colour without lifting anything"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "A worker can pull only 25 N and needs to lift a 60 N object. Which ideal model meets the force limit?",
+      "explanation": "Three strands need 20 N. Two need 30 N, and one needs 60 N.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A two-strand movable pulley",
+        "A moving block held by three equal strands",
+        "Any of the three setups",
+        "One fixed pulley"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

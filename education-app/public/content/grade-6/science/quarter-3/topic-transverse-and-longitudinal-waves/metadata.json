@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q3-topic-transverse-and-longitudinal-waves",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 3,
+  "topicName": "Side to Side or Back and Forth? Two Ways Waves Move",
+  "description": "Grade 6 Science, Quarter 3, Lesson 7: Side to Side or Back and Forth? Two Ways Waves Move.",
+  "learningObjectives": [
+    "Compare the direction of a wave with the motion of the material.",
+    "Classify rope waves and sound waves from evidence.",
+    "Locate compressed and spread-out parts of a spring model."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 3",
+    "waves and sound"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/compare-wave-directions.svg"
+    ]
+  }
+}

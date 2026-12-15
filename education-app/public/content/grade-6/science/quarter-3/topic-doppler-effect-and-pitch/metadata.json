@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q3-topic-doppler-effect-and-pitch",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 3,
+  "topicName": "Why Does a Passing Siren Change Pitch? The Doppler Effect",
+  "description": "Grade 6 Science, Quarter 3, Lesson 8: Why Does a Passing Siren Change Pitch? The Doppler Effect.",
+  "learningObjectives": [
+    "Distinguish pitch from loudness.",
+    "Predict the pitch a still listener hears as a steady source moves.",
+    "Use a model or measurements to explain the Doppler effect."
+  ],
+  "estimatedDuration": 35,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 3",
+    "waves and sound"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/doppler-wavefront-spacing.svg"
+    ]
+  }
+}

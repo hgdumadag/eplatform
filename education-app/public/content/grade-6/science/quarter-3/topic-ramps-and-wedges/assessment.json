@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q3-topic-ramps-and-wedges-assessment",
+  "examType": "assessment",
+  "title": "Push It Up a Ramp, Split It with a Wedge Assessment",
+  "description": "Use what you learned to answer new questions and interpret evidence.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A school cart needs 50 N up ramp A and 32 N up ramp B. You can push with 40 N. Which choice fits?",
+      "explanation": "32 N is below your limit. 50 N is above it.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Both ramps",
+        "Neither ramp",
+        "Ramp A only",
+        "Ramp B only"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Two benches are equally high. Which ramp should take less force if both have the same surface and carry the same cart?",
+      "explanation": "The longer ramp spreads the same rise over more distance.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A 4 m ramp",
+        "A 2 m ramp",
+        "Both must take the same force",
+        "Length cannot affect the push"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A foam splitter has two sloping faces. What feature explains the sideways movement of the foam?",
+      "explanation": "The wedge changes the direction of the push on the foam.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The edge turns around a central support",
+        "The moving slopes press the foam outward",
+        "The slopes stop the foam moving sideways",
+        "The tool pulls the foam toward its centre"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Ria uses a heavy box on the short board and a light box on the long board. How should she repair her test?",
+      "explanation": "A fair test of length keeps the load the same.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Use the same box on both boards",
+        "Record the easier trip only",
+        "Use a higher shelf for the long board",
+        "Push harder on both boards"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A longer ramp needs 18 N, and a shorter one needs 26 N. Only the shorter one fits the room. Which evidence matters most?",
+      "explanation": "A usable ramp must meet both the force and space limits.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Compare available space and the force limit",
+        "Check only the height of the box",
+        "Use the shorter ramp regardless of the force limit",
+        "Choose 18 N regardless of available space"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which report best shows the expected trade-off for the same crate and rise?",
+      "explanation": "The trade-off exchanges a smaller push for a longer path.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Less force over the same distance in every trial",
+        "A taller shelf with no change in distance",
+        "A greater box mass with a shorter path",
+        "Less force over a longer distance"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "An ideal 4 m ramp needs 15 N. How much force does a 2 m ramp need for the same rise in the same ideal model?",
+      "explanation": "Half the path needs twice the force for the same rise in this model.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "15 N",
+        "30 N",
+        "60 N",
+        "7.5 N"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A board begins at the floor and ends on a step. What makes this example different from a wedge?",
+      "explanation": "The ramp stays still as the load moves along its slope.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The board turns around a pin",
+        "The load never changes height",
+        "The load moves along a board that stays still",
+        "The board pushes material apart as it moves"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "The force on a rough long ramp is higher than on a smooth short one. Which conclusion is justified?",
+      "explanation": "Both length and surface changed, so either could affect the result.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Ramp length no longer has any effect",
+        "The longer ramp always needs more force",
+        "The surface could explain the result",
+        "The result proves friction is absent"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Which measurements best check whether a gentler ramp saves force by increasing the distance pushed?",
+      "explanation": "Measuring force and path length for both ramps checks both sides of the trade-off.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Box colour and shelf width",
+        "Force on one ramp and box width on the other",
+        "Push force and path length for each ramp",
+        "Only the time it takes to walk away"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Three trials with the same ramp give 20 N, 21 N, and 20 N. Which statement best uses all the evidence?",
+      "explanation": "The three readings cluster near 20 N.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The readings vary from 10 to 30 N",
+        "The readings are close to 20 N",
+        "The force is above 22 N",
+        "The force is exactly 21 N every time"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "A student says a 3 m ramp raises a box higher than a 2 m ramp whenever both end on the same platform. What is wrong?",
+      "explanation": "Ramp length and vertical rise are different measurements.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Height is always equal to the path length",
+        "The shorter board cannot slope",
+        "The box cannot move up a longer board",
+        "Both paths end at the same height"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

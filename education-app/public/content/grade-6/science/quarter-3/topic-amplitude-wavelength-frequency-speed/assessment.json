@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q3-topic-amplitude-wavelength-frequency-speed-assessment",
+  "examType": "assessment",
+  "title": "Measure a Wave: Amplitude, Wavelength, Frequency, and Speed Assessment",
+  "description": "Use what you learned to answer new questions and interpret evidence.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A sea wave repeats at a marker every half second. What is its frequency?",
+      "explanation": "A new cycle every half second means two complete cycles each second.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "4 Hz",
+        "0.5 Hz",
+        "1 Hz",
+        "2 Hz"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A rope wave's crest is 3 cm above rest and its trough is 3 cm below. What is its amplitude?",
+      "explanation": "Measure from rest to an extreme, not from top to bottom.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "0 cm",
+        "3 cm",
+        "6 cm",
+        "9 cm"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Three neighbouring crests sit at 2 m, 7 m, and 12 m along a line. What is one wavelength?",
+      "explanation": "The gap from one crest to the next is 7 minus 2 m, or 5 m.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "5 m",
+        "10 m",
+        "7 m",
+        "12 m"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Wave A is 1 m per cycle at 6 Hz. Wave B is 2 m per cycle at 3 Hz. Which comparison is correct?",
+      "explanation": "Multiply each frequency by its wavelength. Both products are six.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Both move at 3 m/s",
+        "Both move at 6 m/s",
+        "A moves twice as fast as B",
+        "B moves twice as fast as A"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "At 12 m/s, the wavelength is 4 m. How many cycles pass a post per second?",
+      "explanation": "Frequency is speed divided by wavelength. Twelve divided by four is three.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "3",
+        "48",
+        "16",
+        "12"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A wave travels at 10 m/s. Its frequency rises from 2 Hz to 5 Hz. What happens to wavelength?",
+      "explanation": "Divide the fixed speed by each frequency to obtain the two wavelengths.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It rises from 2 m to 5 m",
+        "It stays at 10 m",
+        "It drops from 5 m to 2 m",
+        "It rises from 5 m to 10 m"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Two wave pictures have the same crest spacing. One has bigger peaks. What does this show?",
+      "explanation": "Only amplitude differs in these pictures. Spacing does not change.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The taller wave must move faster",
+        "Same wavelength, different amplitude",
+        "Same amplitude, different wavelength",
+        "The taller wave must have higher frequency"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A student counts 12 complete cycles in six seconds. What would you record?",
+      "explanation": "Frequency equals the number of cycles divided by time in seconds.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "2 Hz",
+        "6 Hz",
+        "12 Hz",
+        "72 Hz"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "How can you measure the wave speed without finding frequency?",
+      "explanation": "Speed is the distance the pattern moves per second.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Measure only the length of the rope",
+        "Count troughs without using a clock",
+        "Time one crest moving between two marked places, then divide distance by time",
+        "Measure only the height of a crest"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "A wave in a model moves one crest spacing per cycle. Two crests are 0.5 m apart, and eight cycles pass in one second. What is the speed?",
+      "explanation": "Eight times half a metre per second is 4 m/s.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "16 m/s",
+        "0.5 m/s",
+        "8.5 m/s",
+        "4 m/s"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A chart shows 3 cm from crest to trough. The rest line is exactly halfway. A classmate records 3 cm as amplitude. What correction is needed?",
+      "explanation": "Half the top-to-bottom height is the amplitude in this chart.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Leave it at 3 cm",
+        "Record 6 cm",
+        "Record 0 cm",
+        "Record 1.5 cm"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "If two waves have the same speed, which has the longer wavelength?",
+      "explanation": "At constant speed, a lower frequency pairs with a longer wavelength.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The one with the taller crests",
+        "The one with the lower troughs",
+        "The one with fewer cycles per second",
+        "The one with more cycles per second"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

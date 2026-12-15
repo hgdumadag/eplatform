@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q3-topic-ramps-and-wedges",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 3,
+  "topicName": "Push It Up a Ramp, Split It with a Wedge",
+  "description": "Grade 6 Science, Quarter 3, Lesson 1: Push It Up a Ramp, Split It with a Wedge.",
+  "learningObjectives": [
+    "Describe how a ramp and a wedge change the force you apply.",
+    "Compare what you gain and give up with ramps of different lengths.",
+    "Use data to choose a ramp for a task."
+  ],
+  "estimatedDuration": 35,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 3",
+    "simple machines"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/ramp-and-wedge.svg"
+    ]
+  }
+}

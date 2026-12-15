@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q3-topic-levers-and-fulcrums-practice",
+  "examType": "practice",
+  "title": "Lift More with Less Force: How Levers Work Practice",
+  "description": "Recall key ideas, try guided examples, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What is the name of the point where a lever turns?",
+      "explanation": "The lever turns around the fulcrum.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Load",
+        "Fulcrum",
+        "Groove",
+        "Effort"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What do you call the force you apply to a lever?",
+      "explanation": "Your push or pull is the effort.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Effort",
+        "Fulcrum",
+        "Load",
+        "Wavelength"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which part is in the middle of a first-class lever?",
+      "explanation": "A first-class lever puts the fulcrum between the effort and load.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A second lever",
+        "The load",
+        "The fulcrum",
+        "The effort"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A wheelbarrow pivots at its axle. What is between the axle and your hands?",
+      "explanation": "The load sits between the wheel axle and the place you lift.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The load",
+        "The rope",
+        "The effort",
+        "The fulcrum"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "When you squeeze tweezers, which part lies in the middle?",
+      "explanation": "The squeeze acts between the joined end and the load at the tips.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The load",
+        "The tip",
+        "The joined end",
+        "The effort"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which move increases the turning effect of the same downward push on a level bar?",
+      "explanation": "Pressing farther out makes a longer effort arm.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Press directly on the fulcrum",
+        "Press farther from the fulcrum",
+        "Press closer to the fulcrum",
+        "Remove the fulcrum"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Two counters sit 4 cm from the fulcrum. How far from it should one matching counter sit on the other side to balance?",
+      "explanation": "With half the load, the distance must double to give the same turning effect.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "4 cm",
+        "2 cm",
+        "8 cm",
+        "16 cm"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "What happens to hand travel when a longer effort arm raises the same load by the same amount?",
+      "explanation": "The farther point travels along a longer arc as the bar turns.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It equals the mass of the load",
+        "It always halves",
+        "It becomes zero",
+        "It increases"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

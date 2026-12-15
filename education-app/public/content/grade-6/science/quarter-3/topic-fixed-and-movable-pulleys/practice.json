@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q3-topic-fixed-and-movable-pulleys-practice",
+  "examType": "practice",
+  "title": "Pull Down to Lift Up: How Pulleys Work Practice",
+  "description": "Recall key ideas, try guided examples, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Which part of a pulley guides the rope?",
+      "explanation": "The rope sits in the groove around the wheel.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The label on the weight",
+        "The groove around the wheel",
+        "The free end of the rope",
+        "The floor below it"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What stays in place on a fixed pulley?",
+      "explanation": "The axle stays in place while the wheel turns.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The free end of the rope",
+        "Every point on the wheel",
+        "The wheel's axle",
+        "The flag on the moving rope"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which part rises with the load on a movable pulley?",
+      "explanation": "A movable pulley travels with the load.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Any fixed guide wheel",
+        "The anchored rope end",
+        "The ceiling support",
+        "The wheel attached to the load"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "How many strands support the moving wheel in the lesson model?",
+      "explanation": "One supporting strand pulls up on each side of the moving wheel.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "One",
+        "Four",
+        "Three",
+        "Two"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What force lifts a 40 N load in the ideal two-strand model?",
+      "explanation": "Two supporting strands share the load equally.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "20 N",
+        "10 N",
+        "40 N",
+        "80 N"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "How much rope do you pull to raise the two-strand setup by 1 m?",
+      "explanation": "Each supporting strand shortens by 1 m.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "0.5 m",
+        "2 m",
+        "1 m",
+        "4 m"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "What is the main benefit of a single fixed pulley in the lesson?",
+      "explanation": "A fixed wheel lets a downward pull raise the load.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It changes the direction of the pull",
+        "It changes the load's weight",
+        "It cuts the force in half",
+        "It cuts the pull distance in half"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Why can a real pulley need more effort than the ideal model?",
+      "explanation": "Friction makes the real machine less efficient than the model.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The load has no weight in real life",
+        "Each strand moves twice as fast as the rope",
+        "Friction resists motion",
+        "A turning wheel blocks all force"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

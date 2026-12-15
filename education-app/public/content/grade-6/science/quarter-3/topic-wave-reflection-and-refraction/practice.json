@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q3-topic-wave-reflection-and-refraction-practice",
+  "examType": "practice",
+  "title": "When Waves Meet a Barrier: Bouncing and Bending Practice",
+  "description": "Recall key ideas, try guided examples, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What is it called when part of a wave bounces back?",
+      "explanation": "Reflection sends part of a wave back.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Compression",
+        "Refraction",
+        "Frequency",
+        "Reflection"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What is a clear echo?",
+      "explanation": "An echo is a separate return of reflected sound.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Reflected sound that arrives after the original",
+        "A wave staying still in a rope",
+        "Light that passes through a window",
+        "The first sound from a speaker"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "What does a ripple do when it refracts at an angle?",
+      "explanation": "Refraction here changes the direction of a wave that crosses the boundary.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It bounces back without crossing",
+        "It comes to rest at every boundary",
+        "It crosses a boundary and changes direction as its speed changes",
+        "It turns into a sound source"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Why does an underwater pencil look bent when viewed at an angle?",
+      "explanation": "Light from under water can refract when it enters air.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Sound bounces off the pencil",
+        "The pencil splits in two",
+        "Light changes direction at the surface",
+        "The water always makes it curve"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Which surface usually reflects more of a clap back?",
+      "explanation": "A bare wall usually returns more sound than soft material.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A stack of clean towels",
+        "A thick cushion",
+        "A thick soft curtain",
+        "A hard bare wall"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A ripple passes straight into shallow water. What can change even if it does not bend?",
+      "explanation": "A wave can change speed at a straight-on crossing without turning.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Its speed",
+        "The time you started the test",
+        "The direction of gravity",
+        "Its original source"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "What is one clue that a wave reflected at a wall?",
+      "explanation": "A return path is the key evidence of reflection in this case.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It crossed into a slower region and carried on",
+        "It turned back into the region it came from",
+        "The wall changed colour",
+        "The source doubled its speed"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "What part of an angled ripple reaches shallow water first?",
+      "explanation": "That side slows first, which makes the wave turn.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The side farthest from the boundary",
+        "The side nearer the boundary",
+        "Neither side can reach it",
+        "Every part at the same moment"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

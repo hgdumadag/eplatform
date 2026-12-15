@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q3-topic-levers-and-fulcrums-assessment",
+  "examType": "assessment",
+  "title": "Lift More with Less Force: How Levers Work Assessment",
+  "description": "Use what you learned to answer new questions and interpret evidence.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A lever turns on a block in the centre. You press one end to lift the other. Which class is it?",
+      "explanation": "The fulcrum sits between the effort and the load.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It has no lever class",
+        "Second class",
+        "First class",
+        "Third class"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A nutcracker turns about a hinge. The nut sits between the hinge and your hand. Which class is this?",
+      "explanation": "The load is between the fulcrum and the effort.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It cannot be a lever",
+        "First class",
+        "Third class",
+        "Second class"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Tongs are joined at one end. You squeeze halfway along, and the tips hold a sponge. Which class is this?",
+      "explanation": "The effort is between the joined end and the load at the tips.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Second class",
+        "There is no fulcrum",
+        "Third class",
+        "First class"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A load sits left of a fulcrum. Which setup makes the load easiest to lift, with the hand staying in the same place?",
+      "explanation": "Moving the fulcrum toward the load shortens the load arm and lengthens the effort arm.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Move the fulcrum closer to the hand",
+        "Move the fulcrum closer to the load",
+        "Move the fulcrum and load closer to the hand by the same amount",
+        "Put the fulcrum at the hand"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Three identical washers sit 4 cm left of centre. Where should two matching washers sit to balance them?",
+      "explanation": "Three times four is twelve. Two times six gives the same result.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "8 cm right",
+        "6 cm right",
+        "3 cm right",
+        "4 cm right"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A lever needs a 12 N push at 10 cm. In a simple model, what push at 20 cm gives the same turning effect?",
+      "explanation": "Twice the effort distance needs half the force for the same turning effect.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "24 N",
+        "3 N",
+        "12 N",
+        "6 N"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "For a fair test of effort distance, what should stay the same?",
+      "explanation": "Hold the load side steady while you change the distance on the effort side.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The point where you press the bar",
+        "All three distances and the load",
+        "The load and its distance from the fulcrum",
+        "The force you are trying to measure"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A student pushes 10 N at 6 cm or 10 N at 9 cm. Which observation would support the lever model?",
+      "explanation": "The same effort has more turning effect at the longer distance.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The 9 cm push can hold a larger load at the same load distance",
+        "Neither push has a turning effect",
+        "Both pushes can hold only the same load, no matter where they act",
+        "The 6 cm push can hold a larger load at the same load distance"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A child wants to lift the handles of a loaded wheelbarrow. Which change helps if the same load stays in the tray?",
+      "explanation": "The wheel is the fulcrum. Moving the load closer shortens its arm.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Shift the load closer to the wheel",
+        "Lift at a point closer to the wheel",
+        "Shorten the handles without moving the load",
+        "Shift the load toward the handles"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "A lever needs a small force, but your hand has little room to move. Which trade-off should you check?",
+      "explanation": "Saving force by using a longer effort arm can cost room for movement.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A longer effort arm always lowers the load's mass",
+        "A shorter effort arm always needs less hand travel and less force",
+        "Moving the fulcrum removes every trade-off",
+        "A longer effort arm may need more hand travel"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A ruler tilts left. Its counters match on both sides, but those on the left are farther out. Which change could balance it?",
+      "explanation": "Reducing the left arm reduces the larger turning effect.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Move the left counters inward",
+        "Add more counters to the left",
+        "Move the left counters farther out",
+        "Move the right counters inward"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "Ana labels the object she wants to lift as effort. What should she label it instead?",
+      "explanation": "The object being lifted is the load. Effort is her push or pull.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Point where the hand presses",
+        "Load",
+        "Lever arm",
+        "Fulcrum"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

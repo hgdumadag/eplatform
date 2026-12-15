@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q3-topic-waves-carry-energy-assessment",
+  "examType": "assessment",
+  "title": "Watch the Ripple: How Waves Carry Energy Assessment",
+  "description": "Use what you learned to answer new questions and interpret evidence.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A cork bobs as each ripple passes it. Which observation best tells you the wave pattern moves farther than the cork?",
+      "explanation": "Comparing the crest and cork to fixed places separates their motions.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The bank is made of soil",
+        "Crests reach the bank while the cork stays near a marker",
+        "The cork casts a shadow",
+        "The cork is painted red"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A string bump shakes a paper clip at the far end. You touched only the near end. What reached the clip?",
+      "explanation": "The travelling disturbance passes energy to the clip.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Air pushed along the full length of string",
+        "Energy carried by the disturbance",
+        "The part of string next to your hand",
+        "The same piece of string you touched"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A bell rings in a container. You remove almost all the air, and the sound outside weakens. What does the change support?",
+      "explanation": "Removing air makes it harder for sound from the bell to reach the outside.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The bell cannot vibrate in any gas",
+        "Sound is light that changed pitch",
+        "Sound needs matter to travel",
+        "Air only changes the bell's colour"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A student says the floating leaf must reach the edge with the first ripple. Which evidence challenges the claim?",
+      "explanation": "The comparison shows a travelling pattern without the leaf travelling the same distance.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The tap is at one side of the tray",
+        "The leaf is lighter than the tray",
+        "The tray fits on a desk",
+        "Ripples reach the edge while the leaf stays near its starting mark"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Students watch a travelling stadium wave. What plays the role of the wave pattern?",
+      "explanation": "The pattern travels around while people stay at their seats.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The standing-and-sitting pattern",
+        "The nearest empty seat",
+        "One person walking through the stands",
+        "The roof of the stadium"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A drum sounds across a room. Which explanation fits what the air does?",
+      "explanation": "Each nearby part moves slightly as it passes the disturbance on.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The drum creates new air with each beat",
+        "The same air next to the drum moves into every listener's ear",
+        "Air stays perfectly still while the sound passes",
+        "Air vibrates locally as the disturbance spreads"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "You photograph a rope wave twice. The peak moves from 20 cm to 60 cm, and a mark remains near 40 cm. What distance did the peak move?",
+      "explanation": "The change in the peak position is 60 minus 20 cm.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "60 cm",
+        "0 cm",
+        "40 cm",
+        "20 cm"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A rope touches an empty cup at its far end. Which fair comparison tests if flicking the rope causes the cup to move?",
+      "explanation": "Change the flick alone and watch whether the cup moves.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Watch the same setup with a flick and with no flick",
+        "Replace the cup and the rope between trials",
+        "Move the cup while you flick the rope",
+        "Blow on the cup only in the flick trial"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "Which medium carries the disturbance directly to your ear during normal conversation?",
+      "explanation": "Air carries ordinary speech between the speaker and listener.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Your phone screen lying nearby",
+        "The speaker's hand",
+        "Air between you and the speaker",
+        "Empty space without matter"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Why can a camera on a spacecraft detect sunlight far from Earth?",
+      "explanation": "Light does not need material along its path.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Space is filled with ordinary air like a classroom",
+        "All waves are sound waves",
+        "Light only travels along a rope",
+        "Light can travel without air or water"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A marker rises when a ripple reaches it, then settles. What is the strongest conclusion from that alone?",
+      "explanation": "Motion after the wave arrives is evidence that energy was passed to the marker.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "All the water moved across the tray with the wave",
+        "The wave can transfer energy to the marker",
+        "The marker gained mass",
+        "No part of the water moved"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "Which plan best tracks the difference between wave motion and material motion?",
+      "explanation": "Recording both in the same view lets you compare their paths.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Film one marked point and the moving peak in the same view",
+        "Time the setup before any wave is made",
+        "Film only the far support",
+        "Film only the person who flicks the rope"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}
