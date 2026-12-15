@@ -4,17 +4,16 @@
   "subject": "science",
   "quarter": 1,
   "topicName": "Current, Voltage, and Resistance",
-  "description": "Self-paced Grade 9 Physics lesson on current, voltage, and resistance, aligned to MATATAG Quarter 1 Force, Motion, and Energy.",
+  "description": "A two-part Grade 9 self-study lesson with circuit diagrams, a virtual Ohm’s law lab, and worked problems.",
   "learningObjectives": [
-    "Define current, voltage, and resistance",
-    "Explain voltage as energy transferred per unit charge",
-    "Describe how resistance opposes current",
-    "Apply Ohm’s law to simple circuits"
+    "Explain why an electric current needs a complete conducting path and a voltage difference.",
+    "Predict how voltage and resistance affect current by varying one factor at a time.",
+    "Use Ohm’s law and convert between amperes and milliamperes."
   ],
   "prerequisites": [
-    "Use a power source, load, and complete path."
+    "Read a simple diagram and multiply or divide decimals."
   ],
-  "estimatedDuration": 30,
+  "estimatedDuration": 65,
   "difficulty": "intermediate",
   "tags": [
     "science",
@@ -23,18 +22,15 @@
     "quarter 1",
     "current, voltage, and resistance"
   ],
-  "lastUpdated": "2026-06-15",
-  "version": "1.0",
+  "lastUpdated": "2026-12-15",
+  "version": "2.0",
   "resources": {
     "contentFile": "content.md",
     "practiceExam": "practice.json",
     "assessmentExam": "assessment.json",
     "images": [
-      "images/diagram-1-water-analogy-for-v-i-r.svg",
-      "images/diagram-2-ohm-s-law-triangle.svg",
-      "images/diagram-3-higher-voltage-more-current.svg",
-      "images/diagram-4-higher-resistance-less-current.svg",
-      "images/diagram-5-measuring-current-and-voltage.svg"
+      "images/open-and-closed-circuit.svg",
+      "images/ohms-law-relationships.svg"
     ]
   }
 }

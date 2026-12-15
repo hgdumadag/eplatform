@@ -2,7 +2,7 @@
   "examId": "grade-9-science-q1-topic-current-voltage-resistance-practice",
   "examType": "practice",
   "title": "Current, Voltage, and Resistance Practice",
-  "description": "Check understanding of current, voltage, and resistance.",
+  "description": "Check circuit basics, Ohm’s law and units. Review why each answer works.",
   "passingScore": 70,
   "timeLimit": 20,
   "totalQuestions": 8,
@@ -11,98 +11,110 @@
     {
       "id": "q1",
       "questionId": "q1",
-      "type": "multiple-choice",
-      "question": "What is the unit of electric current?",
-      "correctAnswer": 1,
-      "explanation": "Current is charge per unit time, measured in amperes.",
+      "question": "Which quantity is energy transferred per unit charge between two points?",
+      "explanation": "Voltage describes an energy difference per unit charge, not a rate of flow.",
       "points": 12,
+      "type": "multiple-choice",
+      "correctAnswer": 1,
       "options": [
-        "Volt",
-        "Ampere",
-        "Ohm",
-        "Watt"
+        "Current",
+        "Voltage",
+        "Charge",
+        "Resistance"
       ]
     },
     {
       "id": "q2",
       "questionId": "q2",
-      "type": "true-false",
-      "question": "Diagrams can help explain current, voltage, and resistance by showing variables, arrows, or relationships.",
-      "correctAnswer": "true",
-      "explanation": "Physics diagrams connect observations to causes and effects.",
-      "points": 12
+      "question": "Why is there no sustained current through a bulb when the switch is open?",
+      "explanation": "An open switch breaks the loop even if the battery still has voltage.",
+      "points": 12,
+      "type": "multiple-choice",
+      "correctAnswer": 2,
+      "options": [
+        "The connecting wires dissolve the charge",
+        "The battery has lost all its voltage",
+        "The conducting loop is broken",
+        "The bulb uses up the electrons"
+      ]
     },
     {
       "id": "q3",
       "questionId": "q3",
-      "type": "multiple-choice",
-      "question": "A resistor has 10 V across it and carries 2 A. How large is its resistance?",
-      "correctAnswer": 3,
-      "explanation": "Divide voltage by current: 10 ÷ 2 = 5 Ω.",
+      "question": "What should a student do to measure current through a component in a circuit diagram?",
+      "explanation": "Current through the component must also pass through the ammeter.",
       "points": 12,
+      "type": "multiple-choice",
+      "correctAnswer": 0,
       "options": [
-        "20 Ω",
-        "0.2 Ω",
-        "8 Ω",
-        "5 Ω"
+        "Put an ammeter in series with the component",
+        "Put a voltmeter in series with the component",
+        "Connect a current meter only to one point",
+        "Put an ammeter across the component"
       ]
     },
     {
       "id": "q4",
       "questionId": "q4",
-      "type": "fill-in",
-      "question": "The overall force after forces are combined is called the ____ force.",
-      "correctAnswer": "net",
-      "explanation": "Net force means the overall or combined force on an object.",
-      "points": 12
+      "question": "What is 35 mA expressed in amperes?",
+      "explanation": "Divide milliamperes by 1,000 to convert to amperes.",
+      "points": 12,
+      "type": "multiple-choice",
+      "correctAnswer": 0,
+      "options": [
+        "0.035 A",
+        "3.5 A",
+        "0.35 A",
+        "35 A"
+      ]
     },
     {
       "id": "q5",
       "questionId": "q5",
-      "type": "short-answer",
-      "question": "In 1–2 sentences, explain one everyday example of current, voltage, and resistance.",
-      "correctAnswer": "Answers should name an example and connect it to the lesson concept.",
-      "explanation": "A good answer names an everyday situation and explains it using the lesson vocabulary.",
-      "points": 13
+      "question": "An ideal 4 V source is across an ohmic 200 Ω resistor. What is the current in mA?",
+      "explanation": "4 divided by 200 is 0.020 A, or 20 mA.",
+      "points": 13,
+      "type": "multiple-choice",
+      "correctAnswer": 1,
+      "options": [
+        "80 mA",
+        "20 mA",
+        "200 mA",
+        "2 mA"
+      ]
     },
     {
       "id": "q6",
       "questionId": "q6",
-      "type": "multiple-choice",
-      "question": "Which equation gives current through a resistor?",
-      "correctAnswer": 2,
-      "explanation": "Ohm’s law V = IR rearranges to I = V/R.",
+      "question": "At the same voltage, an ohmic resistor is replaced with one that has twice the resistance. What happens to current?",
+      "explanation": "Current is voltage divided by resistance, so doubling the denominator halves the current.",
       "points": 13,
+      "type": "multiple-choice",
+      "correctAnswer": 3,
       "options": [
-        "I = R/V",
-        "I = V × R",
-        "I = V/R",
-        "I = V + R"
+        "It doubles",
+        "It stays the same",
+        "It becomes four times as large",
+        "It halves"
       ]
     },
     {
       "id": "q7",
       "questionId": "q7",
+      "question": "In a steady, single-loop circuit, the current just before a bulb equals the current just after it.",
+      "explanation": "The bulb transfers energy; charge does not get used up in the steady loop.",
+      "points": 13,
       "type": "true-false",
-      "question": "A complete scientific explanation should include evidence or a reason, not just a one-word answer.",
-      "correctAnswer": "true",
-      "explanation": "Science explanations should justify the answer.",
-      "points": 13
+      "correctAnswer": "true"
     },
     {
       "id": "q8",
       "questionId": "q8",
-      "type": "multiple-choice",
-      "question": "If two resistors carry the same current, which has greater voltage across it?",
-      "correctAnswer": 0,
-      "explanation": "At equal current, V = IR increases with resistance.",
+      "question": "All components keep the same resistance when voltage is changed.",
+      "explanation": "Ohmic resistors can do that under fixed conditions, but LEDs and hot filaments do not generally follow a single constant-resistance rule.",
       "points": 13,
-      "options": [
-        "The one with higher resistance",
-        "The one with lower resistance",
-        "Both always have zero voltage",
-        "The one with smaller physical size"
-      ]
+      "type": "true-false",
+      "correctAnswer": "false"
     }
   ]
 }

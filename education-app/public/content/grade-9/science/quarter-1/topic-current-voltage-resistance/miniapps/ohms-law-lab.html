@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virtual Ohm’s Law Lab</title>
+<style>
+:root { color-scheme: light; font: 16px/1.45 system-ui,sans-serif; color: #132c42; background: #f3f8fb; }
+* { box-sizing: border-box; }
+body { max-width: 860px; margin: 0 auto; padding: 14px; }
+h1 { font-size: 1.32rem; margin: 0 0 4px; }
+p { margin: .4rem 0; }
+header { display: flex; gap: 10px; align-items: flex-start; justify-content: space-between; }
+button { padding: .5rem .75rem; min-height: 44px; border: 1px solid #21546a; border-radius: 8px; background: #fff; color: #164850; font: inherit; font-weight: 650; cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 3px solid #8a4c04; outline-offset: 3px; }
+.card { margin-top: 10px; border: 1px solid #c7dce8; border-radius: 14px; padding: 12px; background: #fff; }
+.grid { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 12px; }
+.diagram { width: 100%; height: auto; max-height: 210px; display: block; }
+.controls { display: grid; gap: 8px; }
+label { display: block; font-weight: 670; }
+.input-reading { float: right; font-variant-numeric: tabular-nums; }
+input[type=range] { display: block; width: 100%; min-height: 32px; accent-color: #176767; }
+.switch-line { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: center; }
+#switch { color: white; background: #17616a; border-color: #17616a; }
+#amperes { color: #1c4355; }
+.readout { border-left: 4px solid #177573; background: #eaf7f6; }
+.readout strong { font-size: 1.42rem; font-variant-numeric: tabular-nums; }
+.muted { font-size: .875rem; color: #314f60; }
+@media(max-width: 570px) { .grid { grid-template-columns: 1fr; } .diagram { max-height: 180px; } }
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Virtual Ohm’s Law Lab</h1><p class="muted">Predict first. Change one setting. Compare the loop current.</p></div>
+  <button type="button" id="reset">Reset</button>
+</header>
+<div class="card grid">
+  <svg class="diagram" viewBox="0 0 340 180" role="img" aria-labelledby="diagram-title diagram-desc">
+    <title id="diagram-title">Ideal battery, switch, and resistor in a single loop</title>
+    <desc id="diagram-desc">The switch on the upper wire opens or closes the loop. The reading below reports the result.</desc>
+    <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#156b66" d="M0 0L10 5L0 10Z"/></marker></defs>
+    <g fill="none" stroke="#26475f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M47 78V32H133 M193 32H285V65l-11 6 22 8-22 8 22 8-11 6v44H47v-46"/>
+      <path d="M34 78H60M39 99H55"/>
+      <circle cx="136" cy="32" r="3"/><circle cx="190" cy="32" r="3"/>
+      <path id="switch-arm" d="M136 32H190"/>
+    </g>
+    <g id="arrows" fill="none" stroke="#156b66" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M70 32h47"/>
+      <path d="M224 145h-73"/>
+    </g>
+    <g font-family="system-ui,sans-serif" font-size="15" fill="#193d50">
+      <text x="19" y="72">+</text><text x="19" y="113">−</text>
+      <text id="diagram-v" x="65" y="94">3 V</text><text id="diagram-r" x="219" y="92">100 Ω</text>
+      <text x="162" y="69" text-anchor="middle">Switch</text>
+      <text x="162" y="171" text-anchor="middle">Arrows: conventional current</text>
+    </g>
+  </svg>
+  <div class="controls">
+    <div>
+      <label for="voltage">Source voltage <output id="voltage-value" for="voltage" class="input-reading">3.0 V</output></label>
+      <input type="range" id="voltage" min="0" max="6" step="0.5" value="3">
+    </div>
+    <div>
+      <label for="resistance">Resistance <output id="resistance-value" for="resistance" class="input-reading">100 Ω</output></label>
+      <input type="range" id="resistance" min="100" max="500" step="50" value="100">
+    </div>
+    <div class="switch-line"><button id="switch" type="button">Open switch</button><span id="switch-status">Switch closed</span></div>
+  </div>
+</div>
+<div class="card readout" role="status" aria-live="polite" aria-atomic="true">
+  <p>Loop current: <strong id="milliamps">30.0 mA</strong> <span id="amperes">(0.0300 A)</span></p>
+  <p id="calculation">3.0 V ÷ 100 Ω = 0.0300 A</p>
+</div>
+<p class="muted">This model uses an ideal source and resistor. Arrows show direction, not speed or charge density. Keep these experiments virtual.</p>
+<script>
+const get = id => document.getElementById(id);
+const voltage = get('voltage');
+const resistance = get('resistance');
+let isClosed = true;
+
+function updateCircuit() {
+  const v = Number(voltage.value);
+  const r = Number(resistance.value);
+  const amps = isClosed ? v / r : 0;
+  const aLabel = amps.toFixed(4) + ' A';
+  get('voltage-value').textContent = v.toFixed(1) + ' V';
+  get('resistance-value').textContent = r + ' Ω';
+  get('diagram-v').textContent = v + ' V';
+  get('diagram-r').textContent = r + ' Ω';
+  voltage.setAttribute('aria-valuetext', v.toFixed(1) + ' volts');
+  resistance.setAttribute('aria-valuetext', r + ' ohms');
+  get('switch').textContent = isClosed ? 'Open switch' : 'Close switch';
+  get('switch-status').textContent = isClosed ? 'Switch closed' : 'Switch open';
+  get('switch-arm').setAttribute('d', isClosed ? 'M136 32H190' : 'M136 32L181 10');
+  get('arrows').setAttribute('visibility', amps > 0 ? 'visible' : 'hidden');
+  get('milliamps').textContent = (amps * 1000).toFixed(1) + ' mA';
+  get('amperes').textContent = '(' + aLabel + ')';
+  get('calculation').textContent = isClosed
+    ? v.toFixed(1) + ' V ÷ ' + r + ' Ω = ' + aLabel
+    : 'The path is broken. Source voltage is still ' + v.toFixed(1) + ' V.';
+}
+
+voltage.addEventListener('input', updateCircuit);
+resistance.addEventListener('input', updateCircuit);
+get('switch').addEventListener('click', () => { isClosed = !isClosed; updateCircuit(); });
+get('reset').addEventListener('click', () => {
+  voltage.value = '3';
+  resistance.value = '100';
+  isClosed = true;
+  updateCircuit();
+});
+updateCircuit();
+
+if (typeof window !== 'undefined' && window.parent !== window) {
+  const reportHeight = () => window.parent.postMessage({
+    type: 'resize', height: Math.ceil(document.body.getBoundingClientRect().height) + 4
+  }, '*');
+  window.addEventListener('load', () => {
+    window.parent.postMessage({ type: 'ready' }, '*');
+    reportHeight();
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(reportHeight).observe(document.body);
+    }
+  });
+}
+</script>
+</body>
+</html>

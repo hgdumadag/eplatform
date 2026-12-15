@@ -1,0 +1,15 @@
+{
+  "id": "grade-9-ohms-law-lab",
+  "version": "1.0",
+  "runtime": "sandbox-local",
+  "widget": "sandbox-host",
+  "title": "Virtual Ohm’s Law Lab",
+  "prompt": "Make a prediction, then change one setting and compare current.",
+  "props": {
+    "htmlPath": "../miniapps/ohms-law-lab.html",
+    "height": 690
+  },
+  "fallback": {
+    "markdown": "Use the sample data when you can’t run the simulator. Predict the missing trend before checking the numbers. The source is ideal; opening the switch leaves the source voltage unchanged.\n\n| Trial | Source | Resistance | Switch | Loop current |\n|---|---:|---:|---|---:|\n| A | 3 V | 100 Ω | Closed | 30 mA |\n| B | 6 V | 100 Ω | Closed | 60 mA |\n| C | 6 V | 200 Ω | Closed | 30 mA |\n| D | 6 V | 200 Ω | Open | 0 mA |"
+  }
+}
