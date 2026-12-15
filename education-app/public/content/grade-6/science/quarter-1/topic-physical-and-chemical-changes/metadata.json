@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q1-topic-physical-and-chemical-changes",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 1,
+  "topicName": "Melting or Burning? Physical and Chemical Changes",
+  "description": "Grade 6 Science, Quarter 1, Lesson 3: physical and chemical changes.",
+  "learningObjectives": [
+    "Classify changes based on whether a new substance forms.",
+    "Distinguish a useful clue from proof of a chemical change.",
+    "Explain why reversibility alone is not a reliable test."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 1",
+    "physical and chemical changes"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

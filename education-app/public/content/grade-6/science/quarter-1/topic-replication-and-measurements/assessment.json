@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q1-topic-replication-and-measurements-assessment",
+  "examType": "assessment",
+  "title": "Try It Again: Repeating Trials and Recording Results Assessment",
+  "description": "Apply what you learned to new examples, observations, and decisions.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Tray A has melt times 5, 6, and 7 minutes. Tray B has 8, 8, and 11 minutes. Which statement matches these data?",
+      "points": 1,
+      "explanation": "Divide each total by three. A lower melt time means faster melting.",
+      "type": "multiple-choice",
+      "options": [
+        "A averaged 6 minutes and B averaged 9 minutes; A melted faster in this test",
+        "A averaged 18 minutes and B averaged 27 minutes",
+        "B melted faster because its numbers were higher",
+        "Both averaged 8 minutes"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "One student takes mass readings at 0, 5, and 10 minutes for a single dish. How many independent runs were made?",
+      "points": 1,
+      "explanation": "The readings follow one sample through time and are part of one trial.",
+      "type": "multiple-choice",
+      "options": [
+        "Three independent runs",
+        "Two runs because one reading was a baseline",
+        "None because a mass was measured",
+        "One run with three readings"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Three times for a condition are 9, 11, and 10 minutes. A new result is 10 minutes under the same conditions. What is the four-trial average?",
+      "points": 1,
+      "explanation": "The total is 40 minutes. Dividing by four gives a 10-minute average.",
+      "type": "multiple-choice",
+      "options": [
+        "40 minutes",
+        "10 minutes",
+        "11 minutes",
+        "9 minutes"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A student records 240 seconds in one trial and 4 minutes in another. How should these be compared?",
+      "points": 1,
+      "explanation": "Four minutes is 240 seconds, so both are equal after conversion.",
+      "type": "multiple-choice",
+      "options": [
+        "Convert to the same unit; the times are equal",
+        "Treat 240 as longer just because its written number is bigger",
+        "Remove one reading because the units differ",
+        "Add 240 and 4 and label the total minutes"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A copied table shows '6, 8, 7' with no label or unit. What would make it most interpretable?",
+      "points": 1,
+      "explanation": "The reader needs to know what the values measure and where they came from.",
+      "type": "multiple-choice",
+      "options": [
+        "Name the condition, measured quantity, unit, and trial for each value",
+        "Round every value to the nearest ten",
+        "Change all values to the same number",
+        "Write the expected result in every row"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Trial 3 used a larger ice cube by accident. It took much longer. What is the most transparent way to handle it?",
+      "points": 1,
+      "explanation": "Reporting the mistake and running a comparable trial preserves both accuracy and transparency.",
+      "type": "multiple-choice",
+      "options": [
+        "Erase the result so nobody questions the comparison",
+        "Keep and flag the original record, then repeat with the planned cube size",
+        "Replace the number with the time from trial 2",
+        "Keep it without noting the larger cube"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Group A recorded 7, 7, and 16 minutes and saw no mistake. Group B recorded 9, 10, and 11 minutes. Both average 10. Which claim is supported?",
+      "points": 1,
+      "explanation": "The mean is equal, but A spans a wider range. Do not hide variation in an average.",
+      "type": "multiple-choice",
+      "options": [
+        "A's three times were equal because its average equals B's",
+        "The groups have the same average; A's readings vary more",
+        "The groups have identical data",
+        "B varied more because its first value is greater than A's first"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "One group tested a single metal sample and three plastic samples. What is the best improvement before drawing a conclusion?",
+      "points": 1,
+      "explanation": "More comparable runs in each condition show whether observed differences repeat.",
+      "type": "multiple-choice",
+      "options": [
+        "Treat the single metal result as three identical measurements",
+        "Use warmer plastic next time to speed up the trials",
+        "Run at least two more independent metal trials with the same rules",
+        "Throw out two plastic runs and keep just the most convenient one"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "What is the strongest conclusion if three trials all show that a wider patch lost more water under the same classroom conditions?",
+      "points": 1,
+      "explanation": "The data support a limited claim about these conditions.",
+      "type": "multiple-choice",
+      "options": [
+        "A wide patch will always dry in exactly the same time outdoors",
+        "All water disappears without changing state",
+        "A fourth trial cannot add information",
+        "The wider patch lost more water in these trials"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "At the planned stop time a scale reads 32 g, but the prediction was 30 g. What should go in the table?",
+      "points": 1,
+      "explanation": "Record the observation. Compare it with the prediction in the interpretation.",
+      "type": "multiple-choice",
+      "options": [
+        "Nothing because the prediction failed",
+        "31 g as a compromise",
+        "32 g as observed",
+        "30 g because it was expected"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Resetting the apparatus and repeating the complete procedure can help check whether a pattern is reliable.",
+      "points": 1,
+      "explanation": "Independent repeats let you judge whether one result was unusual.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "If two sets of readings have the same average, their individual measurements must be identical.",
+      "points": 1,
+      "explanation": "Different sets can have the same average while varying in different ways.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

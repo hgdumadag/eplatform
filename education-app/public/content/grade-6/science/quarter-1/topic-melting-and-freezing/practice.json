@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q1-topic-melting-and-freezing-practice",
+  "examType": "practice",
+  "title": "Where Did the Ice Go? Melting and Freezing Practice",
+  "description": "Recall the key ideas and use the explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What state is a piece of ice?",
+      "points": 1,
+      "explanation": "An ice cube keeps its own shape when moved.",
+      "type": "multiple-choice",
+      "options": [
+        "Liquid",
+        "Solution",
+        "Gas",
+        "Solid"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Water poured into a wide bowl changes which property because it flows?",
+      "points": 1,
+      "explanation": "Liquids take the shape of the part of a container they occupy.",
+      "type": "multiple-choice",
+      "options": [
+        "Its shape",
+        "Its mass, even if none spills",
+        "Its identity",
+        "Its freezing point"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "What is the name for solid ice becoming liquid water?",
+      "points": 1,
+      "explanation": "Melting is the solid-to-liquid change.",
+      "type": "multiple-choice",
+      "options": [
+        "Mixing",
+        "Melting",
+        "Condensation",
+        "Freezing"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "In a freezer, what happens to heat as the water freezes?",
+      "points": 1,
+      "explanation": "The colder surroundings receive heat from the water.",
+      "type": "multiple-choice",
+      "options": [
+        "Heat leaves the water",
+        "Heat stops moving immediately",
+        "Heat moves only into the ice tray",
+        "Heat enters the water"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What can be present together when ice is melting?",
+      "points": 1,
+      "explanation": "Some of the solid can melt while the rest remains ice.",
+      "type": "multiple-choice",
+      "options": [
+        "Only water vapor",
+        "Ice and a new kind of solid",
+        "Ice and liquid water",
+        "Only liquid water"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "At about what temperature does pure water freeze under ordinary conditions?",
+      "points": 1,
+      "explanation": "Pure water freezes at about 0 °C under ordinary pressure.",
+      "type": "multiple-choice",
+      "options": [
+        "50 °C",
+        "0 °C",
+        "25 °C",
+        "10 °C"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Ice becomes a new substance when it melts.",
+      "points": 1,
+      "explanation": "Ice and the meltwater are both water.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Making ice cubes changes liquid water into a solid.",
+      "points": 1,
+      "explanation": "Freezing changes liquid water to solid water.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    }
+  ]
+}

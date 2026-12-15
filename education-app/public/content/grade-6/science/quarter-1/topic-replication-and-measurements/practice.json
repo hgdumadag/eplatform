@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q1-topic-replication-and-measurements-practice",
+  "examType": "practice",
+  "title": "Try It Again: Repeating Trials and Recording Results Practice",
+  "description": "Recall the key ideas and use the explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What is one trial?",
+      "points": 1,
+      "explanation": "A trial begins and ends according to the agreed procedure.",
+      "type": "multiple-choice",
+      "options": [
+        "One glance at a still-running clock",
+        "One complete run of a test",
+        "One word in a prediction",
+        "One unit on a scale"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "How many independent trials per condition do we plan for this lesson?",
+      "points": 1,
+      "explanation": "Three or more comparable runs let you see whether the result repeats.",
+      "type": "multiple-choice",
+      "options": [
+        "At least three",
+        "One only for the fastest condition",
+        "None if the prediction seems clear",
+        "Exactly one"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which table heading gives a unit for a time measurement?",
+      "points": 1,
+      "explanation": "Minutes measure elapsed time.",
+      "type": "multiple-choice",
+      "options": [
+        "Time (centimeters)",
+        "Time (minutes)",
+        "Time (milliliters)",
+        "Time (grams)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What is the average of 4, 6, and 8 minutes?",
+      "points": 1,
+      "explanation": "Add to get 18, then divide by 3.",
+      "type": "multiple-choice",
+      "options": [
+        "18 minutes",
+        "8 minutes",
+        "4 minutes",
+        "6 minutes"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What should you do if a spill occurs partway through one trial?",
+      "points": 1,
+      "explanation": "Documenting the disturbance lets readers see why the trial may not be comparable.",
+      "type": "multiple-choice",
+      "options": [
+        "Record the spill, flag the affected reading, and rerun as needed",
+        "Replace the result with the expected value",
+        "Erase all notes about the spill",
+        "Use the first result three times"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which is an independent repeat of the ice test?",
+      "points": 1,
+      "explanation": "An independent trial restarts the planned test with fresh materials.",
+      "type": "multiple-choice",
+      "options": [
+        "Look at the same cube for the third time in one run",
+        "Stop a timer twice during the same run",
+        "Start again with a fresh equal cube under the same rules",
+        "Copy trial 1 into trial 2"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Writing units with readings makes the data easier to interpret.",
+      "points": 1,
+      "explanation": "A number alone does not tell a reader what was measured.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "One unusual result should always be erased before calculating an average.",
+      "points": 1,
+      "explanation": "Keep the original result and document any known problem; repeat if needed.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q1-topic-physical-and-chemical-changes-practice",
+  "examType": "practice",
+  "title": "Melting or Burning? Physical and Chemical Changes Practice",
+  "description": "Recall the key ideas and use the explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What distinguishes a chemical change from a physical change?",
+      "points": 1,
+      "explanation": "A chemical change makes one or more new substances.",
+      "type": "multiple-choice",
+      "options": [
+        "New substances form",
+        "The result must be larger",
+        "The process must be quick",
+        "The object must change shape"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Tearing a leaf into two pieces without otherwise changing it is what kind of change?",
+      "points": 1,
+      "explanation": "Tearing changes size and shape without making a new substance.",
+      "type": "multiple-choice",
+      "options": [
+        "Freezing",
+        "No change in size",
+        "Chemical",
+        "Physical"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which situation is a chemical change?",
+      "points": 1,
+      "explanation": "Rust is a new material formed when iron reacts with oxygen and water.",
+      "type": "multiple-choice",
+      "options": [
+        "Salt dissolving in water",
+        "Wax softening in warmth",
+        "An iron gate developing rust",
+        "Water freezing in a tray"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Which statement explains why bubbles alone are not proof of a chemical change?",
+      "points": 1,
+      "explanation": "In boiling, water changes state without forming a new substance.",
+      "type": "multiple-choice",
+      "options": [
+        "Only chemical changes can make a gas move",
+        "Boiling water also forms bubbles of water vapor",
+        "All bubbles contain newly formed substances",
+        "Air never gets into a liquid"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What stays the same when a piece of clay is rolled flat?",
+      "points": 1,
+      "explanation": "A physical change can alter shape without forming new material.",
+      "type": "multiple-choice",
+      "options": [
+        "The substance it is made of",
+        "Its thickness everywhere",
+        "Its shape",
+        "Its outline"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "The label says a sample of vinegar and baking soda released carbon dioxide. Which clue supports a chemical change?",
+      "points": 1,
+      "explanation": "It is the formation of carbon dioxide, not the act of mixing, that identifies the change.",
+      "type": "multiple-choice",
+      "options": [
+        "The mixture was stirred",
+        "A new substance, carbon dioxide, formed",
+        "One ingredient started as a liquid",
+        "The materials are in a cup"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A change must be chemical if it is hard to undo.",
+      "points": 1,
+      "explanation": "Torn paper is hard to restore, but the pieces are still paper.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Ice can melt without a new substance forming.",
+      "points": 1,
+      "explanation": "Ice and meltwater have the same substance, water.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    }
+  ]
+}

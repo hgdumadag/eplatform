@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q1-topic-separating-mixtures-wet-methods-practice",
+  "examType": "practice",
+  "title": "Separating Mixtures: Settling, Pouring Off, Filtering, and Evaporation Practice",
+  "description": "Recall the key ideas and use the explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What is the name for allowing suspended sand grains to sink?",
+      "points": 1,
+      "explanation": "Settling occurs while the undisturbed mixture stands.",
+      "type": "multiple-choice",
+      "options": [
+        "Filtration",
+        "Settling",
+        "Evaporation",
+        "Decantation"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What is decantation in this lesson?",
+      "points": 1,
+      "explanation": "Decantation separates layers by careful pouring.",
+      "type": "multiple-choice",
+      "options": [
+        "Adding more solid to a mixture",
+        "Making water vapor form liquid drops",
+        "Trapping solids with a magnet",
+        "Pouring liquid off while leaving settled material behind"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Why does a coffee filter hold back coarse sand?",
+      "points": 1,
+      "explanation": "The sand and filter openings differ in size.",
+      "type": "multiple-choice",
+      "options": [
+        "The grains dissolve on the filter",
+        "Water cannot pass through paper",
+        "The grains are too large for the filter openings",
+        "Sand is always magnetic"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What passes through a coffee filter when you pour clear saltwater through it?",
+      "points": 1,
+      "explanation": "Dissolved salt travels with the liquid through an ordinary paper filter.",
+      "type": "multiple-choice",
+      "options": [
+        "Water and dissolved salt",
+        "Water only",
+        "Neither because the filter seals shut",
+        "Salt only"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Which method leaves salt behind from a salt solution in an open shallow dish?",
+      "points": 1,
+      "explanation": "The water leaves as vapor; the salt remains.",
+      "type": "multiple-choice",
+      "options": [
+        "Winnowing",
+        "Evaporation",
+        "Decantation",
+        "Settling"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Why do you pour slowly when you decant from above sediment?",
+      "points": 1,
+      "explanation": "A gentle pour protects the separation already made by settling.",
+      "type": "multiple-choice",
+      "options": [
+        "To avoid stirring settled grains back into the liquid",
+        "To make the liquid boil",
+        "To produce new grains",
+        "To dissolve the grains first"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Clear liquid from a coffee filter is always safe to drink.",
+      "points": 1,
+      "explanation": "Clear liquid may still have dissolved substances and organisms the filter did not remove.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Settling and pouring off can be two separate steps in one separation plan.",
+      "points": 1,
+      "explanation": "One forms a sediment layer; the other removes liquid above it.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    }
+  ]
+}

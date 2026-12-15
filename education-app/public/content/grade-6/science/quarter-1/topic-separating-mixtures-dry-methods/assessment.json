@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q1-topic-separating-mixtures-dry-methods-assessment",
+  "examType": "assessment",
+  "title": "Separating Mixtures: Picking, Winnowing, Sieving, and Magnets Assessment",
+  "description": "Apply what you learned to new examples, observations, and decisions.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A cook has grain, chaff, and steel clips mixed on a tray. Which sequence can separate them?",
+      "points": 1,
+      "explanation": "The methods use attraction to a magnet and response to moving air.",
+      "type": "multiple-choice",
+      "options": [
+        "Use a sieve with holes bigger than every component and stop",
+        "Use a magnet for the clips, then winnow the chaff from the grain",
+        "Winnow first and assume the clips all blow away with the chaff",
+        "Use a magnet for the chaff, then winnow the clips"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Sample X has 2 mm pieces and 8 mm pieces, roughly round. What sieve opening would most likely work?",
+      "points": 1,
+      "explanation": "The opening must lie between the two sizes.",
+      "type": "multiple-choice",
+      "options": [
+        "1 mm",
+        "4 mm",
+        "9 mm",
+        "12 mm"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A student uses a sieve and both kinds of pieces fall through. What is the most likely problem if the pieces are round and the sieve has no tears?",
+      "points": 1,
+      "explanation": "Pieces smaller than the sieve openings can all pass.",
+      "type": "multiple-choice",
+      "options": [
+        "Its openings are smaller than both kinds",
+        "The heavier pieces changed size",
+        "Its openings are larger than both kinds",
+        "The student should use a stronger magnet first"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Two dry components are the same size, and only one is attracted to a magnet. Which method is favored?",
+      "points": 1,
+      "explanation": "Magnetism gives a known difference the tools can use.",
+      "type": "multiple-choice",
+      "options": [
+        "Winnowing without knowing their response to air",
+        "Magnetic separation",
+        "Scooping a floating layer",
+        "Sieving based on size"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A fan carries light paper scraps across the tray while heavier beads stay behind. Which separation principle is operating?",
+      "points": 1,
+      "explanation": "Moving air changes where each component ends up.",
+      "type": "multiple-choice",
+      "options": [
+        "Handpicking because the scraps are visible",
+        "Sieving because the fan has a guard",
+        "Magnetic separation because the fan has metal parts",
+        "Winnowing because parts respond differently to moving air"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Two beans of similar size fall through the same sieve. One has a visible dark stain. How can a learner reliably remove just that bean from a small handful?",
+      "points": 1,
+      "explanation": "A visible difference helps you handpick a specific bean.",
+      "type": "multiple-choice",
+      "options": [
+        "Use a fan because stains always make beans lighter",
+        "Use a larger sieve",
+        "Use a magnet regardless of what the bean is made of",
+        "Pick the dark bean by sight"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Large, light foam cubes stay above a sieve while smaller, heavy beads go through. What does this show?",
+      "points": 1,
+      "explanation": "Fit through the opening, rather than mass, determines where each goes.",
+      "type": "multiple-choice",
+      "options": [
+        "The sieve separated by size, not weight",
+        "The beads must be magnetic",
+        "The foam must be heavier than the beads",
+        "Winnowing took place inside the sieve"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A mixture contains tall blades of grass floating on a shallow dish of water. You want to keep the water in the dish. What can you do?",
+      "points": 1,
+      "explanation": "Scooping can remove the accessible surface material while leaving most water behind.",
+      "type": "multiple-choice",
+      "options": [
+        "Blow across the dish until the liquid spills",
+        "Bring a magnet to attract the grass",
+        "Lift the floating grass with a shallow scoop",
+        "Pour away all the water"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A magnet picks up only half the metal pieces in a mixture. What should a learner do before concluding it malfunctioned?",
+      "points": 1,
+      "explanation": "Some metal pieces are not attracted to an ordinary magnet.",
+      "type": "multiple-choice",
+      "options": [
+        "Test whether the remaining pieces are attracted to that magnet",
+        "Use the sieve to test magnetic attraction",
+        "Wet the pieces to make all metals magnetic",
+        "Assume the rest are not metal"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Which separation result shows that two steps succeeded without changing substances?",
+      "points": 1,
+      "explanation": "Both components were recovered separately and retained their identity.",
+      "type": "multiple-choice",
+      "options": [
+        "Steel clips and beans each end in a separate pile, still visibly clips and beans",
+        "All the materials end up in one bag",
+        "The tray becomes empty with both materials missing",
+        "The beans change color, but both kinds remain mixed"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Winnowing may fail when the components respond similarly to the same airflow.",
+      "points": 1,
+      "explanation": "The method needs a useful difference in how readily the moving air carries them.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "A sieve sorts two equally sized pieces just because one is heavier.",
+      "points": 1,
+      "explanation": "If both pieces fit in the same way, weight alone does not make them land on opposite sides of a sieve.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

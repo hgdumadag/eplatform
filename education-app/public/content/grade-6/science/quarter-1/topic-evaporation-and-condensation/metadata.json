@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q1-topic-evaporation-and-condensation",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 1,
+  "topicName": "The Disappearing Puddle: Evaporation and Condensation",
+  "description": "Grade 6 Science, Quarter 1, Lesson 2: changes of state.",
+  "learningObjectives": [
+    "Identify evaporation and condensation from observations.",
+    "Explain how heat transfer affects these changes.",
+    "Trace the water in a drying surface and on a chilled glass."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 1",
+    "changes of state"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

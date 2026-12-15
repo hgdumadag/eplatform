@@ -1,0 +1,180 @@
+{
+  "examId": "grade-6-science-q1-topic-physical-and-chemical-changes-assessment",
+  "examType": "assessment",
+  "title": "Melting or Burning? Physical and Chemical Changes Assessment",
+  "description": "Apply what you learned to new examples, observations, and decisions.",
+  "passingScore": 70,
+  "timeLimit": 30,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A craft stick is sawed in half. Months later an unpainted iron hinge nearby shows rust. Which classification is correct?",
+      "points": 1,
+      "explanation": "Sawing changes the shape and size of wood; rusting forms a different material.",
+      "type": "multiple-choice",
+      "options": [
+        "Both are changes of state",
+        "Both are chemical",
+        "Sawing is chemical; rusting is physical",
+        "Sawing is physical; rusting is chemical"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A clear liquid becomes blue after a drop of blue food coloring is added. What can you conclude from the color alone?",
+      "points": 1,
+      "explanation": "Dissolved dye can change appearance without a reaction.",
+      "type": "multiple-choice",
+      "options": [
+        "The color is not enough to show a new substance formed",
+        "The liquid turned into a gas",
+        "A chemical change always occurred",
+        "A chemical change is impossible for any liquid"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A learner sees bubbles in boiling water and in a recorded vinegar-and-baking-soda demo. What explains the difference?",
+      "points": 1,
+      "explanation": "Similar observations can have different causes.",
+      "type": "multiple-choice",
+      "options": [
+        "Boiling produces water vapor; the reaction produces a new gas",
+        "The demo mixture can only produce bubbles by boiling",
+        "Both sets of bubbles prove new substances formed",
+        "Both are water vapor because both look like bubbles"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "An ice cream pop softened, then froze again. Why is the softening not classified as chemical here?",
+      "points": 1,
+      "explanation": "The classification depends on the substances before and after, not just reversibility.",
+      "type": "multiple-choice",
+      "options": [
+        "Getting harder afterward proves every change is physical",
+        "The material changed state with no evidence that a new substance formed",
+        "It happened too slowly to be chemical",
+        "A freezer prevents any matter from changing chemically"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A teacher's observation sheet says a solid dissolved in water, then the original solid was recovered when the water evaporated. Which conclusion is supported?",
+      "points": 1,
+      "explanation": "Recovering the identified original solid is evidence it was still present after dissolving.",
+      "type": "multiple-choice",
+      "options": [
+        "Evaporation always causes chemicals to react",
+        "The original solid no longer exists in any form",
+        "The dissolving was a physical change in this example",
+        "The liquid definitely produced a new solid by reaction"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which additional information best supports classifying a browning metal sample as chemical?",
+      "points": 1,
+      "explanation": "Identifying a different compound is stronger evidence than color or timing alone.",
+      "type": "multiple-choice",
+      "options": [
+        "The coating looks different in bright sunlight",
+        "Tests identify the coating as a new compound made from the metal and oxygen",
+        "The sample weighed something before the test",
+        "The color took five days to appear"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A ceramic plate breaks, then the pieces are arranged in their old outline. Why is the breaking physical even if it cannot be undone easily?",
+      "points": 1,
+      "explanation": "Keeping the same substance matters more than ability to restore the shape.",
+      "type": "multiple-choice",
+      "options": [
+        "Breaking never causes a sound",
+        "The outline looks almost the same again",
+        "The pieces no longer form the original shape",
+        "The fragments are still made of the same ceramic"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Which pair gives an example of a physical change followed by a chemical change?",
+      "points": 1,
+      "explanation": "Melting wax is physical; burning wax vapor produces new substances.",
+      "type": "multiple-choice",
+      "options": [
+        "A sheet of paper folds, then tears",
+        "A rubber band stretches, then relaxes",
+        "Candle wax melts in a video, then some wax vapor burns",
+        "Juice freezes, then melts"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A freshly cut banana turns brown. What would be the best next question if classifying the change?",
+      "points": 1,
+      "explanation": "The chemical-change test is about new substances.",
+      "type": "multiple-choice",
+      "options": [
+        "Is there evidence that different substances formed in the browned part?",
+        "Can we stick the peel back on?",
+        "Is brown darker than yellow?",
+        "Did it happen in the afternoon?"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Which written conclusion uses evidence rather than only naming an observation?",
+      "points": 1,
+      "explanation": "The first conclusion connects the identified new material to the definition.",
+      "type": "multiple-choice",
+      "options": [
+        "The sheet looks different after folding, so it made new substances",
+        "The wet iron formed a rust coating, a new material, so this was a chemical change",
+        "The clay changed shape, so its chemical identity must have changed",
+        "It looks brown, so any change like this must be chemical"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A large change in shape can happen without making a new substance.",
+      "points": 1,
+      "explanation": "For example, flattening a ball of clay changes shape but not the clay's identity.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "All changes that release a visible cloud are chemical changes.",
+      "points": 1,
+      "explanation": "A visible cloud can be liquid droplets after condensation.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "grade-6-science-q1-topic-mixtures-solutions-and-suspensions",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 1,
+  "topicName": "What’s in the Glass? Solutions and Suspensions",
+  "description": "Grade 6 Science, Quarter 1, Lesson 4: mixtures.",
+  "learningObjectives": [
+    "Identify uniform and nonuniform mixtures.",
+    "Use dissolving and settling to distinguish a solution from a suspension.",
+    "Explain why dissolved material is still present."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 1",
+    "mixtures"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json"
+  }
+}

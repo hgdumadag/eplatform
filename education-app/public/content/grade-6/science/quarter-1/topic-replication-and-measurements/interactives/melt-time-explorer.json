@@ -1,0 +1,45 @@
+{
+  "id": "grade-6-science-q1-topic-replication-and-measurements-melt-times",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "table-explorer",
+  "title": "Melt-Time Explorer",
+  "prompt": "Sort each column. Which trial had the shortest time? Does the faster surface change from trial to trial?",
+  "props": {
+    "initialSortKey": "trial",
+    "columns": [
+      {
+        "key": "trial",
+        "label": "Trial"
+      },
+      {
+        "key": "metal",
+        "label": "Metal (min)"
+      },
+      {
+        "key": "plastic",
+        "label": "Plastic (min)"
+      }
+    ],
+    "rows": [
+      {
+        "trial": 1,
+        "metal": 6,
+        "plastic": 9
+      },
+      {
+        "trial": 2,
+        "metal": 7,
+        "plastic": 10
+      },
+      {
+        "trial": 3,
+        "metal": 8,
+        "plastic": 11
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "| Trial | Metal (min) | Plastic (min) |\n| ---: | ---: | ---: |\n| 1 | 6 | 9 |\n| 2 | 7 | 10 |\n| 3 | 8 | 11 |"
+  }
+}

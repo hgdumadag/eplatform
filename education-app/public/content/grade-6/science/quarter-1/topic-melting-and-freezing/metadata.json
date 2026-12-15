@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q1-topic-melting-and-freezing",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 1,
+  "topicName": "Where Did the Ice Go? Melting and Freezing",
+  "description": "Grade 6 Science, Quarter 1, Lesson 1: states of matter.",
+  "learningObjectives": [
+    "Distinguish a solid from a liquid using shape and flow.",
+    "Explain melting and freezing in terms of heat transfer.",
+    "Use observations to show that water stays water when it changes state."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 1",
+    "states of matter"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/water-state-map.svg"
+    ]
+  }
+}

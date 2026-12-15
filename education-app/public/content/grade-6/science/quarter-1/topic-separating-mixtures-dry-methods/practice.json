@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q1-topic-separating-mixtures-dry-methods-practice",
+  "examType": "practice",
+  "title": "Separating Mixtures: Picking, Winnowing, Sieving, and Magnets Practice",
+  "description": "Recall the key ideas and use the explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Which method uses openings of a chosen size?",
+      "points": 1,
+      "explanation": "A sieve lets small enough pieces through its holes.",
+      "type": "multiple-choice",
+      "options": [
+        "Handpicking",
+        "Winnowing",
+        "Sieving",
+        "Magnetic separation"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Which method separates light chaff from heavier grains with moving air?",
+      "points": 1,
+      "explanation": "Chaff moves more readily with the airflow.",
+      "type": "multiple-choice",
+      "options": [
+        "Sieving",
+        "Winnowing",
+        "Scooping",
+        "Magnetic separation"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which method removes two easy-to-see pebbles from a handful of similarly sized beans?",
+      "points": 1,
+      "explanation": "The visible pebbles can be reached and removed individually.",
+      "type": "multiple-choice",
+      "options": [
+        "Handpicking",
+        "Winnowing",
+        "Sieving by that same size",
+        "Magnetic separation"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What property is used to remove steel clips from rice with a magnet?",
+      "points": 1,
+      "explanation": "The clips are attracted; the rice is not.",
+      "type": "multiple-choice",
+      "options": [
+        "Attraction to a magnet",
+        "Ability to dissolve",
+        "Particle size alone",
+        "Color alone"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Which method could remove leaves that are already floating as a separate layer on water?",
+      "points": 1,
+      "explanation": "A scoop removes the layer you can reach at the surface.",
+      "type": "multiple-choice",
+      "options": [
+        "Winnowing",
+        "Sieving dry grains",
+        "Magnetic separation",
+        "Scooping"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What happens to a bean after it is picked out of a mixture?",
+      "points": 1,
+      "explanation": "Picking separates existing parts without changing their identity.",
+      "type": "multiple-choice",
+      "options": [
+        "It dissolves",
+        "It is still a bean",
+        "It becomes magnetic",
+        "It turns into rice"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "An ordinary magnet attracts all types of metal equally.",
+      "points": 1,
+      "explanation": "A magnet can collect some metals, such as steel, but not ordinary pieces of aluminum.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Choosing the hole size matters when selecting a sieve.",
+      "points": 1,
+      "explanation": "Holes must pass the smaller pieces and hold back the larger ones.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "examId": "grade-6-science-q1-topic-mixtures-solutions-and-suspensions-practice",
+  "examType": "practice",
+  "title": "What’s in the Glass? Solutions and Suspensions Practice",
+  "description": "Recall the key ideas and use the explanations to learn from mistakes.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What is a mixture?",
+      "points": 1,
+      "explanation": "Mixtures contain components that retain their chemical identities.",
+      "type": "multiple-choice",
+      "options": [
+        "Two or more substances combined without forming a new one by mixing",
+        "A material that must contain only water",
+        "A new substance made every time two solids touch",
+        "Anything made of one substance only"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Which sample is a solution?",
+      "points": 1,
+      "explanation": "Dissolved sugar is evenly distributed throughout the water.",
+      "type": "multiple-choice",
+      "options": [
+        "Clean sand stirred into water",
+        "Cooking oil forming a layer on water",
+        "Rice grains mixed with mung beans",
+        "A pinch of sugar completely dissolved in water"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "What is the solute in fully dissolved saltwater?",
+      "points": 1,
+      "explanation": "The solute is the substance that dissolves.",
+      "type": "multiple-choice",
+      "options": [
+        "The glass",
+        "Salt",
+        "Water",
+        "The air above the glass"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What observation suggests a sand suspension?",
+      "points": 1,
+      "explanation": "Settling shows the grains were dispersed, not dissolved.",
+      "type": "multiple-choice",
+      "options": [
+        "The water temperature stayed constant",
+        "Sand grains settle after stirring stops",
+        "The cup is transparent",
+        "The water kept the shape of the cup"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What does a uniform mixture have throughout the sample?",
+      "points": 1,
+      "explanation": "Equal portions of a uniform sample have the same composition.",
+      "type": "multiple-choice",
+      "options": [
+        "A separate bottom layer",
+        "The same amount of water as air",
+        "The same composition",
+        "Large visible pieces"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which mixture is nonuniform?",
+      "points": 1,
+      "explanation": "Different portions can have different amounts of rice and mung beans.",
+      "type": "multiple-choice",
+      "options": [
+        "Rice with visible pieces of mung bean",
+        "Water with a fully dissolved pinch of salt",
+        "Dry air well mixed in a room",
+        "Water with a fully dissolved pinch of sugar"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Salt that dissolves is no longer present in the water.",
+      "points": 1,
+      "explanation": "Salt is present even when you cannot see individual grains.",
+      "type": "true-false",
+      "correctAnswer": "false"
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Particles in a suspension can collect at the bottom if the mixture stands.",
+      "points": 1,
+      "explanation": "The particles are spread out at first but are not dissolved.",
+      "type": "true-false",
+      "correctAnswer": "true"
+    }
+  ]
+}
