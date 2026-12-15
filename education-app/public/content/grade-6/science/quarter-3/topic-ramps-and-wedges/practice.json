@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q3-topic-ramps-and-wedges-practice",
+  "examType": "practice",
+  "title": "Push It Up a Ramp, Split It with a Wedge Practice",
+  "description": "Recall key ideas, try guided examples, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What makes a ramp an inclined plane?",
+      "explanation": "An inclined plane is a sloping flat surface.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It turns around a support",
+        "It has a sloping flat surface",
+        "It has a rope in a groove",
+        "It spins around an axle"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "In the lesson model, which path needs the smallest force?",
+      "explanation": "The same rise takes less force along the longest ramp in the model.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The 3 m ramp",
+        "The 2 m ramp",
+        "The straight lift",
+        "All take equal force"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "What trade-off comes with using a longer ramp?",
+      "explanation": "The ramp trades a smaller push for a longer distance.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "You avoid all friction",
+        "The final height rises",
+        "The box gains mass",
+        "You push farther"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Where does a wedge push soft material as it enters?",
+      "explanation": "Its sloping faces press material outward.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only straight down",
+        "Toward its thin edge",
+        "Only directly backward",
+        "Out to the sides"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What does N stand for in a force reading?",
+      "explanation": "A newton is a unit of force.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Metres",
+        "Newtons",
+        "Number of trips",
+        "Seconds"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which is a wedge in action?",
+      "explanation": "A doorstop uses a sloping face that moves under the door.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A ruler sitting flat",
+        "A rope lifting a flag",
+        "A doorstop sliding under a door",
+        "A bench holding a bag"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "What must stay the same when comparing ramps that reach the same shelf?",
+      "explanation": "Changing the box would change the load and spoil the comparison.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The box used on both ramps",
+        "The force reading you get",
+        "The distance along each ramp",
+        "The steepness of each ramp"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Which force opposes a box sliding up a rough ramp?",
+      "explanation": "Friction opposes sliding between the box and the ramp.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The pull along the rope",
+        "The upward push of the ramp",
+        "Friction",
+        "The push from your hand"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

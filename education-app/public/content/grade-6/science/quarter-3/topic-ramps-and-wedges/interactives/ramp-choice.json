@@ -1,0 +1,50 @@
+{
+  "id": "grade-6-science-q3-topic-ramps-and-wedges-ramp-choice",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "table-explorer",
+  "title": "Ramp Choice Lab",
+  "prompt": "Sort these model data. Each ramp raises the same load by 1 m. Which ramp fits a space of 2.6 m and a push limit of 25 N?",
+  "props": {
+    "initialSortKey": "length",
+    "columns": [
+      {
+        "key": "ramp",
+        "label": "Ramp"
+      },
+      {
+        "key": "length",
+        "label": "Length (m)"
+      },
+      {
+        "key": "force",
+        "label": "Force (N)"
+      }
+    ],
+    "rows": [
+      {
+        "ramp": "A",
+        "length": 1.5,
+        "force": 40
+      },
+      {
+        "ramp": "B",
+        "length": 2,
+        "force": 30
+      },
+      {
+        "ramp": "C",
+        "length": 2.5,
+        "force": 24
+      },
+      {
+        "ramp": "D",
+        "length": 3,
+        "force": 20
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "| Ramp | Length (m) | Force (N) |\n| --- | --- | --- |\n| A | 1.5 | 40 |\n| B | 2 | 30 |\n| C | 2.5 | 24 |\n| D | 3 | 20 |"
+  }
+}

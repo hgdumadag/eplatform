@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q3-topic-amplitude-wavelength-frequency-speed-practice",
+  "examType": "practice",
+  "title": "Measure a Wave: Amplitude, Wavelength, Frequency, and Speed Practice",
+  "description": "Recall key ideas, try guided examples, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Where is the crest in a rope-wave picture?",
+      "explanation": "A crest is a high point on the wave.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Exactly between two crests",
+        "At the rest line",
+        "At the lowest point",
+        "At the highest point"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "How do you measure amplitude on the wave picture?",
+      "explanation": "Amplitude is the greatest distance from the rest position.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "From the rest line to a crest",
+        "From one crest to the next",
+        "From a trough to a crest",
+        "From the source to the far end"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which distance gives one wavelength?",
+      "explanation": "Neighbouring troughs are matching points one cycle apart.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A crest to the rest line",
+        "One crest to the nearest trough",
+        "The first crest to the third crest",
+        "One trough to the next trough"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What frequency means five cycles pass each second?",
+      "explanation": "Hertz measures cycles per second.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "5 seconds",
+        "5 Hz",
+        "5 m/s",
+        "5 m"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Eight cycles pass in four seconds. What is the frequency?",
+      "explanation": "Divide the cycle count by the number of seconds.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "2 Hz",
+        "32 Hz",
+        "8 Hz",
+        "4 Hz"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A wave has a wavelength of 3 m and a frequency of 2 Hz. What is its speed?",
+      "explanation": "Multiply the wavelength by the frequency.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "1.5 m/s",
+        "5 m/s",
+        "6 m/s",
+        "3 m/s"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "What describes a wave if its amplitude grows and nothing else changes?",
+      "explanation": "Amplitude describes height, not crest spacing or rate.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The wave travels faster",
+        "The crests are farther apart",
+        "The crests are taller above the rest line",
+        "The crests pass more often"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "What is the name for the lowest point drawn on the wave curve?",
+      "explanation": "The trough is the lowest point in the pictured wave.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Hertz",
+        "Trough",
+        "Crest",
+        "Wavelength"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

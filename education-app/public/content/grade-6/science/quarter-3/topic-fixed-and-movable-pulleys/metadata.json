@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q3-topic-fixed-and-movable-pulleys",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 3,
+  "topicName": "Pull Down to Lift Up: How Pulleys Work",
+  "description": "Grade 6 Science, Quarter 3, Lesson 3: Pull Down to Lift Up: How Pulleys Work.",
+  "learningObjectives": [
+    "Distinguish a fixed pulley from a movable pulley.",
+    "Count the rope sections that directly support a moving load.",
+    "Explain the trade-off between pull force and rope distance."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 3",
+    "simple machines"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/pulley-rope-paths.svg"
+    ]
+  }
+}

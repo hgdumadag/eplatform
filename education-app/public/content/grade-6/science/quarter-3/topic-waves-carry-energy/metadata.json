@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q3-topic-waves-carry-energy",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 3,
+  "topicName": "Watch the Ripple: How Waves Carry Energy",
+  "description": "Grade 6 Science, Quarter 3, Lesson 4: Watch the Ripple: How Waves Carry Energy.",
+  "learningObjectives": [
+    "Identify a disturbance, its source, and the medium it travels through.",
+    "Distinguish a moving wave from the motion of one piece of matter.",
+    "Use an observation to show that a wave transfers energy."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 3",
+    "waves and sound"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/ribbon-and-travelling-pulse.svg"
+    ]
+  }
+}

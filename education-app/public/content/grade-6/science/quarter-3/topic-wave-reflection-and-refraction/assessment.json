@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q3-topic-wave-reflection-and-refraction-assessment",
+  "examType": "assessment",
+  "title": "When Waves Meet a Barrier: Bouncing and Bending Assessment",
+  "description": "Use what you learned to answer new questions and interpret evidence.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A shout returns from a far cliff. What is the most likely path of the sound you hear second?",
+      "explanation": "The sound turns back at the cliff and returns later.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "From a cliff that produces the same shout by itself",
+        "From you through the cliff and onward",
+        "From you to the cliff and back",
+        "From the ground without travelling to the cliff"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A beam enters another clear material from the side and continues at a new angle. Which evidence points to refraction?",
+      "explanation": "Crossing and bending together identify refraction in this example.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The light source is switched off",
+        "It keeps the same path the whole way",
+        "It goes back into the first material",
+        "It crosses and bends at the boundary"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A wading bird sees a fish that appears closer to the surface than it is. What could explain the difference?",
+      "explanation": "Refraction can make an object under water appear shallower.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The water reflects the fish from above",
+        "The fish always swims upward when seen",
+        "Sound waves from the fish appear as light",
+        "Light from the fish bends as it leaves the water"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Two clap tests use the same hall. What should you change to test whether curtains reduce reflected sound?",
+      "explanation": "Hold the sound and position steady while changing the surface.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Use a louder clap only when the curtains are closed",
+        "Move to a different hall for the second clap",
+        "Change both the clap and where you stand",
+        "Open the curtains for one test and close them for the other"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A row of ripple crests enters a new depth at an angle and bends. Which added observation supports the speed explanation?",
+      "explanation": "Measuring a speed change supports refraction at the depth boundary.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Crests travel more slowly on the shallow side",
+        "The person watching changes seats",
+        "The container has a new colour",
+        "The light above the tank is brighter"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "You walk farther from a wall before clapping. What happens to the echo delay in the same air?",
+      "explanation": "The reflected sound must cover a longer trip to the wall and back.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The delay stays exactly the same",
+        "The delay gets longer",
+        "The echo arrives before the clap",
+        "The delay gets shorter"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "At a pond barrier, one ripple goes back and another crosses into a new region and turns. How do you label them?",
+      "explanation": "The return and crossing paths are different types of change.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The first reflects and the second refracts",
+        "Both reflect",
+        "The first refracts and the second reflects",
+        "Both refract"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A clear pond is deep on one side and shallow on the other. Which plan is best for seeing the ripples bend?",
+      "explanation": "An angled entry allows one side of the wave to slow before the other.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Use a wall instead of a depth change",
+        "Send them straight across the edge",
+        "Send ripples across the edge at an angle",
+        "Make ripples that never reach the edge"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "In a dark room you hold a mirror so a lamp beam returns toward a nearby wall. Which process redirects the beam?",
+      "explanation": "The mirror returns light into the region it came from.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Refraction through air alone",
+        "Reflection off the mirror",
+        "Sound carrying the lamp beam",
+        "The mirror making its own light"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "A friend says an echo is proof a wall makes noise on its own. What test challenges that?",
+      "explanation": "An echo depends on an earlier sound to reflect.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Move the lamp without making a sound",
+        "Stop making the original sound and listen for a return",
+        "Paint the wall another colour",
+        "Record one clap beside a loud fan"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A wave crosses into a second region where it slows. It does not turn. Which path best fits that observation?",
+      "explanation": "A straight-on crossing can change speed without bending.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The wave moves along the boundary without crossing",
+        "The wave hits at a slant and bounces back",
+        "The wave enters straight across the boundary",
+        "The wave stops before touching the edge"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "Why can you sometimes see both your reflection and things beyond a window?",
+      "explanation": "Light can take multiple paths when it meets the same glass.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Some light reflects, and some passes through",
+        "All light crosses without any reflection",
+        "All light stays on your side",
+        "The glass makes two new objects"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

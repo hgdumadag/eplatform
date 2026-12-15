@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q3-topic-transverse-and-longitudinal-waves-practice",
+  "examType": "practice",
+  "title": "Side to Side or Back and Forth? Two Ways Waves Move Practice",
+  "description": "Recall key ideas, try guided examples, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "Which two directions are compared to classify these waves?",
+      "explanation": "Compare how the material moves with where the pattern travels.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Motion of the observer and the floor",
+        "Direction of gravity and colour of the toy",
+        "Amplitude and distance from the wall",
+        "Motion of the medium and travel of the wave"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What type of wave travels right while parts of the rope move up and down?",
+      "explanation": "The rope's motion is at a right angle to the direction the bump travels.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Always reflected",
+        "Transverse",
+        "Longitudinal",
+        "Always refracted"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "How do coils move in a longitudinal spring wave?",
+      "explanation": "Coils move locally along the direction the wave travels.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "In circles around the room",
+        "Only up and down across the spring",
+        "Back and forth along the spring",
+        "With the wave, all the way to the end"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "What is a crowded region of coils called?",
+      "explanation": "Compression means parts of the medium are closer than usual.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Crest",
+        "Rarefaction",
+        "Refraction",
+        "Compression"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What is a spread-out region in a spring wave called?",
+      "explanation": "In a rarefaction, parts of the medium are farther apart.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Rarefaction",
+        "Pitch",
+        "Echo",
+        "Compression"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What sort of wave is ordinary sound travelling through air?",
+      "explanation": "Air moves back and forth along the path of the sound.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Transverse",
+        "Both types equally",
+        "Longitudinal",
+        "It is not a wave"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "What does perpendicular mean for the two motion arrows?",
+      "explanation": "Perpendicular directions form a 90 degree angle.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "They meet at a right angle",
+        "They must both point north",
+        "They point along the same line",
+        "They must have the same length"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "What does the marked coil do after a compression moves past?",
+      "explanation": "The pattern travels farther than the individual coils.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Changes into an extra coil",
+        "Returns near where it started",
+        "Keeps moving forward with the compression",
+        "Stays at the far end"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

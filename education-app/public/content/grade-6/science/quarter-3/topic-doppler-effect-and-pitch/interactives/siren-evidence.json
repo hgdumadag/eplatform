@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q3-topic-doppler-effect-and-pitch-siren-evidence",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "step-reveal",
+  "title": "Siren Evidence Challenge",
+  "prompt": "Predict a result, then reveal the readings and explain the difference.",
+  "props": {
+    "steps": [
+      {
+        "title": "Make a prediction",
+        "content": "A parked buzzer gives 400 Hz. You stand ahead of a moving cart that carries the same buzzer. Will your reading go up or down?"
+      },
+      {
+        "title": "Read the model data",
+        "content": "A still meter ahead reads 418 Hz. An identical meter behind reads 384 Hz. The buzzer setting stays at 400 Hz."
+      },
+      {
+        "title": "Explain the change",
+        "content": "Wave fronts ahead are closer. More arrive each second. Behind, the fronts are farther apart, so fewer arrive each second."
+      },
+      {
+        "title": "Check another explanation",
+        "content": "The cart can get louder as it approaches. Loudness alone does not explain the two different frequency readings."
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "**Make a prediction:** A parked buzzer gives 400 Hz. You stand ahead of a moving cart that carries the same buzzer. Will your reading go up or down?\n\n**Read the model data:** A still meter ahead reads 418 Hz. An identical meter behind reads 384 Hz. The buzzer setting stays at 400 Hz.\n\n**Explain the change:** Wave fronts ahead are closer. More arrive each second. Behind, the fronts are farther apart, so fewer arrive each second.\n\n**Check another explanation:** The cart can get louder as it approaches. Loudness alone does not explain the two different frequency readings."
+  }
+}

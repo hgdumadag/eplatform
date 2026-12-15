@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q3-topic-amplitude-wavelength-frequency-speed",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 3,
+  "topicName": "Measure a Wave: Amplitude, Wavelength, Frequency, and Speed",
+  "description": "Grade 6 Science, Quarter 3, Lesson 5: Measure a Wave: Amplitude, Wavelength, Frequency, and Speed.",
+  "learningObjectives": [
+    "Read amplitude and wavelength from a wave picture.",
+    "Find frequency by counting cycles over time.",
+    "Calculate wave speed and justify what changes when one measure changes."
+  ],
+  "estimatedDuration": 35,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 3",
+    "waves and sound"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/wave-measurements.svg"
+    ]
+  }
+}

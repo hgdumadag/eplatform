@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q3-topic-wave-reflection-and-refraction",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 3,
+  "topicName": "When Waves Meet a Barrier: Bouncing and Bending",
+  "description": "Grade 6 Science, Quarter 3, Lesson 6: When Waves Meet a Barrier: Bouncing and Bending.",
+  "learningObjectives": [
+    "Recognize reflection and refraction from the path of a wave.",
+    "Explain how a change in wave speed can bend a wave.",
+    "Use clues to tell bouncing and bending apart in new situations."
+  ],
+  "estimatedDuration": 30,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 3",
+    "waves and sound"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/wave-boundary-paths.svg"
+    ]
+  }
+}

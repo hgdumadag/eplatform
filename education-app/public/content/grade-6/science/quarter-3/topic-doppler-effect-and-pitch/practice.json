@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q3-topic-doppler-effect-and-pitch-practice",
+  "examType": "practice",
+  "title": "Why Does a Passing Siren Change Pitch? The Doppler Effect Practice",
+  "description": "Recall key ideas, try guided examples, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What does pitch describe?",
+      "explanation": "Pitch is the quality that makes a note sound high or low.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "How long an object is",
+        "How far a speaker is from a wall",
+        "How high or low a sound seems",
+        "How loud a sound is"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What changes at the listener during a Doppler shift?",
+      "explanation": "The key change is the rate of arrivals at the listener.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The listener's height",
+        "The source's set note in every case",
+        "The colour of the speaker",
+        "The frequency that reaches the listener"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Where are wave fronts closer together around a moving source?",
+      "explanation": "The source moves toward the earlier front waves before releasing the next one.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Ahead of it",
+        "Behind it",
+        "Only directly above it",
+        "At all points equally"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Where are wave fronts farther apart around a moving source?",
+      "explanation": "The source moves away from the earlier rear waves before making the next one.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "At all points equally",
+        "Ahead of it",
+        "Behind it",
+        "Only at the listener's ear"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "How does a steady siren sound to a still listener it is moving toward?",
+      "explanation": "Closer wave spacing gives more arrivals each second.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Silent because the waves cannot arrive",
+        "Higher in pitch than when parked",
+        "Lower in pitch than when parked",
+        "Always exactly the parked pitch"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What happens to the heard pitch as the steady source moves away?",
+      "explanation": "Wider rear spacing gives fewer arrivals each second.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It is lower than the pitch from a parked source",
+        "Only the loudness can change",
+        "It must stay at the parked pitch",
+        "It is higher than the pitch from a parked source"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "What can change when you raise the volume of a parked speaker without changing the note?",
+      "explanation": "Increasing volume does not by itself change frequency or pitch.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Both must rise",
+        "Pitch falls and loudness stays the same",
+        "Pitch only",
+        "Loudness only"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "In the still-air model, what stays the same ahead of and behind a steady moving siren?",
+      "explanation": "The source changes the wave spacing, not the speed through the same air.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The pitch heard by both people",
+        "The wave speed in the air",
+        "The number of arrivals per second",
+        "The gap between neighbouring waves"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

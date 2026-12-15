@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q3-topic-transverse-and-longitudinal-waves-assessment",
+  "examType": "assessment",
+  "title": "Side to Side or Back and Forth? Two Ways Waves Move Assessment",
+  "description": "Use what you learned to answer new questions and interpret evidence.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A wave moves toward the door. A dot on a cord moves left and right across that path. Which result fits?",
+      "explanation": "The dot moves across the pattern's direction of travel.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The wave is longitudinal",
+        "The wave is transverse",
+        "The dot must reach the door",
+        "The wave is an echo"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Two students make a spring pulse. The crowded band moves forward while one marked coil shifts forward and back. How should they classify it?",
+      "explanation": "The direction of the coil motion is along the path of the wave.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Transverse, because the coil reverses direction",
+        "Longitudinal, because the coil moves all the way to the far end",
+        "Transverse, because the band is visible",
+        "Longitudinal, because both motions lie along the spring"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "A spring picture shows a band with fewer coils per centimetre than normal. What does the band represent?",
+      "explanation": "The spacing increases in a rarefaction.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A compression",
+        "A point where the spring is cut",
+        "A crest in a rope",
+        "A rarefaction"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A classmate says a compression is one single coil moving fastest. What is the better description?",
+      "explanation": "Compression describes the spacing across a region.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A region where several coils lie closer together",
+        "A single coil that slides all the way to the other end",
+        "A region where all coils are farther apart",
+        "The end of the spring that cannot move"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A sound graph rises above and falls below a line labelled normal air pressure. What does the height show?",
+      "explanation": "Use the axis label. The vertical scale shows pressure.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The speaker rising and falling",
+        "Changes in pressure, not the path of air particles",
+        "Air moving vertically only",
+        "The distance from Earth to space"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "A wave travels down a hanging rope while a mark on the rope sways horizontally. What does that show?",
+      "explanation": "The relative directions matter. The orientation in the room does not.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "All transverse waves must travel left to right",
+        "The wave must be longitudinal because it moves down",
+        "A wave can be transverse without travelling horizontally",
+        "The mark and the wave travel along the same line"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Sound moves right from a speaker to a listener. How would you sketch the local motion of air?",
+      "explanation": "Air vibrates back and forth along the direction of sound travel.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A long one-way arrow to the listener",
+        "A short up-down arrow",
+        "A short left-right arrow",
+        "A loop around the speaker"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "A wave pattern heads north. The marked particle moves south and north around one spot. What type of wave does this model show?",
+      "explanation": "Both north and south lie along the same line as the wave motion.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Transverse, because north and south are different directions",
+        "Longitudinal",
+        "Transverse",
+        "Neither, because the particle turns back"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "You want to tell which wave a toy makes. Which video would give the best evidence?",
+      "explanation": "You need evidence of both directions to classify the wave.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Hide the marked part with a hand",
+        "Show only a clock at the start",
+        "Point the camera only at the holder's face",
+        "Show one marked part and the travelling pattern together"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "In a spring, a tightly spaced band is followed by a widely spaced band. What are the two parts in that order?",
+      "explanation": "Tight spacing marks compression, and wide spacing marks rarefaction.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Rarefaction and compression",
+        "Two rarefactions",
+        "Compression and rarefaction",
+        "Crest and rest line"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Someone calls a wave longitudinal just because it carries energy far. What missing fact would settle the type?",
+      "explanation": "Both types carry energy. Their local motions differ.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The direction the medium moves compared with the wave",
+        "The day the pattern was drawn",
+        "The room's name",
+        "The colour of the spring"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "In both the rope and the spring models, what can travel from one end to the other without the marked part going there?",
+      "explanation": "Energy moves with the pattern in both models while each marked part moves locally.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The disturbance",
+        "The marked part itself",
+        "Only a piece of the ceiling",
+        "The whole toy"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}
