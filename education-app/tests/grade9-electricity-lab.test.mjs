@@ -8,11 +8,13 @@ const base = new URL('../public/content/grade-9/science/quarter-1/topic-current-
 const text = path => readFileSync(new URL(path, base), 'utf8');
 const json = path => JSON.parse(text(path));
 
-test('the revised lesson links both diagrams, the sandbox, and an offline data table', () => {
+test('the lesson links all five illustrations, the sandbox, and an offline data table', () => {
   const m = json('metadata.json');
   const lesson = text(m.resources.contentFile);
   assert.equal(m.id, 'grade-9-science-q1-topic-current-voltage-resistance');
   assert.ok(m.estimatedDuration >= 60);
+  assert.equal(m.resources.images.length, 5);
+  assert.deepEqual([...lesson.matchAll(/^!\[[^\]]+\]\(\.\/([^)]*)\)/gm)].map(match => match[1]), m.resources.images);
   for (const img of m.resources.images) {
     assert.ok(lesson.includes(img));
     assert.match(text(img), /role="img"/);
