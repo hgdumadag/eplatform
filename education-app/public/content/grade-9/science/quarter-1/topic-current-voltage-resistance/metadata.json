@@ -23,13 +23,16 @@
     "current, voltage, and resistance"
   ],
   "lastUpdated": "2026-12-15",
-  "version": "2.0",
+  "version": "2.1",
   "resources": {
     "contentFile": "content.md",
     "practiceExam": "practice.json",
     "assessmentExam": "assessment.json",
     "images": [
+      "images/bird-on-one-wire.svg",
       "images/open-and-closed-circuit.svg",
+      "images/voltage-current-resistance-analogy.svg",
+      "images/ammeter-voltmeter-placement.svg",
       "images/ohms-law-relationships.svg"
     ]
   }

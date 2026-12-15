@@ -14,6 +14,8 @@ Plan for two study blocks of about 30–35 minutes each. No equipment is require
 
 A bird rests with both feet on one power line. A flashlight stops working when you open its switch. Both examples involve electric circuits. What would make a current flow in each case? Write down a guess and return to it at the end.
 
+![A bird touches one wire with both feet. The two points are close together, so the voltage difference across its body is usually very small.](./images/bird-on-one-wire.svg)
+
 ### Follow the loop
 
 A battery keeps a **voltage difference** between its terminals. Conducting wires make a path, and a **load** such as a bulb or resistor transfers electrical energy to other forms. Closing a switch completes the path. Opening it breaks the path, so **sustained current stops** in this simple circuit even though the battery still has a voltage across its terminals.
@@ -26,11 +28,15 @@ A battery keeps a **voltage difference** between its terminals. Conducting wires
 | **Current** ($I$) | Rate at which charge passes a point | Flow rate through a pipe | ampere (A) |
 | **Resistance** ($R$) | How strongly a component opposes current | A restriction in the pipe | ohm (Ω) |
 
+![A water analogy: pressure difference represents voltage, the amount passing a point in the same time represents current, and a narrower path represents more resistance at the same pressure difference.](./images/voltage-current-resistance-analogy.svg)
+
 In a metal wire, charge carriers are already present. A battery transfers energy to the circuit; it doesn’t fill an empty wire with charge. Opening a pipe can spill water; opening a wire stops the sustained current in a simple loop. That’s where the analogy breaks down.
 
 > [!EXAMPLE] Current doesn’t get used up
 >
 > In a steady, one-loop circuit, the same current flows just before and just after the bulb. The bulb transfers **energy** into light and heat. An **ammeter** goes in series, so current passes through it. A **voltmeter** reads a difference across two points and is connected across the component.
+
+![Meter diagram: the ammeter is in the main loop in series. The voltmeter attaches to the two sides of the resistor to measure its voltage difference.](./images/ammeter-voltmeter-placement.svg)
 
 ### Predict, test, explain
 
