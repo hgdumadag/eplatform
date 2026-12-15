@@ -13,12 +13,12 @@
       "type": "multiple-choice",
       "question": "A circle is cut into equal sectors and rearranged point-up and point-down. What known shape does the arrangement begin to resemble?",
       "options": [
-        "A rectangle",
-        "A cube",
         "A sphere",
+        "A cube",
+        "A rectangle",
         "A regular pentagon"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The alternating sectors form an almost rectangle, especially when many thin sectors are used.",
       "points": 10
     },
@@ -35,12 +35,12 @@
       "type": "multiple-choice",
       "question": "Why is the base of the rearranged sector model about πr?",
       "options": [
-        "It is half of the circumference 2πr.",
+        "It is always exactly 3 units.",
         "It is the same as the diameter.",
         "It is twice the radius plus 1.",
-        "It is always exactly 3 units."
+        "It is half of the circumference 2πr."
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "One long bumpy side uses about half of the circle's curved edge. Half of 2πr is πr.",
       "points": 10
     },
@@ -57,12 +57,12 @@
       "type": "multiple-choice",
       "question": "A circle has radius 5 cm. Which expression represents its area?",
       "options": [
-        "25π cm²",
         "10π cm²",
+        "25π cm²",
         "5π cm²",
         "100π cm²"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "A = πr² = π(5²) = 25π square centimeters.",
       "points": 10
     },

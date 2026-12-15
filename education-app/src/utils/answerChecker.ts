@@ -129,6 +129,8 @@ function areNumericValuesEquivalent(userAnswer: string, correctAnswer: string): 
 function normalizeText(text: string): string {
   return normalizeMathText(text)
     .toLowerCase()
+    // Accept equivalent written forms of area/volume units, without mixing dimensions.
+    .replace(/\b(km|cm|mm|dm|m|in|ft|yd)([²³])/g, (_, unit, exp) => `${unit}^${exp === '²' ? '2' : '3'}`)
     .replace(/[.,!?;:(){}\[\]]/g, '') // Remove punctuation and math wrappers
     .replace(/\s+/g, ' ')       // Normalize whitespace
     .trim();

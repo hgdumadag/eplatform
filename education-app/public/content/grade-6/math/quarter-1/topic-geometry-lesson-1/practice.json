@@ -35,12 +35,12 @@
       "type": "multiple-choice",
       "question": "A floor is covered by same-size square tiles arranged edge-to-edge. What is the best classification?",
       "options": [
-        "Tessellation",
         "Not a tessellation because squares have corners",
+        "Tessellation",
         "Not a tessellation because tiles repeat",
         "Not enough information because all floor patterns are random"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Square tiles arranged edge-to-edge cover the surface with no gaps or overlaps, so the design is a tessellation.",
       "points": 12
     },
@@ -57,12 +57,12 @@
       "type": "multiple-choice",
       "question": "Which situation is most likely a tessellation?",
       "options": [
-        "A honeycomb pattern made of hexagons with no spaces between them",
+        "Two triangles drawn on top of each other",
         "A row of stars printed across the top of a page",
         "Circles repeated on a background with white spaces between them",
-        "Two triangles drawn on top of each other"
+        "A honeycomb pattern made of hexagons with no spaces between them"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "Hexagons can fit edge-to-edge like a honeycomb, leaving no gaps or overlaps.",
       "points": 12
     },

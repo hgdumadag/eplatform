@@ -13,12 +13,12 @@
       "type": "multiple-choice",
       "question": "A design repeats the same triangle shape. The triangles touch edge-to-edge and cover the surface completely. What is it?",
       "options": [
-        "A tessellation",
-        "A gap pattern",
         "An overlap pattern",
+        "A gap pattern",
+        "A tessellation",
         "Not a geometric pattern"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The triangles repeat and cover the surface with no gaps or overlaps, so the design is a tessellation.",
       "points": 10
     },
@@ -27,12 +27,12 @@
       "type": "multiple-choice",
       "question": "Which clue proves that a repeated pattern is NOT a tessellation?",
       "options": [
-        "The pattern has empty spaces between repeated shapes",
         "The pattern uses polygons",
+        "The pattern has empty spaces between repeated shapes",
         "The pattern appears on a floor",
         "The pattern uses the same shape many times"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Empty spaces are gaps. A tessellation must not have gaps.",
       "points": 10
     },
@@ -57,12 +57,12 @@
       "type": "multiple-choice",
       "question": "A pattern repeats stars across a poster, but the stars do not cover the background. What is the best conclusion?",
       "options": [
-        "It is not a tessellation of the poster background because it leaves gaps",
+        "It is not a pattern",
         "It is always a tessellation because it repeats",
         "It is a tessellation because stars are polygons",
-        "It is not a pattern"
+        "It is not a tessellation of the poster background because it leaves gaps"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "Repeating stars may form a decorative pattern, but they are not a tessellation of the background unless they cover it with no gaps or overlaps.",
       "points": 10
     },

@@ -13,12 +13,12 @@
       "type": "multiple-choice",
       "question": "What happens to the total area when a circle is cut into sectors and rearranged without gaps or overlaps?",
       "options": [
-        "The total area stays the same.",
         "The total area doubles.",
+        "The total area stays the same.",
         "The total area becomes zero.",
         "The total area depends on the color of the sectors."
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Cutting and rearranging pieces does not change total area if no pieces are lost, stretched, overlapped, or separated by gaps.",
       "points": 12
     },
@@ -27,12 +27,12 @@
       "type": "multiple-choice",
       "question": "In the rearranged sector model for circle area, what measurement becomes the height of the almost rectangle?",
       "options": [
-        "The radius",
-        "The diameter",
         "The full circumference",
+        "The diameter",
+        "The radius",
         "Twice the diameter"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Each sector reaches from the center to the circle, so the height of the rearranged shape is the radius.",
       "points": 12
     },
@@ -57,12 +57,12 @@
       "type": "multiple-choice",
       "question": "Which expression shows the area of the rearranged sectors using base times height?",
       "options": [
-        "(πr)(r)",
+        "(r)(r) only",
         "(2πr)(r)",
-        "(πr)(2r)",
-        "(r)(r) only"
+        "(πr + r)(r)",
+        "(πr)(r)"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "The base is about pi r and the height is r, so the area is (pi r)(r).",
       "points": 12
     },

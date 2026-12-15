@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-tile-shop-challenge",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "step-reveal",
+  "title": "Check your shopping carts",
+  "prompt": "Work out the two totals before revealing the checks.",
+  "props": {
+    "steps": [
+      {
+        "title": "Check your floor area",
+        "content": "The radius is 2 m. Add the rectangle (24 m²) and the semicircle (6.28 m²) for **30.28 m²**."
+      },
+      {
+        "title": "Check your trim",
+        "content": "The outside has the two 6 m sides, one 4 m side, and the semicircular arc (6.28 m). Total: **22.28 m**. Round up to **12 strips**, costing **₱960**."
+      },
+      {
+        "title": "Compare the two carts",
+        "content": "Pack A: 8 packs cost ₱3,360; add ₱960 for **₱4,320**. Pack B: 6 packs cost ₱3,720; add ₱960 for **₱4,680**."
+      },
+      {
+        "title": "Explain the tradeoff",
+        "content": "Choose **pack A** with **₱180 left**. Pack B costs less per square meter of coverage, but buying whole packs means paying for more unused coverage on this job."
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "**Check your floor area:** The radius is 2 m. Add the rectangle (24 m²) and the semicircle (6.28 m²) for **30.28 m²**.\n\n**Check your trim:** The outside has the two 6 m sides, one 4 m side, and the semicircular arc (6.28 m). Total: **22.28 m**. Round up to **12 strips**, costing **₱960**.\n\n**Compare the two carts:** Pack A: 8 packs cost ₱3,360; add ₱960 for **₱4,320**. Pack B: 6 packs cost ₱3,720; add ₱960 for **₱4,680**.\n\n**Explain the tradeoff:** Choose **pack A** with **₱180 left**. Pack B costs less per square meter of coverage, but buying whole packs means paying for more unused coverage on this job."
+  }
+}

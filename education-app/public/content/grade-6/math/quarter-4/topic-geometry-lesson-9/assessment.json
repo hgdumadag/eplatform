@@ -13,15 +13,15 @@
       "id": "q1",
       "type": "multiple-choice",
       "points": 8,
-      "question": "A circular flower bed has diameter 9 m. Which formula choice is best for finding the amount of soil needed to fill the bed?",
+      "question": "A circular flower bed has diameter 9 m. Which formula gives the surface area to be covered with a single layer of sod?",
       "options": [
-        "$C = \\pi d$, because soil goes around the flower bed",
-        "$A = \\pi r^2$, because soil covers the inside area",
+        "$C = \\pi d$, because sod goes around the flower bed",
+        "$A = \\pi r^2$, because sod covers the inside area",
         "$A = l \\times w$, because soil is rectangular",
-        "$C = 2\\pi r$, because soil is measured in meters"
+        "$C = 2\\pi r$, because the amount of sod is measured in meters"
       ],
       "correctAnswer": 1,
-      "explanation": "Soil covers inside space, so use circle area. The radius would be $9\\div2=4.5$ m."
+      "explanation": "Sod covers the interior surface. Use the area formula with radius 4.5 m."
     },
     {
       "id": "q2",

@@ -323,3 +323,25 @@ A strong performance task has a clear design, accurate measurements, and a pract
 > [!PRACTICE] Exam Plan
 >
 > Use the practice exam as a low-stakes design check. Then use the assessment to show you can compute area, boundary length, and material estimates without hints.
+
+## Tile Shop Challenge
+
+Your class will tile a reading corner shaped like a **6 m by 4 m rectangle with a semicircle attached to one 4 m side**. You have **₱4,500** for tile and border trim. Use $\pi \approx 3.14$. Ignore cutting waste for this challenge.
+
+| Product | Coverage or length | Price |
+|---|---:|---:|
+| Tile pack A | 4 m² | ₱420 per pack |
+| Tile pack B | 6 m² | ₱620 per pack |
+| Border trim | 2 m | ₱80 per strip |
+
+1. **Sketch and mark.** Shade the floor to be tiled. Use a different color to trace only the outside edge that needs trim.
+2. **Build two shopping carts.** Use only one type of tile pack in each cart. Buy whole packs and whole strips. Which cart fits the budget, and what change is left?
+3. **Defend your choice.** Explain why the shared 4 m edge does not need trim and why a lower price per square meter can still lead to a higher total.
+
+```interactive
+{
+  "spec": "interactives/tile-shop-challenge.json",
+  "mode": "auto",
+  "title": "Check your shopping carts"
+}
+```

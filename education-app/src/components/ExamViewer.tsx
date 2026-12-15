@@ -39,7 +39,7 @@ export function ExamViewer() {
   const [questionResults, setQuestionResults] = useState<Record<string, ExamQuestionResult>>({});
   const [startTime, setStartTime] = useState<number>(Date.now);
   const [choiceSeed, setChoiceSeed] = useState(newChoiceSeed);
-  const grade9ChoiceSeed = Number(grade) === 9 ? choiceSeed : null;
+  const shuffleChoiceSeed = [6, 9].includes(Number(grade)) ? choiceSeed : null;
   const [showExplanations, setShowExplanations] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
@@ -295,7 +295,7 @@ export function ExamViewer() {
                     {/* Multiple Choice Review */}
                     {question.type === 'multiple-choice' && question.options && (
                       <div className="options-review">
-                        {getExamChoiceOrder(question.options, question.question, questionId, grade9ChoiceSeed).map((optIndex) => {
+                        {getExamChoiceOrder(question.options, question.question, questionId, shuffleChoiceSeed).map((optIndex) => {
                           const isUserAnswer = userAnswer === optIndex;
                           const isCorrectAnswer = question.correctAnswer === optIndex;
 
@@ -428,7 +428,7 @@ export function ExamViewer() {
               {/* Multiple Choice */}
               {question.type === 'multiple-choice' && question.options && (
                 <div className="options">
-                  {getExamChoiceOrder(question.options, question.question, questionId, grade9ChoiceSeed).map((optIndex) => (
+                  {getExamChoiceOrder(question.options, question.question, questionId, shuffleChoiceSeed).map((optIndex) => (
                     <label key={optIndex} className="option">
                       <input
                         type="radio"

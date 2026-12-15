@@ -13,12 +13,12 @@
       "type": "multiple-choice",
       "question": "A 15 cm by 10 cm rectangle has a circle with radius 4 cm removed. Using $\\pi = 3.14$, what is the shaded area?",
       "options": [
-        "99.76 square centimeters",
+        "200.24 square centimeters",
         "150.00 square centimeters",
         "50.24 square centimeters",
-        "200.24 square centimeters"
+        "99.76 square centimeters"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 3,
       "explanation": "Whole area: $15 \\times 10 = 150$. Removed area: $3.14(4^2)=50.24$. Subtract: $150 - 50.24 = 99.76$ square centimeters.",
       "points": 10
     },
@@ -51,12 +51,12 @@
       "type": "multiple-choice",
       "question": "A large circle has radius 8 cm. A smaller center circle with radius 3 cm is removed. Which subtraction step finds the ring area?",
       "options": [
-        "$3.14(8^2) - 3.14(3^2)$",
-        "$3.14(8^2) + 3.14(3^2)$",
         "$3.14(3^2) - 3.14(8^2)$",
+        "$3.14(8^2) + 3.14(3^2)$",
+        "$3.14(8^2) - 3.14(3^2)$",
         "$8^2 - 3^2$"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The ring is the large circle area minus the small removed circle area: $3.14(8^2) - 3.14(3^2)$.",
       "points": 10
     },
