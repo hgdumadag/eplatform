@@ -5,6 +5,7 @@ import { useProgressStore } from '../stores/progressStore';
 import { useUserStore } from '../stores/userStore';
 import { useAssignmentStore } from '../stores/assignmentStore';
 import { useChildStore } from '../stores/childStore';
+import { defaultLessonListFilters, useLessonListFilterStore } from '../stores/lessonListFilterStore';
 import { buildLessonKey } from '../utils/lessonKey';
 import {
   getLessonGradeDisplay,
@@ -24,17 +25,18 @@ interface Lesson {
 export function LessonList() {
   const [lessons, setLessons] = useState<Lesson[]>([]);
   const [loading, setLoading] = useState(true);
-  const [searchQuery, setSearchQuery] = useState('');
-  const [filters, setFilters] = useState({
-    grade: 'all',
-    subject: 'all',
-    quarter: 'all',
-    status: 'all',
-  });
   const getProgress = useProgressStore((state) => state.getProgress);
   const { currentUser } = useUserStore();
   const { isAssigned } = useAssignmentStore();
   const { activeChild } = useChildStore();
+  // Keep navigation state for this signed-in viewer and selected learner.
+  const filterScope = JSON.stringify([currentUser?.id ?? null, activeChild?.id ?? null]);
+  const savedFilters = useLessonListFilterStore(
+    state => state.byScope[filterScope] ?? defaultLessonListFilters,
+  );
+  const updateFilters = useLessonListFilterStore(state => state.update);
+  const clearFilters = useLessonListFilterStore(state => state.clear);
+  const { search: searchQuery, ...filters } = savedFilters;
 
   useEffect(() => {
     const loadLessons = async () => {
@@ -108,13 +110,7 @@ export function LessonList() {
   });
 
   const handleClearFilters = () => {
-    setSearchQuery('');
-    setFilters({
-      grade: 'all',
-      subject: 'all',
-      quarter: 'all',
-      status: 'all',
-    });
+    clearFilters(filterScope);
   };
 
   const activeFilterCount = Object.values(filters).filter((v) => v !== 'all').length;
@@ -147,7 +143,7 @@ export function LessonList() {
             type="text"
             placeholder="Search lessons..."
             value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
+            onChange={(e) => updateFilters(filterScope, { search: e.target.value })}
             className="search-input"
           />
         </div>
@@ -155,7 +151,7 @@ export function LessonList() {
         <div className="filters-container">
           <select
             value={filters.grade}
-            onChange={(e) => setFilters({ ...filters, grade: e.target.value })}
+            onChange={(e) => updateFilters(filterScope, { grade: e.target.value })}
             className="filter-select"
           >
             <option value="all">All Grades</option>
@@ -168,7 +164,7 @@ export function LessonList() {
 
           <select
             value={filters.subject}
-            onChange={(e) => setFilters({ ...filters, subject: e.target.value })}
+            onChange={(e) => updateFilters(filterScope, { subject: e.target.value })}
             className="filter-select"
           >
             <option value="all">All Subjects</option>
@@ -181,7 +177,7 @@ export function LessonList() {
 
           <select
             value={filters.quarter}
-            onChange={(e) => setFilters({ ...filters, quarter: e.target.value })}
+            onChange={(e) => updateFilters(filterScope, { quarter: e.target.value })}
             className="filter-select"
           >
             <option value="all">All Quarters</option>
@@ -193,7 +189,7 @@ export function LessonList() {
 
           <select
             value={filters.status}
-            onChange={(e) => setFilters({ ...filters, status: e.target.value })}
+            onChange={(e) => updateFilters(filterScope, { status: e.target.value })}
             className="filter-select"
           >
             <option value="all">All Status</option>
