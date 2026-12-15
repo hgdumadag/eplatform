@@ -69,10 +69,10 @@ Many AA problems do not give angle marks directly. Instead, they give parallel l
 
 If $\overline{AB} \parallel \overline{DE}$, then corresponding or alternate interior angles may be congruent. In the diagram:
 
-- $\angle A \cong \angle D$ because the lines are parallel
+- $\angle BAC \cong \angle DEC$ because $AC$ and $EC$ lie on the same transversal of the parallel lines
 - $\angle BCA \cong \angle ECD$ because they are vertical angles
 
-So $\triangle ABC \sim \triangle DEC$ by AA similarity.
+So $\triangle ABC \sim \triangle EDC$ by AA similarity.
 
 > [!TIP] Write the Reason
 >

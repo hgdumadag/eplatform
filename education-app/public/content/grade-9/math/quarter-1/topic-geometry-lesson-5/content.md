@@ -197,7 +197,7 @@ You measured the perpendicular distance between two drawn lines at the left side
 1. $\parallel$
 2. The lines are parallel.
 3. Rotating changes the direction, so the new line may not be parallel.
-4. Check equal corresponding angles or equal perpendicular distances.
+4. Check equal corresponding angles or equal perpendicular distances measured from two distinct points on the same side of the reference line.
 
 ---
 
@@ -217,7 +217,7 @@ Solve these on paper with construction tools.
 1. The new line should pass through $P$ and have the same direction as $\ell$.
 2. The copied angle should also measure $45^\circ$ in the corresponding position.
 3. The protractor marks the same angle at $P$, then the straightedge draws through the marked point.
-4. The two perpendicular distances should be equal or very close if the lines are parallel.
+4. The distances should match within measurement precision. Use two distinct points on the same side of the reference line.
 5. Equal corresponding angles are a parallel-line test.
 6. The map should show two roads that do not meet and remain the same distance apart.
 
@@ -258,7 +258,7 @@ After constructing a parallel line, check one of these:
 
 - corresponding angles are equal
 - alternate interior angles are equal
-- perpendicular distances between the lines match in two places
+- two distinct points on one line lie on the same side of the other line and have equal perpendicular distances from it
 - a set square edge was slid without rotation
 
 ## Self-Explanation Prompts
@@ -309,4 +309,4 @@ Check each statement when it is true for you.
 
 ## Final Summary
 
-To construct a parallel line through a point, keep the new line in the same direction as the original line. You can do this by copying a corresponding angle, sliding a set square without rotation, or using a protractor carefully. A strong construction ends with verification: equal corresponding angles or equal perpendicular distances show that the lines are parallel.
+To construct a parallel line through a point, keep the new line in the same direction as the original line. You can do this by copying a corresponding angle, sliding a set square without rotation, or using a protractor carefully. A strong construction ends with verification: equal corresponding angles show the lines are parallel. So do equal perpendicular distances from two distinct points on the same side of the reference line.

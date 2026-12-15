@@ -11,7 +11,7 @@
     <circle cx="315" cy="230" r="8" fill="#dc2626"/>
     <circle cx="180" cy="95" r="6" fill="#0f172a"/>
     <circle cx="585" cy="230" r="6" fill="#0f172a"/>
-    <path d="M350 230 A35 35 0 0 0 340 205" fill="none" stroke="#dc2626" stroke-width="4"/>
+    <path d="M350 230 A35 35 0 0 0 290.25 205.25" fill="none" stroke="#dc2626" stroke-width="4"/>
     <text x="165" y="86" font-size="22" font-weight="700">A</text>
     <text x="305" y="263" font-size="22" font-weight="700">B</text>
     <text x="595" y="237" font-size="22" font-weight="700">C</text>

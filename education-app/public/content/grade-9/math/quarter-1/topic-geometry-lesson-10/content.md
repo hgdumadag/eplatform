@@ -296,7 +296,7 @@ Example answer:
 
 > [!WARNING] Same-Side Interior Angles Are Not Equal
 >
-> Same-side interior angles formed by parallel lines are supplementary, not congruent. They add to $180^\circ$.
+> Same-side interior angles formed by parallel lines are supplementary; they are congruent only when both are right angles. They add to $180^\circ$.
 
 > [!WARNING] Perpendicular Does Not Mean Vertical on the Page
 >
@@ -312,7 +312,7 @@ A student creates a map with roads $m \parallel n$ and transversal $t$. The stud
 
 What is the mistake?
 
-**Reveal after thinking:** Same-side interior angles are supplementary, not congruent. If one same-side interior angle is $70^\circ$, the other is $110^\circ$ because $180 - 70 = 110$.
+**Reveal after thinking:** Same-side interior angles are supplementary when the lines are parallel. They do not have to be congruent. If one same-side interior angle is $70^\circ$, the other is $110^\circ$ because $180 - 70 = 110$.
 
 Corrected statement:
 

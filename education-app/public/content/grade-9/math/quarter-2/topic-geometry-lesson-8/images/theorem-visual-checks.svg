@@ -12,6 +12,7 @@
     <polyline points="225,207 243,207 243,225" fill="none" stroke="#455a64" stroke-width="2"/>
     <path d="M118 180 l10 -10" stroke="#c26a00" stroke-width="4"/>
     <path d="M263 180 l10 -10" stroke="#c26a00" stroke-width="4"/>
+    <path d="M72 175 h16 M72 183 h16 M217 175 h16 M217 183 h16" stroke="#355a9f" stroke-width="3"/>
     <text x="95" y="248" font-size="14">hypotenuse + leg</text>
 
     <rect x="420" y="75" width="320" height="185" rx="10" fill="#ffffff" stroke="#c9d7e6"/>

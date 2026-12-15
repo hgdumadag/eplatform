@@ -8,7 +8,7 @@
     <line x1="300" y1="240" x2="565" y2="240" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
     <polygon points="185,105 202,112 192,124" fill="#2563eb"/>
     <polygon points="565,240 547,230 547,250" fill="#2563eb"/>
-    <path d="M342 240 A42 42 0 0 0 327 208" fill="none" stroke="#dc2626" stroke-width="4"/>
+    <path d="M342 240 A42 42 0 0 0 272.75 208.04" fill="none" stroke="#dc2626" stroke-width="4"/>
     <circle cx="300" cy="240" r="8" fill="#dc2626"/>
     <circle cx="185" cy="105" r="7" fill="#0f172a"/>
     <circle cx="565" cy="240" r="7" fill="#0f172a"/>

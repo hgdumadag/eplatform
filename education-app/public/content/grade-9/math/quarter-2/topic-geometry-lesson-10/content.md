@@ -183,7 +183,7 @@ $$\angle C \cong \angle F$$
 
 ![Worked SAS congruence proof diagram](images/worked-congruence-proof.svg)
 
-Given:
+Given: Lines $AC$ and $BD$ intersect at $E$.
 
 - $\overline{AE} \cong \overline{CE}$
 - $\overline{BE} \cong \overline{DE}$
@@ -232,7 +232,7 @@ You know $\overline{AB} \cong \overline{DE}$, $\angle B \cong \angle E$, and $\o
 
 ### Problem 3: Add the Vertical Angle Step
 
-Two triangles cross at point $M$. You need to prove $\angle AMB \cong \angle DMC$. What reason should you use?
+Lines $AD$ and $BC$ intersect at point $M$. You need to prove $\angle AMB \cong \angle DMC$. What reason should you use?
 
 **Hint 1:** The angles are opposite each other where lines intersect.  
 **Hint 2:** This is a theorem about vertical angles.  

@@ -206,7 +206,7 @@ Use this checklist before choosing an answer:
 - Did you match corresponding sides correctly?
 - Did you simplify every ratio?
 - For SSS, do all three ratios match?
-- For SAS, do exactly two side ratios match?
+- For SAS, are two pairs of corresponding sides proportional?
 - For SAS, is the angle congruent and included between those two sides?
 - If any required evidence is missing, did you avoid choosing a theorem too quickly?
 

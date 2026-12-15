@@ -239,7 +239,7 @@ Try these before checking the answers.
 
 1. In parallelogram $ABCD$, if $AB = 11$, what is $CD$?
 2. If one angle of a parallelogram is $80^\circ$, what is the measure of a consecutive angle?
-3. If diagonals intersect at $E$ and $BE = 9$, what is $ED$?
+3. The diagonals of parallelogram $ABCD$ intersect at $E$. If $BE = 9$, what is $ED$?
 4. A parallelogram has base $15$ m and height $6$ m. What is its area?
 
 **Answers:** $11$; $100^\circ$; $9$; $90$ square meters.

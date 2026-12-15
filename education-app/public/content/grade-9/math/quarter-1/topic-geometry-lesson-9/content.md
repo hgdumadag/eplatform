@@ -204,7 +204,7 @@ Solve these on paper. For each item, write at least one reason.
 1. Parallel lines are cut by a transversal. Corresponding angles $\angle 1$ and $\angle 2$ are shown. If $m\angle 1 = 63^\circ$, find $m\angle 2$.
 2. $\angle 2$ and $\angle 3$ form a linear pair. If $m\angle 2 = 63^\circ$, find $m\angle 3$.
 3. Vertical angles $\angle 4$ and $\angle 5$ are formed by intersecting lines. If $m\angle 4 = 117^\circ$, find $m\angle 5$.
-4. Same-side interior angles have measures $4x^\circ$ and $100^\circ$. Find $x$.
+4. Two parallel lines are cut by a transversal. A pair of same-side interior angles has measures $4x^\circ$ and $100^\circ$. Find $x$.
 5. A perpendicular intersection is split by a ray into angles of $2x^\circ$ and $34^\circ$. Find $x$.
 6. In a diagram with parallel lines, an alternate interior angle measures $71^\circ$. Its adjacent linear-pair angle at the other intersection is labeled $y^\circ$. Find $y$.
 7. A city map has two parallel roads crossed by a diagonal road. One acute angle is $48^\circ$. A perpendicular road intersects one parallel road nearby. Name one angle that must be $90^\circ$ and one angle that must be $48^\circ$.
@@ -281,7 +281,7 @@ Two parallel lines are cut by a transversal. A second line is perpendicular to t
 
 1. Find the corresponding acute angle at the lower parallel line.
 2. Find its adjacent obtuse angle.
-3. Find the angle between the transversal and the perpendicular line on the same side as the acute angle.
+3. Find the smaller angle formed by the transversal and the perpendicular line.
 
 <details>
 <summary>Hint</summary>
@@ -315,4 +315,4 @@ Check each statement when you can do it without guessing.
 
 ## Final Summary
 
-Mixed parallel and perpendicular problems are solved by building a chain. First mark certain facts such as $90^\circ$ angles and given measures. Then use the correct relationship: equal for vertical, corresponding, and alternate interior angles; supplementary for linear pairs and same-side interior angles; $90^\circ$ for perpendicular lines. The strongest solutions show both the measure and the reason.
+Mixed parallel and perpendicular problems are solved by building a chain. First mark certain facts such as $90^\circ$ angles and given measures. Then use the correct relationship: equal for vertical angles and, when crossed lines are parallel, for corresponding and alternate interior angles; supplementary for linear pairs and, when crossed lines are parallel, for same-side interior angles; $90^\circ$ for perpendicular lines. The strongest solutions show both the measure and the reason.

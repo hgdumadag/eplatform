@@ -48,7 +48,7 @@ A picture can suggest a classification, but a formal classification needs **evid
 | Rhombus | A parallelogram with four congruent sides |
 | Square | A parallelogram with four right angles and four congruent sides |
 | Trapezoid | A quadrilateral with at least one pair of parallel sides |
-| Kite | A quadrilateral with two distinct pairs of adjacent congruent sides |
+| Kite | A quadrilateral with two disjoint pairs of adjacent congruent sides, with the pairs having different lengths |
 | Adjacent sides | Sides that share a vertex |
 | Opposite sides | Sides that do not share a vertex |
 | Diagonal | A segment that connects non-adjacent vertices |
@@ -88,7 +88,7 @@ Use the marks, measurements, or statements given in the diagram.
 | Four congruent sides | Rhombus, and also parallelogram |
 | Four right angles and four congruent sides | Square, rectangle, rhombus, parallelogram |
 | Exactly one pair of parallel sides | Trapezoid, but not parallelogram |
-| Two distinct pairs of adjacent congruent sides | Kite |
+| Two disjoint pairs of adjacent congruent sides, with the pairs having different lengths | Kite |
 
 ### 2. Use the Most Specific Name When Asked
 
@@ -117,7 +117,7 @@ A tilted rectangle is still a rectangle if it has four right angles. A diamond-l
 | Rhombus | Parallelogram plus four congruent sides |
 | Square | Rectangle and rhombus properties together |
 | Trapezoid | At least one pair of parallel sides |
-| Kite | Two distinct pairs of adjacent congruent sides |
+| Kite | Two disjoint pairs of adjacent congruent sides, with the pairs having different lengths |
 
 > [!WARNING] Common Trap
 >
@@ -202,7 +202,7 @@ Classify each quadrilateral using the most specific name that is guaranteed.
 2. Four right angles, but side lengths are not marked equal.
 3. Four congruent sides, but no right angles are marked.
 4. Exactly one pair of parallel sides.
-5. Two distinct pairs of adjacent congruent sides.
+5. Two disjoint pairs of adjacent congruent sides, with the pairs having different lengths.
 6. Four right angles and four congruent sides.
 7. A figure looks like a rectangle, but the only given information is that it has four sides.
 8. A quadrilateral has diagonals that bisect each other, but no angle or side marks are given.
@@ -216,7 +216,7 @@ Classify each quadrilateral using the most specific name that is guaranteed.
 5. Kite. Adjacent congruent side pairs are the defining feature.
 6. Square. It has both rectangle and rhombus properties.
 7. Quadrilateral only. Appearance is not evidence.
-8. Parallelogram. Diagonals that bisect each other are a parallelogram property.
+8. Parallelogram. By the converse of the diagonal-bisection theorem, a quadrilateral whose diagonals bisect each other is a parallelogram.
 
 ---
 
@@ -263,7 +263,7 @@ Try answering these out loud or in writing.
 
 1. A square has four right angles, so it satisfies the definition of rectangle.
 2. A rectangle does not need four congruent sides.
-3. Two distinct pairs of adjacent congruent sides prove a kite.
+3. Two disjoint pairs of adjacent congruent sides, with the pairs having different lengths prove a kite.
 4. A drawing may not be accurate; marks and given statements are the evidence.
 5. Start with all guaranteed properties, then choose the narrowest definition those properties satisfy.
 

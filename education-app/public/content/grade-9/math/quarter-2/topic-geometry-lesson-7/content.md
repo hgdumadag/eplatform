@@ -24,7 +24,7 @@ Before reading, check that you can:
 
 > [!CHECK] Pre-Check
 >
-> 1. In $\\triangle ABC \\cong \\triangle DEF$, which vertex corresponds to $B$?
+> 1. In $\triangle ABC \cong \triangle DEF$, which vertex corresponds to $B$?
 > 2. What does one tick mark on two different sides usually mean?
 > 3. In a right triangle, what is the hypotenuse?
 >
@@ -75,9 +75,9 @@ Use this decision chart whenever you inspect a marked diagram.
 
 If all three pairs of corresponding sides are congruent, then the triangles are congruent by SSS.
 
-Example: If $AB \\cong DE$, $BC \\cong EF$, and $AC \\cong DF$, then:
+Example: If $AB \cong DE$, $BC \cong EF$, and $AC \cong DF$, then:
 
-$$\\triangle ABC \\cong \\triangle DEF \\text{ by SSS}$$
+$$\triangle ABC \cong \triangle DEF \text{ by SSS}$$
 
 ### 2. SAS: Two Sides and the Included Angle
 
@@ -132,7 +132,7 @@ Do not use HL if you do not know both triangles are right triangles.
 
 ## Worked Example
 
-Given $AB \\cong DE$, $AC \\cong DF$, and $\\angle A \\cong \\angle D$. Decide whether the triangles are congruent.
+Given $AB \cong DE$, $AC \cong DF$, and $\angle A \cong \angle D$. Decide whether the triangles are congruent.
 
 ![Marked triangle comparison showing corresponding parts and vertex order](images/marked-triangle-comparison.svg)
 
@@ -140,16 +140,16 @@ Given $AB \\cong DE$, $AC \\cong DF$, and $\\angle A \\cong \\angle D$. Decide w
 There are two side pairs and one angle pair.
 
 **Step 2: Check the position.**  
-$\\angle A$ is between $\\overline{AB}$ and $\\overline{AC}$. $\\angle D$ is between $\\overline{DE}$ and $\\overline{DF}$.
+$\angle A$ is between $\overline{AB}$ and $\overline{AC}$. $\angle D$ is between $\overline{DE}$ and $\overline{DF}$.
 
 **Step 3: Choose the reason.**  
 This is SAS.
 
-**Answer:** $\\triangle ABC \\cong \\triangle DEF$ by SAS.
+**Answer:** $\triangle ABC \cong \triangle DEF$ by SAS.
 
 > [!CHECK] Try It
 >
-> If $\\angle G \\cong \\angle J$, $\\angle H \\cong \\angle K$, and $GI \\cong JL$, is the reason ASA or AAS?
+> If $\angle G \cong \angle J$, $\angle H \cong \angle K$, and $GI \cong JL$, is the reason ASA or AAS?
 >
 > Answer: AAS, because the side is not between the two marked angles.
 
@@ -226,18 +226,18 @@ Answer these in your own words before opening the practice exam.
 1. How can you tell whether an angle is included between two sides?
 2. Why does AAA fail to prove congruence?
 3. What two facts must be checked before using HL?
-4. Why is the vertex order important in $\\triangle ABC \\cong \\triangle DEF$?
+4. Why is the vertex order important in $\triangle ABC \cong \triangle DEF$?
 
 **Sample responses:** The included angle touches both marked sides. AAA gives the same shape but not necessarily the same size. HL needs right triangles plus hypotenuse and leg evidence. Vertex order tells which parts correspond.
 
 ## Extension Challenge
 
-Two triangles have $\\angle A \\cong \\angle D$, $\\angle B \\cong \\angle E$, and $AC \\cong DF$. A classmate says the triangles are congruent by ASA.
+Two triangles have $\angle A \cong \angle D$, $\angle B \cong \angle E$, and $AC \cong DF$. A classmate says the triangles are congruent by ASA.
 
 Is the classmate correct?
 
-**Hint:** In $\\triangle ABC$, side $AC$ is not between $\\angle A$ and $\\angle B$.  
-**Solution:** The triangles may be congruent, but the reason is AAS, not ASA.
+**Hint:** In $\triangle ABC$, side $AC$ is not between $\angle A$ and $\angle B$.
+**Solution:** The triangles are congruent by AAS, not ASA.
 
 ## Mastery Checklist
 

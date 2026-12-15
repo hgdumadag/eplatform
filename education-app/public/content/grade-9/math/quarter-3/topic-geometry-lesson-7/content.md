@@ -22,6 +22,8 @@ Answer these before studying the examples.
 2. If a square has side length 5, what expression represents its diagonal by the Pythagorean Theorem?
 3. Is the hypotenuse of a right triangle longer or shorter than each leg?
 
+**Quick Recall answers:** The legs have equal lengths. The diagonal is $\sqrt{5^2+5^2}=5\sqrt{2}$. The hypotenuse is longer than either leg.
+
 > [!TARGET] Target Skill
 >
 > When a 45-45-90 triangle gives one side, find the other sides using the ratio leg : leg : hypotenuse = x : x : x sqrt(2).

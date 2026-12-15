@@ -52,10 +52,10 @@ Those observations lead to two important quadrilaterals: **trapezoids** and **ki
 | --- | --- |
 | Trapezoid | A quadrilateral with at least one pair of parallel sides |
 | Bases | The parallel sides of a trapezoid |
-| Legs | The non-parallel sides of a trapezoid |
+| Legs | The two sides that are not the chosen bases |
 | Median or midsegment | A segment joining the midpoints of the legs of a trapezoid |
-| Isosceles trapezoid | A trapezoid whose legs are congruent |
-| Kite | A quadrilateral with two distinct pairs of adjacent congruent sides |
+| Isosceles trapezoid | A trapezoid with congruent angles on each chosen base |
+| Kite | A quadrilateral with two disjoint pairs of adjacent congruent sides, with different lengths for the two pairs |
 | Diagonal | A segment joining non-adjacent vertices |
 | Symmetry diagonal | In a kite, the diagonal through the vertices where the equal sides meet |
 
@@ -83,7 +83,7 @@ This means the median is the average of the two bases.
 
 ### 1. Trapezoids: Bases, Legs, and Median
 
-In a trapezoid, the parallel sides are called **bases**. The other two sides are called **legs**.
+In a trapezoid, the parallel sides are called **bases**. For the chosen pair of bases, the other two sides are called **legs**. With exactly one parallel pair, these legs are not parallel.
 
 If the bases measure $10$ cm and $18$ cm, then the median measures:
 
@@ -99,11 +99,11 @@ $$b = 22$$
 
 > [!TIP] Median Shortcut
 >
-> The trapezoid median is halfway between the two base lengths. It is not found by adding the legs.
+> A diagonal explains why: the line through the two leg midpoints meets the diagonal at its midpoint. By the triangle midsegment theorem, the two pieces of the median are half the two base lengths, so the whole median is the average of the two bases.
 
 ### 2. Isosceles Trapezoids
 
-An isosceles trapezoid has congruent legs. That one condition creates several useful relationships.
+For exactly one pair of parallel sides, congruent legs are equivalent to congruent angles on each base. Do not apply this leg test to an oblique parallelogram. Rectangles satisfy the base-angle and diagonal properties under the inclusive convention.
 
 ![Isosceles trapezoid showing congruent legs, congruent base angles, and congruent diagonals](images/isosceles-trapezoid-properties.svg)
 
@@ -117,7 +117,7 @@ For example, if the lower-left base angle is $68^\circ$, then the lower-right ba
 
 ### 3. Kites: Adjacent Equal Sides and Perpendicular Diagonals
 
-A kite has two pairs of adjacent congruent sides. The equal sides touch each other.
+Here, a kite has two disjoint pairs of adjacent congruent sides, with different lengths for the two pairs. The equal sides touch each other.
 
 ![Kite diagram showing adjacent congruent sides, perpendicular diagonals, and the symmetry diagonal](images/kite-parts-and-diagonals.svg)
 
@@ -140,7 +140,7 @@ Important kite properties:
 | --- | --- | --- |
 | Trapezoid | Bases are parallel | Identify the bases before using formulas |
 | Trapezoid | Median joins midpoint of legs | $\text{median} = \dfrac{b_1 + b_2}{2}$ |
-| Isosceles trapezoid | Legs are congruent | Set leg lengths equal |
+| Isosceles trapezoid with exactly one parallel pair | Legs are congruent | Set leg lengths equal |
 | Isosceles trapezoid | Base angles are congruent | Set matching base angles equal |
 | Isosceles trapezoid | Diagonals are congruent | Set diagonal expressions equal |
 | Kite | Adjacent pairs of sides are congruent | Match touching equal sides |
@@ -246,14 +246,14 @@ Solve these on paper.
 
 ## Answer Key with Explanations
 
-1. The bases are the parallel sides; the legs are the non-parallel sides.
+1. The bases are the parallel sides; the legs are the other two sides once the bases are chosen.
 2. $13$ cm, because $(7 + 19)/2 = 13$.
 3. $18$ cm, because $14 = (10 + b)/2$, so $28 = 10 + b$.
 4. $112^\circ$, because base angles in an isosceles trapezoid are congruent.
 5. $x = 11$, because $3x + 2 = 35$.
 6. $x = 8$, because adjacent congruent sides are equal: $2x + 1 = 17$.
 7. $12$ cm, because $6 + 6 = 12$.
-8. A trapezoid only needs a pair of parallel sides. It is isosceles only when its legs are congruent.
+8. A trapezoid only needs a pair of parallel sides. For exactly one parallel pair, equal legs make it isosceles; equal legs alone do not settle the inclusive case.
 
 ---
 

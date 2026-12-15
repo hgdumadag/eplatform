@@ -155,6 +155,8 @@ Examples:
 
 ![Worked missing-angle example with a linear pair and vertical angles](images/worked-missing-angle.svg)
 
+*Diagram is schematic; use the labeled measurements.*
+
 Lines $AC$ and $DE$ intersect at $B$. Suppose $m\angle ABD = 128^\circ$. Find $m\angle DBC$ and $m\angle CBE$.
 
 **Step 1: Find the linear pair.**  
@@ -272,6 +274,8 @@ Solve these on paper.
 ## Error Analysis
 
 ![Error analysis showing a mistaken linear pair equation](images/error-analysis-angle-pairs.svg)
+
+*Diagram is schematic; use the labeled measurements.*
 
 A student sees a linear pair with angles $(x + 25)^\circ$ and $80^\circ$ and writes:
 

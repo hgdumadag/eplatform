@@ -22,6 +22,8 @@ Before starting, answer these mentally.
 3. If a side has length $x$, what is double that length?
 4. Which is larger: $x$ or $x\sqrt{3}$ when $x>0$?
 
+**Quick Recall answers:** $60^\circ$ each; the side opposite $90^\circ$; $2x$; $x\sqrt{3}$.
+
 > [!TARGET] Target Skill
 >
 > For each 30-60-90 triangle, identify the short leg first. Then use $x : x\sqrt{3} : 2x$ to find missing sides and angles.

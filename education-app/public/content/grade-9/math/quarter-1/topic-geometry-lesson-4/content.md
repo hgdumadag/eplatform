@@ -100,9 +100,9 @@ With a protractor:
 
 With a set square:
 
-1. Place one side of the set square along line $\ell$.
+1. Place one of the two sides that form the set square’s right angle along line $\ell$.
 2. Slide the set square until its right-angle corner reaches $P$.
-3. Draw along the side that passes through $P$.
+3. Draw along the other side of the right angle, which passes through $P$.
 4. Check that the new line forms a right angle with $\ell$.
 
 ### 3. Constructing From a Point Off a Line
@@ -113,8 +113,8 @@ Suppose point $Q$ is not on line $\ell$. You need to draw the perpendicular from
 
 With a set square:
 
-1. Place one side of the set square along line $\ell$.
-2. Slide it along $\ell$ until another side passes through point $Q$.
+1. Place one of the two sides that form the set square’s right angle along line $\ell$.
+2. Slide it along $\ell$ until the other side of the right angle passes through point $Q$.
 3. Draw the line through $Q$ down to $\ell$.
 4. Label the meeting point $F$. This is the foot of the perpendicular.
 5. Write $QF \perp \ell$.
@@ -197,7 +197,7 @@ Point $S$ is above line $\ell$. You slide a set square along $\ell$ until one si
 1. What angle measure proves two intersecting lines are perpendicular?
 2. Write the symbol used for "is perpendicular to."
 3. A student draws a line through point $P$ but the angle measures $88^\circ$. Is the construction precise enough?
-4. If $\overline{QF} \perp \ell$, what should $m\angle QF\ell$ be?
+4. If $\overline{QF} \perp \ell$ and $R$ is a point on $\ell$ distinct from $F$, what should $m\angle QFR$ be?
 
 **Mini-Quiz Answers**
 
@@ -255,6 +255,8 @@ Complete these on paper with a ruler, straightedge, protractor, or set square.
 ## Error Analysis
 
 ![Error analysis showing a line drawn through the wrong point and forming an 86-degree angle](images/error-analysis-perpendicular.svg)
+
+*Diagram is schematic; use the labeled measurements.*
 
 A student was asked to construct a perpendicular through point $P$ on line $\ell$. The student drew a line near $P$, and the angle measured $86^\circ$.
 

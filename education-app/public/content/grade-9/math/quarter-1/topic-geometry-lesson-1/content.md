@@ -128,7 +128,7 @@ Example: $\overline{AB}$ starts at $A$ and ends at $B$.
 
 A **ray** has one endpoint and continues forever in one direction.
 
-Example: $\overrightarrow{AB}$ starts at $A$ and goes through $B$. The order matters. $\overrightarrow{AB}$ and $\overrightarrow{BA}$ usually point in opposite directions.
+Example: $\overrightarrow{AB}$ starts at $A$ and goes through $B$. The order matters. $\overrightarrow{AB}$ and $\overrightarrow{BA}$ have distinct endpoints and extend in opposite directions.
 
 ### 5. Angles
 
@@ -218,7 +218,7 @@ Use these as a quick self-check before moving to the exams.
 1. Point, line, and plane.
 2. $\overline{AB}$ is a segment with endpoints; $\overleftrightarrow{AB}$ is a full line extending both ways.
 3. $E$.
-4. Usually no. The first letter names the endpoint, so the rays start from different points.
+4. No, for distinct points $A$ and $B$. The first letter names the endpoint, so the rays start from different points.
 
 ---
 

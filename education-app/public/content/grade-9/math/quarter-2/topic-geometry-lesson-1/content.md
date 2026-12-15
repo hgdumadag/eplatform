@@ -138,8 +138,8 @@ In the diagram, lines $m$ and $n$ are cut by transversal $t$. One corresponding 
 
 **Complete angle statements:**
 
-- $m\angle 1 = m\angle 2 = 64^\circ$, so $m \parallel n$.
-- $m\angle 3 = 90^\circ$, so $r \perp s$.
+- The corresponding angles marked $64^\circ$ are congruent, so $m \parallel n$.
+- The marked angle measures $90^\circ$, so $r \perp s$.
 
 ---
 
