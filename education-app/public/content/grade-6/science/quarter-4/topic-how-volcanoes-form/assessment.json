@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q4-topic-how-volcanoes-form-assessment",
+  "examType": "assessment",
+  "title": "How Do Volcanoes Form? Assessment",
+  "description": "Apply what you learned to new situations, compare evidence, and choose explanations.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A class draws a slab going down and a second arrow from the hot rock above it up to the summit. What does the upward arrow best show?",
+      "explanation": "The two arrows represent different motions. The slab sinks, while some magma rises.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The river pushing the mountain up",
+        "Magma rising toward a vent",
+        "The plate turning over in the ocean",
+        "Underground ash falling through air"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A cut exposes four separate flow layers with soil between some of them. What is the best first explanation?",
+      "explanation": "Separate flows with soil between them fit growth with gaps.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Every layer came from the same day",
+        "The cone grew to its current size in one moment",
+        "Several deposits built up over time, with pauses between some flows",
+        "Soil proves no lava was ever present"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Magma cools before it can reach an opening. What can it leave behind?",
+      "explanation": "Magma can harden below ground instead of erupting.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Ash spread across the sky",
+        "Solid rock underground without an eruption at that spot",
+        "A fresh surface lava flow at that spot",
+        "A new ocean plate on top"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A sketch shows a gap in the side of a cone with a new flow attached to it. Which conclusion fits?",
+      "explanation": "A volcano can release material through an opening on its flank.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The side flow formed without melted rock",
+        "All lava must still come from the top",
+        "The volcano can have a side vent",
+        "The side gap proves the cone is not volcanic"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "Model A shows short deposits near a vent. Model B shows long flows reaching outward. Which result follows?",
+      "explanation": "Flows that reach farther add material across a wider base.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Model B cannot leave solid layers",
+        "Both must have identical shapes",
+        "Model A must cover a wider area",
+        "Model B more readily builds a broad base"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "You find a wide hollow and a report that a large amount of magma escaped. What process could explain the shape?",
+      "explanation": "Loss of support can let the ground above drop and leave a hollow.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Ground above the magma dropped as support was lost",
+        "The ocean plate stopped moving instantly",
+        "The entire hillside moved upward as one solid block",
+        "Ash filled and raised the hollow's floor to the rim"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A drawing shows a complete plate melting to make one volcano. How would you correct it?",
+      "explanation": "Water from the plate can help melt nearby hot rock without melting the plate itself.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Show some melt forming in hot rock above the sinking plate",
+        "Show the whole upper plate turning into lava too",
+        "Show ash changing into the lower plate",
+        "Remove the water and show magma coming from the ocean"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Two cone-shaped hills look alike. Which evidence would best support a volcanic origin for one?",
+      "explanation": "Rock layers and an opening together support a volcanic process.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Its higher number of trees",
+        "Mapped lava and fragment layers leading back to an opening",
+        "Its shape seen from just one road",
+        "A matching shade of green grass"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A model says rain alone built a new lava layer. Which detail makes that explanation fail?",
+      "explanation": "A lava layer forms when molten rock cools, not when rain simply deposits sediment.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Rain always flows toward the slope",
+        "The drawing has a blue river",
+        "The layer is below the next layer",
+        "The layer is hardened rock from melted material, not just rain deposits"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "An island volcano is near a sinking plate. Which sequence best fits the lesson?",
+      "explanation": "Subduction can help create magma, and rising magma can reach a vent.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Water is released, hot rock partly melts, and some magma rises",
+        "Ash melts in the clouds, then pulls a plate down",
+        "Magma cools in the ocean, then becomes a plate and rises",
+        "A vent forms first and then pushes both plates away"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A volcano has not produced a cone in your diagram. What should you fix about the claim that it cannot be a volcano?",
+      "explanation": "Different volcanic processes can leave very different landforms.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Erase it unless you can add a perfect cone",
+        "Call it safe because its slopes are wide",
+        "Assume it has never released magma",
+        "Use deposits and evidence of vents, not one required shape"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "One model shows where magma forms but not what reaches the air. Which addition best explains land growth?",
+      "explanation": "Adding the vent and deposits shows how material leaves and builds the surface.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A second line for sea level only",
+        "An arrow going down from the cloud to the plate",
+        "A vent with layers of hardened flow and fragments around it",
+        "A compass without a flow path"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

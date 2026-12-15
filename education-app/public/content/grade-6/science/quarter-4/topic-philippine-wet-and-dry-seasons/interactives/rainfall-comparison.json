@@ -1,0 +1,50 @@
+{
+  "id": "grade-6-science-q4-topic-philippine-wet-and-dry-seasons-rainfall-comparison",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "table-explorer",
+  "title": "Rainfall Comparison Lab",
+  "prompt": "Sort by rainfall at each site. Do the same months come first? Identify each station’s driest month among the four shown.",
+  "props": {
+    "initialSortKey": "month",
+    "columns": [
+      {
+        "key": "month",
+        "label": "Month"
+      },
+      {
+        "key": "west",
+        "label": "West coast (mm)"
+      },
+      {
+        "key": "east",
+        "label": "East coast (mm)"
+      }
+    ],
+    "rows": [
+      {
+        "month": "January",
+        "west": 40,
+        "east": 300
+      },
+      {
+        "month": "April",
+        "west": 35,
+        "east": 135
+      },
+      {
+        "month": "July",
+        "west": 280,
+        "east": 160
+      },
+      {
+        "month": "October",
+        "west": 190,
+        "east": 245
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "| Month | West coast (mm) | East coast (mm) |\n| --- | ---: | ---: |\n| January | 40 | 300 |\n| April | 35 | 135 |\n| July | 280 | 160 |\n| October | 190 | 245 |"
+  }
+}

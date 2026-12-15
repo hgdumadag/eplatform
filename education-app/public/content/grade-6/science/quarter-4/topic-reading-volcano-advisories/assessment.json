@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q4-topic-reading-volcano-advisories-assessment",
+  "examType": "assessment",
+  "title": "Volcano Alert! Reading PHIVOLCS Advisories and Knowing What to Do Assessment",
+  "description": "Apply what you learned to new situations, compare evidence, and choose explanations.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "A screenshot says a park is open at 7 a.m. A verified local notice closes it at 10 a.m. What is the safe decision at 11 a.m.?",
+      "explanation": "The newer verified restriction applies to that time and place.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Ask a friend to test the park first",
+        "Enter because the first notice was true earlier",
+        "Stay out and follow the current local notice",
+        "Enter if no ash is visible"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "An official bulletin limits entry near a summit. A local notice also closes a bridge outside the summit area. What should a family do?",
+      "explanation": "Local instructions can add route restrictions without changing the volcano bulletin.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Respect both restrictions and use approved guidance",
+        "Ignore the bridge closure because it is farther away",
+        "Use the closed bridge unless the summit is visible",
+        "Assume the two notices cancel out"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Two different volcanoes have the same alert number. What should a student check before comparing them?",
+      "explanation": "Interpret an alert for the specific volcano and affected locations.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only the higher mountain's social media photo",
+        "Only which number appeared first in chat",
+        "Nothing, because their restrictions must match",
+        "Each named volcano's scheme and bulletin wording"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "A post says “ash possible” and does not tell people to leave. Which summary is accurate?",
+      "explanation": "Distinguish a listed hazard from an instruction.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It tells all residents to leave at once",
+        "The notice mentions possible ash; it does not itself order an evacuation",
+        "The notice guarantees no ash",
+        "Everyone has already been evacuated"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A friend wants proof that a marked bridge is closed. What should you suggest?",
+      "explanation": "You can verify information without entering a restricted area.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Walk onto the bridge and take a photo",
+        "Check the verified notice without approaching the bridge",
+        "Use any route suggested by an old map",
+        "Send a child ahead to look"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Which message can you act on first if a trusted adult asks you to check directions?",
+      "explanation": "A useful instruction is current, verified, place-specific, and clear.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "An unsigned screenshot titled “New instructions”",
+        "An old map with an undated handwritten arrow",
+        "A verified local update with today's time, the right community, and an approved route",
+        "A post about a different volcano"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A route advisory names Riverside, but you live in East Hill. What is the best first check?",
+      "explanation": "Identify who a notice covers before applying its instructions.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "See whether the official notices name East Hill or its route",
+        "Tell East Hill to head toward Riverside without checking",
+        "Ignore all notices because the names differ",
+        "Assume every instruction for Riverside automatically applies"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "An official notice says the alert level is unchanged but adds a no-entry area. What changed?",
+      "explanation": "The instruction section can change without a change in the headline number.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The earlier closed area is now open",
+        "Nothing at all changed",
+        "The volcano changed its name only",
+        "A restriction changed even though the number did not"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "Your area is told by officials to shelter indoors during ashfall. What action fits the notice?",
+      "explanation": "Follow the verified direction for your location rather than testing the hazard yourself.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Walk outside to decide if the ash is real",
+        "Leave for an unapproved route without telling anyone",
+        "Stay indoors with a trusted adult and follow official updates",
+        "Use a class activity map as a better authority"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Which detail is most useful in a brief message about an announced closure?",
+      "explanation": "Include the details that let the recipient verify and act safely.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A predicted hour with no source",
+        "A stranger's view of the route from last year",
+        "A claim that all volcanoes are equally dangerous",
+        "The closed place, issue time, and where to verify alternatives"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "Someone says a bulletin's alert number proves exactly when the volcano will erupt. What correction fits?",
+      "explanation": "Read the descriptive text and instructions; a level is not an exact timer.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only numbered bulletins can predict the exact minute",
+        "The level describes conditions, and it is not a countdown",
+        "The number shows how many hours remain",
+        "The number is only a page count"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "A family's current local notice directs them to leave by West Road. A class chart gives a sample route to the gym. What belongs in their real plan?",
+      "explanation": "A classroom example must never replace an official evacuation direction.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The live local instruction to use West Road",
+        "The class chart's gym route",
+        "Both routes in turns, even if one is closed",
+        "Neither, because the class chart is newer homework"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

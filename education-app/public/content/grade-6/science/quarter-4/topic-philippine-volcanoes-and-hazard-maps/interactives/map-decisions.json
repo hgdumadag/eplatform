@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q4-topic-philippine-volcanoes-and-hazard-maps-map-decisions",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "step-reveal",
+  "title": "Hazard Map Decision Lab",
+  "prompt": "Use the fictional Mount Sampaguita map. Predict what the legend says for each site before revealing the reasoning.",
+  "props": {
+    "steps": [
+      {
+        "title": "Start with Site P",
+        "content": "Which map symbol passes through P? Trace the channel back toward the volcano."
+      },
+      {
+        "title": "Check Site P",
+        "content": "P intersects the channel corridor. In this scenario a lahar can follow that path. P is not in the drawn ash sector."
+      },
+      {
+        "title": "Check Site Q",
+        "content": "Q is inside the downwind ash sector. Fine particles can reach it through the air even though it is not next to the water."
+      },
+      {
+        "title": "Check Site R and the limit",
+        "content": "R sits outside both shown zones. This does not settle real-world safety. Another scenario can change the ash pattern, and current notices may add restrictions."
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "**Start with Site P:** Which map symbol passes through P? Trace the channel back toward the volcano.\n\n**Check Site P:** P intersects the channel corridor. In this scenario a lahar can follow that path. P is not in the drawn ash sector.\n\n**Check Site Q:** Q is inside the downwind ash sector. Fine particles can reach it through the air even though it is not next to the water.\n\n**Check Site R and the limit:** R sits outside both shown zones. This does not settle real-world safety. Another scenario can change the ash pattern, and current notices may add restrictions."
+  }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Turn Earth Through One Day</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:12px;font:16px/1.5 system-ui,sans-serif;color:#152a44;background:#f1f6fd}main{max-width:560px;margin:auto}h2{margin:0;font-size:1.3rem}p{margin:.4rem 0 .8rem}.controls{display:flex;flex-wrap:wrap;gap:.5rem}button{min-height:44px;border:1px solid #6993b2;border-radius:8px;padding:6px 14px;font:inherit;background:#fff;color:#152a44;cursor:pointer}button[aria-pressed=true]{background:#154f80;color:#fff}button:focus-visible{outline:3px solid #cf6434;outline-offset:3px}svg{width:100%;max-height:270px;display:block}.result{padding:8px 12px;border-left:4px solid #1e6b9d;background:white;margin-top:4px}
+</style>
+<main>
+<h2>Turn Earth Through One Day</h2>
+<p>Keep the Sun fixed. Predict whether the marked town is moving into light or darkness. Then choose a position.</p>
+<div class="controls" aria-label="Choose local time in the model">
+<button type="button" data-state="0" aria-pressed="true">Sunrise</button><button type="button" data-state="1" aria-pressed="false">Midday</button><button type="button" data-state="2" aria-pressed="false">Sunset</button><button type="button" data-state="3" aria-pressed="false">Midnight</button>
+</div>
+<svg viewBox="0 0 400 255" role="img" aria-labelledby="t d" font-family="system-ui">
+<title id="t">Town on a turning Earth</title><desc id="d">A globe with its left half lit by the fixed Sun. The marker shows where the town is in the selected time position. The text below reports its position.</desc>
+<defs><marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#152a44"/></marker></defs>
+<path d="M25 98H141 M25 128H141 M25 158H141" stroke="#152a44" stroke-width="3" marker-end="url(#arr)"/>
+<text x="28" y="77" font-size="18" fill="#91400d">Sunlight</text>
+<circle cx="246" cy="126" r="82" fill="#152a44"/>
+<path d="M246 44 A82 82 0 0 0 246 208Z" fill="#ffe1a0"/>
+<circle cx="246" cy="126" r="82" fill="none" stroke="#152a44" stroke-width="3"/>
+<path d="M319 60 A97 97 0 0 0 266 31" fill="none" stroke="#152a44" stroke-width="3" marker-end="url(#arr)"/>
+<text x="211" y="132" font-size="16" text-anchor="middle" fill="#152a44">Day</text><text x="282" y="132" font-size="16" text-anchor="middle" fill="#fff">Night</text>
+<circle id="town" cx="246" cy="49" r="9" fill="#dc6536" stroke="#fff" stroke-width="3"/>
+<text x="246" y="242" text-anchor="middle" fill="#375577" font-size="16">View from above Earth's North Pole</text>
+</svg>
+<p id="result" class="result" aria-live="polite"></p>
+</main>
+<script>
+const buttons=[...document.querySelectorAll('button[data-state]')],town=document.getElementById('town'),out=document.getElementById('result');
+const times=[
+ [246,49,'Sunrise: The town turns into the lit side. The Sun comes into view.'],
+ [171,126,'Midday: The town faces toward the light. This is the middle of its daylight in the model.'],
+ [246,203,'Sunset: The town turns out of the lit side. The Sun slips below its horizon.'],
+ [321,126,'Midnight: The town faces away from the Sun and is in shadow.']
+];
+const msg=(type)=>parent.postMessage({type,height:Math.ceil(document.documentElement.getBoundingClientRect().height)},'*');
+function draw(i){const [x,y,copy]=times[i];town.setAttribute('cx',x);town.setAttribute('cy',y);out.textContent=copy;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));msg('resize')}
+buttons.forEach((b,i)=>b.addEventListener('click',()=>draw(i)));draw(0);msg('ready');window.addEventListener('resize',()=>msg('resize'));
+</script></html>

@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q4-topic-reading-volcano-advisories",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 4,
+  "topicName": "Volcano Alert! Reading PHIVOLCS Advisories and Knowing What to Do",
+  "description": "Grade 6 Science, Quarter 4, Lesson 5: Volcano Alert! Reading PHIVOLCS Advisories and Knowing What to Do.",
+  "learningObjectives": [
+    "Find the place, issue time, hazards, and directions in a volcano bulletin.",
+    "Distinguish an alert level, a mapped hazard, and a local instruction.",
+    "Use a sample notice to explain a safe next step."
+  ],
+  "estimatedDuration": 45,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 4",
+    "volcanoes"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/read-a-bulletin.svg"
+    ]
+  }
+}

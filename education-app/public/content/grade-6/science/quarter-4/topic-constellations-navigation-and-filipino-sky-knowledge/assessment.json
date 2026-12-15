@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q4-topic-constellations-navigation-and-filipino-sky-knowledge-assessment",
+  "examType": "assessment",
+  "title": "Reading the Sky: Constellations, Navigation, and Indigenous Filipino Knowledge Assessment",
+  "description": "Apply what you learned to new situations, compare evidence, and choose explanations.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "The brightest star a child sees is in the southeast. They call it Polaris. What is a better check?",
+      "explanation": "Polaris is a position clue, not a brightest-star rule.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Ignore the chart if the sky is clear",
+        "Always choose the brightest star regardless of direction",
+        "Find the pointer pattern and check the northern sky",
+        "Check only whether the star looks white"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "Two labels connect the Orion area to different pictures. What is the strongest explanation?",
+      "explanation": "People pick different shapes and meanings from the same view.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "One set of stars had to move that day",
+        "Only one group was looking at a real sky",
+        "Observers may draw different patterns from some of the same stars",
+        "All drawings must use the same lines"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "An early sky calendar uses the first clear sighting of a certain pattern each season. Why can that help?",
+      "explanation": "A repeating seasonal view can serve as a clue, even though viewing conditions vary.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The same stars must be in the same place at every hour",
+        "Stars use a different orbit every month to match the calendar",
+        "Earth's orbit makes some patterns return at similar times each year",
+        "Clouds guarantee the calendar is exact"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Which caption is best if no source identifies the exact stars in a pattern?",
+      "explanation": "State what the source supports and leave unknown details open.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "All stars in this region were used in the same outline",
+        "We know which dots every community used",
+        "My sketch proves all historical lines",
+        "The museum links the pattern to this region; the exact outline is not confirmed here"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A low cloud covers the northern horizon. What is a sound travel choice?",
+      "explanation": "Sky navigation needs visibility and a correct identification.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Use another reliable navigation method instead of guessing from a hidden star",
+        "Set off without any check because sky guides never fail",
+        "Name the brightest visible star Polaris anyway",
+        "Stare at the Sun to find the path"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "Two stars look like neighbours. Evidence shows one is much farther from Earth. What does the evidence support?",
+      "explanation": "A flat sky picture does not show depth.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "They line up close in our view without being close in space",
+        "They form one single star",
+        "The distances cannot differ when the points look close",
+        "They must be joined by a physical line"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A drawing shows the Dipper pointer stars and a line extended into the bowl. Which correction helps find Polaris?",
+      "explanation": "The edge pair points toward Polaris when extended outward in that order.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Use the Moon in place of both stars",
+        "Extend from Merak through Dubhe away from the bowl",
+        "Point from Polaris toward the centre of the bowl instead",
+        "Draw a line through the brightest star in the south"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "How could a student compare the museum account with a new family sketch fairly?",
+      "explanation": "Good attribution shows whose interpretation each image represents.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Label each source and distinguish a new drawing from recorded tradition",
+        "Copy the family sketch and call it a museum original",
+        "Remove names and say both are official maps",
+        "Say every family has the same story"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A student holds a chart upside down and says the Dipper has changed shape. What should the student do first?",
+      "explanation": "A new viewpoint or chart angle can change orientation without changing relative form.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Remove the stars that look tilted",
+        "Turn the chart to match the sky and compare relative spacing",
+        "Move each printed star until it fits a new shape",
+        "Assume each star moved in space that night"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Why might a compass and the direction below Polaris differ a little?",
+      "explanation": "True north and magnetic north are related but not identical everywhere.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Polaris always points directly south",
+        "A compass gives the exact time",
+        "Both point only toward the nearest building",
+        "The compass points to magnetic north; Polaris is close to true north"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "What makes a report respectful when describing past sky use?",
+      "explanation": "Specific, honest attribution avoids presenting many traditions as one.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Fill missing details with an unmarked invented story",
+        "Name the documented community or source and what the record actually says",
+        "Use an outside label to replace the documented local name",
+        "Give one name to all traditions to make the report shorter"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "A student wants to check whether one seasonal pattern is useful as a local marker. What plan is best?",
+      "explanation": "A repeated record can show a pattern while recording when it could not be seen.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Look one evening and claim it always works",
+        "Choose the brightest dot once and never check it again",
+        "Move to a different latitude every week without notes",
+        "Record marked observations by date and time over several months with notes on sky conditions"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

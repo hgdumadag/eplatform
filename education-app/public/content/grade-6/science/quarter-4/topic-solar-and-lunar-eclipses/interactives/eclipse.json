@@ -1,0 +1,15 @@
+{
+  "id": "grade-6-science-q4-topic-solar-and-lunar-eclipses-eclipse",
+  "version": "1.0",
+  "runtime": "sandbox-local",
+  "widget": "sandbox-host",
+  "title": "Eclipse Alignment Lab",
+  "prompt": "Try the solar and lunar models. Move the Moon and decide what makes a shadow miss.",
+  "props": {
+    "htmlPath": "../miniapps/eclipse.html",
+    "height": 500
+  },
+  "fallback": {
+    "markdown": "Use a lamp and two balls indoors. Solar model: Sun, Moon, Earth. Lunar model: Sun, Earth, Moon. Move the Moon above or below the line until the shadow misses. Never look at the Sun in place of using the lamp."
+  }
+}

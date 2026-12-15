@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q4-topic-philippine-wet-and-dry-seasons",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 4,
+  "topicName": "Why Does the Philippines Have Wet and Dry Seasons?",
+  "description": "Grade 6 Science, Quarter 4, Lesson 6: Why Does the Philippines Have Wet and Dry Seasons.",
+  "learningObjectives": [
+    "Separate daily weather from a long-term climate pattern.",
+    "Explain how winds, seas, and mountains help shape rainfall.",
+    "Compare two rainfall records and explain why one national rule is not enough."
+  ],
+  "estimatedDuration": 40,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 4",
+    "climate"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/compare-local-rainfall.svg"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "grade-6-science-q4-topic-philippine-volcanoes-and-hazard-maps",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 4,
+  "topicName": "Volcanoes Close to Home: Mapping Philippine Volcanoes and Their Hazards",
+  "description": "Grade 6 Science, Quarter 4, Lesson 2: Volcanoes Close to Home: Mapping Philippine Volcanoes and Their Hazards.",
+  "learningObjectives": [
+    "Locate Mayon, Taal, Pinatubo, and Kanlaon using an index and a map.",
+    "Read a hazard legend and compare risks at different sites.",
+    "Use the date and source to decide whether a map can answer a safety question."
+  ],
+  "estimatedDuration": 45,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 4",
+    "volcanoes"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/philippine-volcano-locator.svg",
+      "images/fictional-hazard-map.svg"
+    ]
+  }
+}

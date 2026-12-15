@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q4-topic-reading-volcano-advisories-notice-check",
+  "version": "1.0",
+  "runtime": "native",
+  "widget": "step-reveal",
+  "title": "Bulletin Decision Desk",
+  "prompt": "All notices here are made up. Read the source, date, place, and instruction before deciding.",
+  "props": {
+    "steps": [
+      {
+        "title": "Notice A: previous day at 4 PM",
+        "content": "A practice school bulletin says East Footbridge is open. Is this still current on Day 4?"
+      },
+      {
+        "title": "Notice B: Day 4 at 10 AM",
+        "content": "The fictional volcano bulletin closes East Footbridge. The local disaster office later directs Riverside to use West Road. Could both directions be followed together?"
+      },
+      {
+        "title": "Notice C: no date or source",
+        "content": "An undated chat screenshot says to use the bridge. Does it override a verified instruction?"
+      },
+      {
+        "title": "Check your brief",
+        "content": "East Footbridge is closed in the current example. Follow the verified local route for Riverside. The screenshot cannot override either official instruction."
+      }
+    ]
+  },
+  "fallback": {
+    "markdown": "**Notice A: previous day at 4 PM:** A practice school bulletin says East Footbridge is open. Is this still current on Day 4?\n\n**Notice B: Day 4 at 10 AM:** The fictional volcano bulletin closes East Footbridge. The local disaster office later directs Riverside to use West Road. Could both directions be followed together?\n\n**Notice C: no date or source:** An undated chat screenshot says to use the bridge. Does it override a verified instruction?\n\n**Check your brief:** East Footbridge is closed in the current example. Follow the verified local route for Riverside. The screenshot cannot override either official instruction."
+  }
+}

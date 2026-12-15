@@ -1,0 +1,31 @@
+{
+  "id": "grade-6-science-q4-topic-past-eruptions-and-forecasting",
+  "grade": 6,
+  "subject": "science",
+  "quarter": 4,
+  "topicName": "What Past Eruptions Tell Us and What We Still Can’t Predict",
+  "description": "Grade 6 Science, Quarter 4, Lesson 4: What Past Eruptions Tell Us and What We Still Can’t Predict.",
+  "learningObjectives": [
+    "Use deposits, records, and instrument readings as different kinds of evidence.",
+    "Explain how several signs can support a forecast without fixing an eruption time.",
+    "Compare the strength of competing explanations for an observed change."
+  ],
+  "estimatedDuration": 45,
+  "difficulty": "beginner",
+  "tags": [
+    "science",
+    "grade 6",
+    "quarter 4",
+    "volcanoes"
+  ],
+  "lastUpdated": "2026-12-15",
+  "version": "1.0",
+  "resources": {
+    "contentFile": "content.md",
+    "practiceExam": "practice.json",
+    "assessmentExam": "assessment.json",
+    "images": [
+      "images/two-monitoring-trends.svg"
+    ]
+  }
+}

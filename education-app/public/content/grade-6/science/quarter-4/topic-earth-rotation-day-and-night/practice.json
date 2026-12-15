@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q4-topic-earth-rotation-day-and-night-practice",
+  "examType": "practice",
+  "title": "Why Do We Have Day and Night? Earth’s Rotation Practice",
+  "description": "Recall and explain key ideas, apply them, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What is Earth's rotation?",
+      "explanation": "Rotation is a spin, not a trip around another object.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A path between two schools",
+        "Its yearly trip around the Sun",
+        "Its spin around its axis",
+        "The Moon's monthly trip around Earth"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What is Earth's axis?",
+      "explanation": "Earth spins about a line through the North and South Poles.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The distance between the Sun and Moon",
+        "The imaginary line through its poles that it turns around",
+        "Its path around the Sun",
+        "The line separating a shadow from a lamp"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which side of Earth has daytime?",
+      "explanation": "The Sun lights the side that faces it.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only the side facing the Moon",
+        "The entire Earth at the same moment",
+        "The side facing away from the Sun",
+        "The side facing the Sun"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "About how long is a day measured from one midday to the next?",
+      "explanation": "A day relative to the Sun takes about 24 hours.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "One year",
+        "12 minutes",
+        "One month",
+        "24 hours"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "In which direction does Earth turn?",
+      "explanation": "Earth's eastward turn makes the Sun appear to cross the sky westward.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Eastward",
+        "In and out of the Sun's light without turning",
+        "Always toward the North Pole",
+        "Westward"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What is the horizon?",
+      "explanation": "The horizon is the edge of your view where the sky seems to meet the surface.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The apparent edge where sky and ground meet",
+        "Earth's path around the Sun",
+        "A line joining the poles through Earth",
+        "The exact centre of the Sun"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "What happens as a spot rotates from daylight into shadow?",
+      "explanation": "The site is turning away from the lit side.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It reaches sunrise",
+        "It reaches sunset",
+        "Earth stops rotating",
+        "The Sun switches off"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "What does the lamp represent in the rotation model?",
+      "explanation": "The model lamp lights one side of the Earth ball.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The axis",
+        "A spot on Earth",
+        "The Sun",
+        "The Moon"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

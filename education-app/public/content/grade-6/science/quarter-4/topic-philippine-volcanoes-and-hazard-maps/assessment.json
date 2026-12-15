@@ -1,0 +1,192 @@
+{
+  "examId": "grade-6-science-q4-topic-philippine-volcanoes-and-hazard-maps-assessment",
+  "examType": "assessment",
+  "title": "Volcanoes Close to Home: Mapping Philippine Volcanoes and Their Hazards Assessment",
+  "description": "Apply what you learned to new situations, compare evidence, and choose explanations.",
+  "passingScore": 70,
+  "timeLimit": 25,
+  "totalQuestions": 12,
+  "totalPoints": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "On an exercise map, the ash shading points west. A school is east of the vent. What can you conclude?",
+      "explanation": "The map represents a particular wind case, not every possible event.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It is outside the drawn ash case, but another wind could change the area",
+        "The school is automatically in a lahar zone",
+        "It is safe during all future eruptions",
+        "Ash cannot reach schools east of any volcano"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "A valley town is farther from the vent than a ridge village. Why can the town face more lahar risk?",
+      "explanation": "The shape of the land matters as well as distance.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "More distance always means more risk",
+        "Lahars travel only in straight circles",
+        "The ridge always directs ash into the town",
+        "The channel can carry debris downstream to the town"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "One map uses purple for ashfall. Another uses it for a flow zone. How should you compare the maps?",
+      "explanation": "Map colours are symbols whose meanings come from each legend.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Treat purple as ashfall on every map",
+        "Read both legends before making the comparison",
+        "Use only the one with brighter purple",
+        "Ignore labels when the colours match"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "An old brochure marks a scenic trail. Today's notice closes part of it. Which information guides your action?",
+      "explanation": "A current restriction takes priority over older visitor information.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The distance you walked last year",
+        "Today's official restriction",
+        "A classmate's photo from the trail",
+        "The trail's existence in the old brochure"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "A volcanic river joins another stream just before a town. Which map layer should the town check for rain remobilizing old deposits?",
+      "explanation": "A connected drainage route can bring water and debris downstream.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only the name of the nearest island",
+        "The positions of the stars",
+        "A compass graphic without river shading",
+        "The lahar layer for both connected channels"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What evidence would let you match a letter on a map to Pinatubo?",
+      "explanation": "Location and an accurate index identify the volcano more reliably than shape.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A map index that names A at the Pampanga–Tarlac–Zambales area",
+        "A photo of a cone with no caption",
+        "A marking in the middle of Negros",
+        "A river line with no volcano label"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "A line on a map is labelled “scale 1 cm = 5 km.” What can you estimate with it?",
+      "explanation": "A scale relates map distance to ground distance; it does not forecast hazards.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "How severe the next eruption will be",
+        "Straight-line distance between two points on that map",
+        "Whether the road is open",
+        "Which way ash will blow next week"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "Why should a classroom practice map not be used to choose a real evacuation route?",
+      "explanation": "A teaching diagram is not an official tool for real routes.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "It can predict traffic by itself",
+        "It is updated whenever the wind changes",
+        "It does not give verified roads, distances, or current orders",
+        "It gives more official detail than other maps"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q9",
+      "questionId": "q9",
+      "question": "A road crosses a valley channel just outside an ashfall zone. What should be checked before calling the road safe?",
+      "explanation": "Being outside one zone does not rule out a different hazard or closure.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Only check whether it remains outside the same ash zone",
+        "Use the time of sunrise instead",
+        "Assume the channel guarantees safe passage",
+        "Check other hazard layers and the latest route notice"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q10",
+      "questionId": "q10",
+      "question": "Two settlements are both 10 km from a vent. Only one is downwind in a sample ash map. What explains the difference?",
+      "explanation": "Ash can be carried in a particular direction rather than falling evenly.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Same distance always gives the same rain",
+        "Equal distance means both must have the same exposure",
+        "Wind direction changes which places are exposed to ashfall",
+        "Ash follows only the steepest river"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q11",
+      "questionId": "q11",
+      "question": "A student confuses Taal with Kanlaon. Which fact corrects the location?",
+      "explanation": "The two volcanoes are in different parts of the country.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Taal is in Batangas on Luzon; Kanlaon is on Negros",
+        "Kanlaon is in Batangas and Taal is on Negros",
+        "Both have the same location but different names",
+        "Both are in Albay"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q12",
+      "questionId": "q12",
+      "question": "An unshaded school plans an outdoor event. Which report is best?",
+      "explanation": "A hazard map is evidence for the case shown, not a guarantee.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "An old screenshot overrides all route instructions",
+        "No other map is relevant",
+        "The selected map does not mark it for that hazard; check the current bulletins too",
+        "Unshaded means no volcanic danger can ever reach it"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

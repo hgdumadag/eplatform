@@ -1,0 +1,132 @@
+{
+  "examId": "grade-6-science-q4-topic-solar-and-lunar-eclipses-practice",
+  "examType": "practice",
+  "title": "When Shadows Line Up: Solar and Lunar Eclipses Practice",
+  "description": "Recall and explain key ideas, apply them, and use the feedback to improve.",
+  "passingScore": 70,
+  "timeLimit": 20,
+  "totalQuestions": 8,
+  "totalPoints": 8,
+  "questions": [
+    {
+      "id": "q1",
+      "questionId": "q1",
+      "question": "What is in the middle during a solar eclipse?",
+      "explanation": "The Moon blocks sunlight from reaching part of Earth.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "A different planet",
+        "Earth",
+        "The Sun",
+        "The Moon"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q2",
+      "questionId": "q2",
+      "question": "What is in the middle during a lunar eclipse?",
+      "explanation": "Earth blocks direct sunlight and casts a shadow on the Moon.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Earth",
+        "A star other than the Sun",
+        "The Sun",
+        "The Moon"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q3",
+      "questionId": "q3",
+      "question": "Which phase makes a solar eclipse possible?",
+      "explanation": "At new Moon the Moon is in the right part of its orbit to pass between us and the Sun.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "Full Moon",
+        "First quarter",
+        "Third quarter",
+        "New Moon"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "q4",
+      "questionId": "q4",
+      "question": "Which phase makes a lunar eclipse possible?",
+      "explanation": "Around full Moon the Moon can pass through Earth's shadow.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "New Moon",
+        "First quarter",
+        "Full Moon",
+        "A crescent before new Moon"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q5",
+      "questionId": "q5",
+      "question": "What does umbra mean?",
+      "explanation": "The umbra is the fully shaded part in a simple shadow model.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The Moon's surface colour",
+        "The dark part of a shadow that blocks direct light",
+        "The part that receives all direct light",
+        "The name of an orbit"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "q6",
+      "questionId": "q6",
+      "question": "What is the penumbra?",
+      "explanation": "A viewer in the penumbra sees only part of the light source blocked.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The outer shadow that blocks only some direct light",
+        "The inside of the Sun",
+        "The darkest central part",
+        "The name for full Moon"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "q7",
+      "questionId": "q7",
+      "question": "Why do eclipses not happen every month?",
+      "explanation": "Tilt usually takes the Moon above or below the needed alignment.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The Sun stops shining at every full Moon",
+        "The Moon does not move each month",
+        "The Moon's path is tilted, so shadows usually miss",
+        "Earth has no shadow outside January"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "q8",
+      "questionId": "q8",
+      "question": "What should you look at when using a pinhole projector to view the Sun safely?",
+      "explanation": "Projection is indirect viewing. Do not look through the pinhole.",
+      "points": 1,
+      "type": "multiple-choice",
+      "options": [
+        "The Sun through ordinary sunglasses",
+        "The projected image on a screen",
+        "The Sun through the pinhole",
+        "The Sun through unfiltered binoculars"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}
